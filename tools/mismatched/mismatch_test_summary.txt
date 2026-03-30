@@ -1,0 +1,14 @@
+===== Mismatch Analysis Summary =====
+Total samples:     2610
+Mismatch samples:  124  (4.8% of total)
+
+----- Mismatch Type Breakdown -----
+  masking      : 36  (text=positive, audio=negative)
+  overstatement: 88  (text=negative, audio=positive)
+
+----- Definitions -----
+  masking      : speaker uses positive words but audio conveys negative emotion
+  overstatement: speaker uses negative words but audio conveys positive emotion
+
+JSON output:     /ocean/projects/cis250187p/yqiu11/A3.2/tools/mismatched/mismatch_test.json
+Summary output:  /ocean/projects/cis250187p/yqiu11/A3.2/tools/mismatched/mismatch_summary.txt

@@ -1,0 +1,6 @@
+Dataset/
+__pycache__/
+*.pyc
+logs/
+*.out
+*.err
