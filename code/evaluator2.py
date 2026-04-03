@@ -4,23 +4,16 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 from tqdm import tqdm
 
-# ===== 路径 =====
-response_json = "/ocean/projects/cis250187p/yqiu11/A3.2/tools/responses/generated_responses.json"
-output_dir = "/ocean/projects/cis250187p/yqiu11/A3.2/tools/evaluation"
-output_txt = os.path.join(output_dir, "evaluation_results4.txt")
-output_json = os.path.join(output_dir, "evaluation_scores4.json")
+response_json = "responses/generated_responses.json"
+output_dir = "evaluation"
+output_txt = os.path.join(output_dir, "evaluation_results2.txt")
+output_json = os.path.join(output_dir, "evaluation_scores2.json")
 os.makedirs(output_dir, exist_ok=True)
 
-# ===== 加载 response 数据 =====
 with open(response_json) as f:
     data = json.load(f)
 print(f"Loaded {len(data)} samples.")
 
-# ===== DEBUG: 只跑前3个 =====
-#data = data[:3]
-#print(f"DEBUG MODE: only running {len(data)} samples.")
-
-# ===== 加载 Empathy Classifier =====
 print("\nLoading empathy classifier...")
 empathy_pipe = pipeline(
     "text-classification",
@@ -37,10 +30,9 @@ def get_empathy_score(text):
     else:
         return round(1 - result["score"], 4)
 
-# ===== 加载 Qwen2.5-7B 作为 LLM judge =====
 print("Loading Qwen2.5-7B for LLM judge...")
 model_name = "Qwen/Qwen2.5-7B-Instruct"
-cache_dir = "/ocean/projects/cis250187p/yqiu11/model_cache"
+cache_dir = "/model_cache"
 
 judge_tokenizer = AutoTokenizer.from_pretrained(model_name, cache_dir=cache_dir)
 judge_model = AutoModelForCausalLM.from_pretrained(
@@ -52,7 +44,7 @@ judge_model = AutoModelForCausalLM.from_pretrained(
 judge_model.eval()
 print("Model loaded.")
 
-def llm_judge(prompt, max_new_tokens=8):
+def llm_judge(prompt, max_new_tokens=64):
     messages = [{"role": "user", "content": prompt}]
     text = judge_tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
     inputs = judge_tokenizer(text, return_tensors="pt").to(judge_model.device)
@@ -75,29 +67,30 @@ def get_human_tone_score(utterance, response):
         f"Reply with ONLY a single integer between 1 and 5. No explanation."
     )
     raw = llm_judge(prompt)
-    print(f"  [HUMAN TONE RAW]: [{raw}]")
     for ch in raw:
         if ch in "12345":
             return int(ch)
-    return 3
+    return 3 
 
 def get_acknowledge_score(utterance, response):
     prompt = (
-        f"User: \"{utterance}\"\n"
-        f"Assistant: \"{response}\"\n\n"
-        f"Does the assistant explicitly contrast the user's WORDS versus their TONE/SOUND? "
-        f"(must say both: what they said AND how they sound differ)\n"
-        f"0=no 1=yes. Reply with 0 or 1 only."
+        f"A user said: \"{utterance}\"\n"
+        f"An assistant responded: \"{response}\"\n\n"
+        f"Does the assistant's response explicitly point out a CONTRADICTION between "
+        f"what the user said and how they emotionally sound? "
+        f"For example: 'You say you're fine but you sound sad', or "
+        f"'Your words suggest you're okay but your tone tells a different story'.\n"
+        f"Simply mentioning the user's emotion WITHOUT contrasting it with what they said does NOT count.\n"
+        f"Reply with ONLY 0 (no explicit contradiction pointed out) or 1 (contradiction explicitly mentioned). No explanation."
     )
-    raw = llm_judge(prompt).strip()
-    print(f"  [ACKNOWLEDGE RAW]: [{raw}]")
-    if raw == "1":
+    raw = llm_judge(prompt)
+    if "1" in raw[:10]:
         return 1
     return 0
 
-# ===== 主评估循环 =====
 strategies = ["text_only", "audio_only", "naive_fusion"]
 scored_data = []
+
 totals = {s: {"empathy": 0, "human_tone": 0, "acknowledge": 0, "count": 0} for s in strategies}
 
 for item in tqdm(data):
@@ -108,21 +101,13 @@ for item in tqdm(data):
     text_sentiment = item["text_sentiment_pred"]
     mismatch_type = item["type"]
 
-    print(f"\n{'='*60}")
-    print(f"Utterance: {utterance}")
-    print(f"Type: {mismatch_type} | Audio: {audio_emotion} | Text pred: {text_emotion}")
-
     scores = {}
     for strategy in strategies:
         response = item["responses"][strategy]
-        print(f"\n  Strategy: {strategy}")
-        print(f"  Response: {response[:100]}...")
 
         empathy = get_empathy_score(response)
         human_tone = get_human_tone_score(utterance, response)
         acknowledge = get_acknowledge_score(utterance, response)
-
-        print(f"  Empathy: {empathy} | Human Tone: {human_tone} | Acknowledge: {acknowledge}")
 
         scores[strategy] = {
             "empathy": empathy,
@@ -147,12 +132,10 @@ for item in tqdm(data):
         "scores": scores
     })
 
-# ===== 保存 JSON =====
 with open(output_json, "w") as f:
     json.dump(scored_data, f, indent=2, ensure_ascii=False)
 print(f"\nSaved scores JSON to: {output_json}")
 
-# ===== 计算平均分 =====
 averages = {}
 for s in strategies:
     c = totals[s]["count"]
@@ -162,8 +145,8 @@ for s in strategies:
         "acknowledge": round(totals[s]["acknowledge"] / c, 4) if c > 0 else 0,
     }
 
-# ===== 写 TXT 报告 =====
 lines = []
+
 for item in scored_data:
     lines.append("=" * 80)
     lines.append(f"ID:               {item['id']}")
@@ -172,6 +155,7 @@ for item in scored_data:
     lines.append(f"Audio Emotion:    {item['audio_emotion']}  ->  Sentiment: {item['audio_sentiment']}")
     lines.append(f"Text Emotion:     {item['text_emotion_pred']}  ->  Sentiment: {item['text_sentiment_pred']}")
     lines.append("")
+
     for strategy in strategies:
         s = item["scores"][strategy]
         label = strategy.replace("_", " ").upper()

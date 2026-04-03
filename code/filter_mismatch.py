@@ -5,19 +5,16 @@ from transformers import pipeline
 from tqdm import tqdm
 import torch
 
-# ===== 路径 =====
-input_path = "/ocean/projects/cis250187p/yqiu11/A3.2/Dataset/MELD/data/MELD/train_sent_emo.csv"
-output_dir = "/ocean/projects/cis250187p/yqiu11/A3.2/tools/mismatched"
+input_path = "Dataset/MELD/data/MELD/train_sent_emo.csv"
+output_dir = "mismatched"
 output_json_path = os.path.join(output_dir, "mismatch_train.json")
 output_txt_path = os.path.join(output_dir, "mismatch_train_summary.txt")
 
 os.makedirs(output_dir, exist_ok=True)
 
-# ===== 读数据 =====
 df = pd.read_csv(input_path)
 df = df.reset_index(drop=True)
 
-# ===== 设备检测 =====
 if torch.cuda.is_available():
     device = 0
     print("Using GPU")
@@ -25,7 +22,6 @@ else:
     device = -1
     print("Using CPU")
 
-# ===== 初始化 text classifier =====
 classifier = pipeline(
     "text-classification",
     model="j-hartmann/emotion-english-distilroberta-base",
@@ -35,16 +31,14 @@ classifier = pipeline(
     max_length=512
 )
 
-# ===== emotion -> sentiment mapping =====
 def map_emotion_to_sentiment(emotion):
     if emotion in ["sadness", "anger", "fear", "disgust"]:
         return "negative"
     elif emotion in ["joy"]:
         return "positive"
     else:
-        return None  # surprise / neutral 不参与判断
+        return None  
 
-# ===== mismatch type 判断 =====
 def get_mismatch_type(text_sentiment, audio_sentiment):
     if text_sentiment == "positive" and audio_sentiment == "negative":
         return "masking"
@@ -53,13 +47,11 @@ def get_mismatch_type(text_sentiment, audio_sentiment):
     else:
         return None
 
-# ===== batch 预测 text emotion =====
 texts = df["Utterance"].tolist()
 
 print("Running text classifier...")
 results = classifier(texts, batch_size=64)
 
-# ===== 主循环 =====
 mismatch_data = []
 type_count = {
     "masking": 0,
@@ -72,15 +64,15 @@ for i in tqdm(range(len(df))):
     audio_emotion = str(row["Emotion"]).lower().strip()
     audio_sentiment = map_emotion_to_sentiment(audio_emotion)
     if audio_sentiment is None:
-        continue  # 跳过 surprise / neutral
+        continue  
 
     text_emotion = results[i][0]["label"].lower()
     text_sentiment = map_emotion_to_sentiment(text_emotion)
     if text_sentiment is None:
-        continue  # 跳过 surprise / neutral
+        continue 
 
     if text_sentiment == audio_sentiment:
-        continue  # 没有 mismatch
+        continue 
 
     mismatch_type = get_mismatch_type(text_sentiment, audio_sentiment)
     if mismatch_type is None:
@@ -101,13 +93,11 @@ for i in tqdm(range(len(df))):
         "type": mismatch_type
     })
 
-# ===== 保存 JSON =====
 with open(output_json_path, "w") as f:
     json.dump(mismatch_data, f, indent=2, ensure_ascii=False)
 
 print(f"Saved JSON to: {output_json_path}")
 
-# ===== 保存 TXT 统计 =====
 total = len(df)
 n_mismatch = len(mismatch_data)
 mismatch_rate = n_mismatch / total * 100 if total > 0 else 0

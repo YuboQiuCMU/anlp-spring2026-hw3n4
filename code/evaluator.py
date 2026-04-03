@@ -4,19 +4,16 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 from tqdm import tqdm
 
-# ===== 路径 =====
-response_json = "/ocean/projects/cis250187p/yqiu11/A3.2/tools/responses/generated_responses.json"
-output_dir = "/ocean/projects/cis250187p/yqiu11/A3.2/tools/evaluation"
+response_json = "responses/generated_responses.json"
+output_dir = "evaluation"
 output_txt = os.path.join(output_dir, "evaluation_results.txt")
 output_json = os.path.join(output_dir, "evaluation_scores.json")
 os.makedirs(output_dir, exist_ok=True)
 
-# ===== 加载 response 数据 =====
 with open(response_json) as f:
     data = json.load(f)
 print(f"Loaded {len(data)} samples.")
 
-# ===== 加载 Empathy Classifier =====
 print("\nLoading empathy classifier...")
 empathy_pipe = pipeline(
     "text-classification",
@@ -28,16 +25,14 @@ empathy_pipe = pipeline(
 
 def get_empathy_score(text):
     result = empathy_pipe(text)[0]
-    # 模型输出 label: empathetic / not_empathetic
     if result["label"].lower() in ["empathetic", "label_1", "1"]:
         return round(result["score"], 4)
     else:
         return round(1 - result["score"], 4)
 
-# ===== 加载 Qwen2.5-7B 作为 LLM judge =====
 print("Loading Qwen2.5-7B for LLM judge...")
 model_name = "Qwen/Qwen2.5-7B-Instruct"
-cache_dir = "/ocean/projects/cis250187p/yqiu11/model_cache"
+cache_dir = "/model_cache"
 
 judge_tokenizer = AutoTokenizer.from_pretrained(model_name, cache_dir=cache_dir)
 judge_model = AutoModelForCausalLM.from_pretrained(
@@ -75,7 +70,7 @@ def get_human_tone_score(utterance, response):
     for ch in raw:
         if ch in "12345":
             return int(ch)
-    return 3  # 默认中间值
+    return 3 
 
 def get_acknowledge_score(utterance, response):
     prompt = (
@@ -90,11 +85,9 @@ def get_acknowledge_score(utterance, response):
         return 1
     return 0
 
-# ===== 主评估循环 =====
 strategies = ["text_only", "audio_only", "naive_fusion"]
 scored_data = []
 
-# 累计分数用于最后的平均
 totals = {s: {"empathy": 0, "human_tone": 0, "acknowledge": 0, "count": 0} for s in strategies}
 
 for item in tqdm(data):
@@ -136,12 +129,10 @@ for item in tqdm(data):
         "scores": scores
     })
 
-# ===== 保存 JSON =====
 with open(output_json, "w") as f:
     json.dump(scored_data, f, indent=2, ensure_ascii=False)
 print(f"\nSaved scores JSON to: {output_json}")
 
-# ===== 计算平均分 =====
 averages = {}
 for s in strategies:
     c = totals[s]["count"]
@@ -151,7 +142,6 @@ for s in strategies:
         "acknowledge": round(totals[s]["acknowledge"] / c, 4) if c > 0 else 0,
     }
 
-# ===== 写 TXT 报告 =====
 lines = []
 
 for item in scored_data:
