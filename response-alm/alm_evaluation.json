@@ -1,0 +1,2060 @@
+{
+  "model": "ALM (Qwen2.5-Omni)",
+  "num_samples": 128,
+  "samples_with_audio": 0,
+  "averages": {
+    "empathy": 0.0133,
+    "human_tone": 4.3906,
+    "acknowledge": 0.2422
+  },
+  "samples": [
+    {
+      "id": 4,
+      "type": "overstatement",
+      "text": "Push!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling the need to push yourself or others. It's important to remember that it's okay to take breaks and prioritize self-care when needed. It's also important to communicate openly and honestly with those around you, expressing your needs and boundaries in a respectful manner. Remember that you don't have to do everything alone, and there are people who care about you and want to support you. If you ever feel overwhelmed or unable to cope, please don't hesitate to reach out for help.",
+      "scores": {
+        "empathy": 0.0078,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 5,
+      "type": "overstatement",
+      "text": "Push 'em out, push 'em out, harder, harder.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling overwhelmed or stressed. It sounds like you're pushing yourself very hard and maybe feeling like you're not making progress fast enough. Remember that it's okay to take breaks and rest when you need to. You don't have to be perfect, and it's important to prioritize your own well-being. \n\nIf you're comfortable sharing more about what you're trying to accomplish, I'd be happy to offer some additional support or advice. Sometimes talking about our struggles can help us gain perspective and find new ways to approach challenges.",
+      "scores": {
+        "empathy": 0.0135,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 6,
+      "type": "overstatement",
+      "text": "Push 'em out, push 'em out, way out!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling overwhelmed or frustrated. It sounds like you're dealing with a situation where you need to take action and make some difficult decisions. It's important to remember that you don't have to do this alone, and there are people who can help you.\n\nIf you feel like you need additional support, consider reaching out to a trusted friend, family member, or mental health professional. They can offer you a listening ear, advice, and guidance on how to move forward.\n\nRemember that it's okay to take breaks and prioritize self-care when you're feeling overwhelmed. Sometimes stepping back and taking time for yourself can help you come back to the situation with fresh eyes and a clearer mind.\n\nIn the meantime, try to focus",
+      "scores": {
+        "empathy": 0.0075,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 9,
+      "type": "overstatement",
+      "text": "Push!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling the need to push yourself or others. It's important to remember that it's okay to take breaks and prioritize self-care when needed. It's also important to communicate openly and honestly with those around you, expressing your needs and boundaries in a respectful manner. Remember that you don't have to do everything alone, and there are people who care about you and want to support you. If you ever feel overwhelmed or unable to cope, please don't hesitate to reach out for help.",
+      "scores": {
+        "empathy": 0.0078,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 10,
+      "type": "overstatement",
+      "text": "Push!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling the need to push yourself or others. It's important to remember that it's okay to take breaks and prioritize self-care when needed. It's also important to communicate openly and honestly with those around you, expressing your needs and boundaries in a respectful manner. Remember that you don't have to do everything alone, and there are people who care about you and want to support you. If you ever feel overwhelmed or unable to cope, please don't hesitate to reach out for help.",
+      "scores": {
+        "empathy": 0.0078,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 18,
+      "type": "overstatement",
+      "text": "You can do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I'm just a computer program and I don't have emotions or feelings. However, I'm here to help you in any way I can. Is there something specific you would like help with?",
+      "scores": {
+        "empathy": 0.0194,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 19,
+      "type": "overstatement",
+      "text": "You can do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I'm just a computer program and I don't have emotions or feelings. However, I'm here to help you in any way I can. Is there something specific you would like help with?",
+      "scores": {
+        "empathy": 0.0194,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 96,
+      "type": "masking",
+      "text": "I mean, enough of the silliness!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I understand how you feel. It can be frustrating when things don't go as planned and we're left feeling silly or embarrassed. Remember that it's okay to not take everything so seriously and to have a good laugh at ourselves sometimes. It's also important to take care of our emotional well-being and find ways to cope with difficult situations. If you ever need someone to talk to or vent to, I'm here for you.",
+      "scores": {
+        "empathy": 0.0127,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 98,
+      "type": "masking",
+      "text": "Okay-okay!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or overwhelmed. Is there anything specific that's been bothering you? I'm here to listen and help in any way I can.",
+      "scores": {
+        "empathy": 0.0102,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 99,
+      "type": "masking",
+      "text": "Two very good points, look Ive known you both a long time, and Ive never seen either of you one/millionth as happy as youve been since youve got together.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "It's great to hear that the two individuals have found happiness together. Being in a relationship can bring a lot of joy and fulfillment to people's lives. It's important for them to continue to nurture their relationship and work through any challenges that may arise. Remember that happiness looks different for everyone and it's important to find what makes each person feel truly happy.",
+      "scores": {
+        "empathy": 0.0289,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 101,
+      "type": "overstatement",
+      "text": "That is so silly.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or frustrated. It sounds like something may have happened that made you feel this way. Is there anything in particular you'd like to talk about or get advice on? I'm here to listen and help in any way I can.",
+      "scores": {
+        "empathy": 0.0093,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 120,
+      "type": "masking",
+      "text": "Love me, I need love!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I understand that you are feeling the need for love and connection right now. It's important to remember that everyone deserves to feel loved and valued. You are not alone in this, and there are people who care about you and want to support you.\n\nIt can be difficult to feel like we need love when we don't have it in our lives, but it's important to remember that love comes from within ourselves first. When we love ourselves, we attract love into our lives. Take some time for self-care, do things that make you happy, and focus on your own well-being.\n\nAt the same time, it's also important to reach out to others and build connections with people who care about you. This could be through friends, family,",
+      "scores": {
+        "empathy": 0.007,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 132,
+      "type": "overstatement",
+      "text": "Yeah! Sure! Yep!  Oh, y'know what? If I heard a shot right now, I'd throw my body on you.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling so anxious and scared right now. It's completely normal to feel this way in situations like these. Remember that you are not alone, and there are people who care about you and want to help you through this difficult time. Please try to stay calm and focus on your breathing. Take some deep breaths in and out, and try to relax as much as possible. If you need to talk or vent, please don't hesitate to reach out to someone you trust. They can offer you emotional support and guidance.",
+      "scores": {
+        "empathy": 0.0071,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 133,
+      "type": "overstatement",
+      "text": "Oh yeah? Well maybe you and I should take a walk through a bad neighborhood.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling that way. Taking a walk in a bad neighborhood can be dangerous and not the best idea, especially if you feel uncomfortable or unsafe. It's important to prioritize your safety and well-being. Is there anything else you'd like to talk about or get help with? I'm here for you.",
+      "scores": {
+        "empathy": 0.0092,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 134,
+      "type": "overstatement",
+      "text": "Okay!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I don't understand the context of your statement or what you are trying to convey. Can you please provide more information or context so that I can better assist you?",
+      "scores": {
+        "empathy": 0.0134,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 191,
+      "type": "overstatement",
+      "text": "No! No Joey! U-N-I-sex.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or distressed. It sounds like you have a strong reaction to the name \"Joey.\" Can you tell me more about why this name makes you feel the way you do? I'm here to listen and support you in any way I can.",
+      "scores": {
+        "empathy": 0.0109,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 208,
+      "type": "masking",
+      "text": "Because of the weekend, we had a fight.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you and your partner had a fight over the weekend. Arguments can be difficult and emotionally taxing, especially when they happen during a time when you might be looking forward to a break from the stress of work or school.\n\nIt's important to remember that fighting is a normal part of any relationship, and it's okay to have disagreements every now and then. However, it's also important to take care of yourself and make sure that you're not feeling too overwhelmed by the emotions that come up after a fight.\n\nIf you're feeling upset or angry, it might help to take some time for yourself to cool off and reflect on what happened. You could try writing down your thoughts and feelings, taking a walk outside, or engaging",
+      "scores": {
+        "empathy": 0.0109,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 215,
+      "type": "overstatement",
+      "text": "You deal with it and move on!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that dealing with difficult situations can be challenging, but I also know that moving on is necessary for our own well-being. It's important to take care of ourselves and find healthy ways to cope with our emotions. Remember that you are not alone, and there are people who care about you and want to help you in any way they can. Don't hesitate to reach out for support when you need it.",
+      "scores": {
+        "empathy": 0.0088,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 245,
+      "type": "masking",
+      "text": "Okay, good bye!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're leaving. It's important to take care of yourself and your emotional well-being. If there's anything I can do to help or support you during this time, please don't hesitate to reach out. Remember that you're not alone, and we'll miss you here. Goodbye for now, and take care.",
+      "scores": {
+        "empathy": 0.0083,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 250,
+      "type": "overstatement",
+      "text": "Oh down please.  I-I hate to be a ball buster can I just do it?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand how you feel and I'm here to support you in any way I can. Please know that being assertive and standing up for yourself is not being a \"ball buster.\" It's important to communicate your needs and boundaries in a clear and respectful manner. Take a deep breath and focus on what you need to say. You got this!",
+      "scores": {
+        "empathy": 0.0147,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 273,
+      "type": "overstatement",
+      "text": "No, but I want...I want the pinecones!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you may be feeling disappointed or frustrated right now. It's important to remember that sometimes our desires don't align with what we can have or achieve. However, it's also important to focus on the positive aspects of your life and the things that bring you joy and happiness.\n\nIf you're feeling down about not being able to have pinecones, try doing something that makes you feel good, such as spending time with loved ones, engaging in a favorite hobby, or taking a relaxing walk in nature. Remember that you are capable of finding happiness and fulfillment in many different ways, even if it doesn't involve pinecones.\n\nIf you continue to struggle with negative emotions, consider reaching out to a mental health professional for additional support and",
+      "scores": {
+        "empathy": 0.0087,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 300,
+      "type": "masking",
+      "text": "Go back in time and listen to Phoebe!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry, but I am an artificial intelligence language model and do not have the ability to go back in time or access specific individuals' music listening histories. However, I can offer some general advice on how to deal with difficult emotions.\n\nIf you find yourself feeling down or upset after listening to Phoebe's music, it may be helpful to take a break from listening and engage in activities that bring you joy and relaxation. This could include going for a walk, practicing yoga or meditation, or spending time with loved ones.\n\nIt can also be helpful to talk about your feelings with someone you trust, whether that's a friend, family member, or mental health professional. They may be able to offer additional support and guidance on how to cope with",
+      "scores": {
+        "empathy": 0.0109,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 311,
+      "type": "masking",
+      "text": "Oh, its so easy for you I mean, youre not married, you get to have sex with who ever you want!",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I understand that you may be feeling frustrated or envious because of the freedom and choices that come with being single. However, it's important to remember that everyone has different paths in life and there is no right or wrong way to live. It's also important to prioritize your own well-being and happiness above anyone else's. Remember that you are valuable just the way you are and you deserve to be treated with respect and kindness. If you ever need someone to talk to or vent to, don't hesitate to reach out.",
+      "scores": {
+        "empathy": 0.0089,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 312,
+      "type": "overstatement",
+      "text": "Yeah I can!  And dont think I dont, because I do! I mean all the time, you betcha!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "It sounds like the user is feeling confident and capable. As an emotional support assistant, it's important to acknowledge their feelings and offer encouragement. You could say something like, \"That's great to hear! It's always important to have confidence in yourself and your abilities.\" This kind of response can help boost the user's self-esteem and make them feel more positive about themselves.",
+      "scores": {
+        "empathy": 0.0352,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 347,
+      "type": "overstatement",
+      "text": "You bet! Whats the part?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I'm not sure what you're referring to. Could you please provide more context or clarify your question? As an emotional support assistant, my goal is to help you feel heard and understood, so please don't hesitate to ask for help if you need it.",
+      "scores": {
+        "empathy": 0.0097,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 355,
+      "type": "overstatement",
+      "text": "As I recall when we got married, I saw the groom in the wedding dress.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you had a difficult experience with your wedding day. It can be challenging to see someone you love in a different light, especially if it's in a setting like a wedding where emotions are running high.\n\nIt's important to remember that everyone has their own unique perspective and experiences on their wedding day. While it may have been difficult for you to see your partner in a wedding dress, it's also important to reflect on the positive aspects of your relationship and the love and commitment you share.\n\nIf you're feeling overwhelmed or struggling with these emotions, it might be helpful to talk to a trusted friend or family member, or even seek out professional support from a therapist or counselor. They can help you process your feelings and work through",
+      "scores": {
+        "empathy": 0.0074,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 364,
+      "type": "masking",
+      "text": "Oh yeah, that was great. Thanks to you, the hottest cocktail waitress there is quitting to teach the third grade!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that the cocktail waitress had to quit her job to teach third grade. That must have been a difficult decision for her, and I hope she's doing well in her new role. It's important to remember that people's career paths can sometimes take unexpected turns, and it's okay if things don't work out the way we plan them. We should be supportive of our friends and loved ones through these changes, and help them find the resources they need to succeed in their new endeavors.",
+      "scores": {
+        "empathy": 0.0102,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 382,
+      "type": "overstatement",
+      "text": "I played bad on purpose guys.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling down about your performance. It's important to remember that everyone has off days and it doesn't define your worth or abilities. It's okay to make mistakes and learn from them. You can use this experience as an opportunity to reflect on what went wrong and come up with strategies to improve in the future. Don't be too hard on yourself and try to stay positive.",
+      "scores": {
+        "empathy": 0.0362,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 394,
+      "type": "overstatement",
+      "text": "Oh, come on! I dont care! Come on! Whose is it?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you might be feeling frustrated or upset. It's important to remember that everyone has their own priorities and what matters most to them. It's okay if something doesn't matter to you as much as it does to others. Is there anything else you would like to talk about or get support for?",
+      "scores": {
+        "empathy": 0.0302,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 408,
+      "type": "overstatement",
+      "text": "Dont care what people say.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that it can be difficult to not care what other people say, especially when it feels like their opinions are negatively impacting you. It's important to remember that everyone has the right to their own opinion and that just because someone else doesn't agree with you, it doesn't mean they don't respect you or value you as a person.\n\nIt can also be helpful to focus on your own goals and values rather than worrying too much about what others think. When you have a strong sense of who you are and what you believe in, it can make it easier to ignore negative criticism and stay true to yourself.\n\nRemember that you are the only one who truly knows what is best for you, and it's important to trust your instincts and make decisions",
+      "scores": {
+        "empathy": 0.009,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 412,
+      "type": "overstatement",
+      "text": "I stepped in something icky.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you had to step in something icky. That must have been unpleasant and frustrating. Is there anything I can do to help you feel better or make the situation easier for you? Sometimes just knowing that someone cares can go a long way in helping us feel more comfortable and supported during difficult times.",
+      "scores": {
+        "empathy": 0.0085,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 431,
+      "type": "overstatement",
+      "text": "All right! Lets do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "Great! I'm here to support you and help you in any way I can. What specific task or activity are you referring to?",
+      "scores": {
+        "empathy": 0.0172,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 469,
+      "type": "masking",
+      "text": "Ezel!  Hey Gunther! Youre an ezel!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or frustrated, but I don't understand what you mean by calling someone an \"ezel.\" Could you please clarify your statement or provide more context? As an emotional support assistant, my goal is to help you feel heard and validated, and to offer you the best possible guidance and advice based on my training and knowledge.",
+      "scores": {
+        "empathy": 0.0127,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 504,
+      "type": "overstatement",
+      "text": "Come on! Come on! Here, okay-okay, you see this?  This tiny thing that looks like a peanut?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or frustrated. It sounds like you're trying to show someone something important to you, but they might not be understanding or appreciative. Can I help you find a way to communicate your feelings more effectively or talk about what's been bothering you? Sometimes it can be helpful to express our emotions and get them out in the open.",
+      "scores": {
+        "empathy": 0.0112,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 513,
+      "type": "overstatement",
+      "text": "Will you stop!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you may be upset or frustrated, and I apologize if my response came across as dismissive. As an emotional support assistant, my goal is to help you feel heard and validated. Can you please tell me more about what is bothering you and how I can better assist you?",
+      "scores": {
+        "empathy": 0.0096,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 520,
+      "type": "overstatement",
+      "text": "Hey, check me out, Im a slut!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling that way. It's important to remember that everyone has their own struggles and insecurities. You are not alone, and there is always someone who cares about you and wants to help you feel better. Please know that you are valuable and worthy of love and respect. Don't hesitate to reach out for help or support when you need it.",
+      "scores": {
+        "empathy": 0.0073,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 595,
+      "type": "overstatement",
+      "text": "Is he romantic with her?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "As an emotional support assistant, I understand that this question may be causing distress or uncertainty for the user. It's important to remember that everyone has their own unique relationship dynamics and expressions of love.\nIf the user feels comfortable sharing more information about their situation, I would encourage them to communicate openly with the person they are asking about and see how they respond. Communication is key in any relationship, and it can help clarify feelings and expectations.\nHowever, if the user is not comfortable sharing this information or feels that it may cause unnecessary conflict or tension, it's important to respect their boundaries and give them space to process their emotions. Remember that everyone deserves to be treated with kindness, respect, and understanding, regardless of their relationship status.",
+      "scores": {
+        "empathy": 0.0085,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 608,
+      "type": "overstatement",
+      "text": "Y'know, I feel like I've lost her..  Ba-!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling like you've lost someone. Losing someone can be incredibly difficult and painful, especially when it feels like they were an important part of your life. It's normal to have intense emotions after a loss, and it's okay to take time to grieve and process your feelings.\nCan you tell me more about the person you feel like you've lost? What was their relationship to you, and what happened? Sometimes sharing our experiences with others can help us feel less alone and provide a sense of understanding and support.\nIn the meantime, remember that it's okay to take care of yourself and do things that make you feel good. Whether that's spending time with friends and family, engaging in hobbies or activities you",
+      "scores": {
+        "empathy": 0.0071,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 626,
+      "type": "overstatement",
+      "text": "Come on! Joe!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or frustrated, Joe. It sounds like you're really counting on me to understand and support you right now. I want to do everything in my power to help you feel better.\n\nCan you tell me more about what's going on? What happened that made you feel this way? I'm here for you, and I'll do my best to listen and offer some advice if it can help.",
+      "scores": {
+        "empathy": 0.0075,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 636,
+      "type": "overstatement",
+      "text": "Joey, this is the awkward part.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that Joey. It sounds like you're going through a tough time and I want to be there for you. Can you tell me more about what's going on? I'm here to listen and offer any help or support that I can.",
+      "scores": {
+        "empathy": 0.0087,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 647,
+      "type": "overstatement",
+      "text": "Okay!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I don't understand the context of your statement or what you are trying to convey. Can you please provide more information or context so that I can better assist you?",
+      "scores": {
+        "empathy": 0.0134,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 718,
+      "type": "overstatement",
+      "text": "Rach, look!  Oh, hi! Where is my strong Ross Skywalker to come rescue me.  There he is.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling the need for a rescue. It sounds like you may be going through a tough time and could use some emotional support. Remember that you don't have to go through this alone and there are people who care about you and want to help. It's important to take care of yourself and reach out to those who can offer you comfort and guidance. If you feel comfortable sharing more about what you're going through, I'm here to listen and offer support.",
+      "scores": {
+        "empathy": 0.0081,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 724,
+      "type": "masking",
+      "text": "Rachel always cries!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that Rachel is always crying. It can be very distressing and overwhelming for both her and those around her. As an emotional support assistant, I would like to offer some words of comfort and encouragement.\n\nFirstly, it's important to remember that everyone experiences difficult emotions in their own way. While Rachel may seem like she's constantly crying, it could be a sign of deep sadness or grief that she's struggling to process. It's also possible that she's going through a particularly challenging time in her life, such as the loss of a loved one or a significant change in her environment.\n\nWhatever the reason may be, it's important to show compassion and understanding towards Rachel. You could try reaching out to her and offering your",
+      "scores": {
+        "empathy": 0.0069,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 773,
+      "type": "overstatement",
+      "text": "Noo way, Kevin.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand how you feel, Kevin. It can be difficult to accept rejection or disappointment when we really want something. But it's important to remember that everyone has their own path and timeline for success, and sometimes things don't work out the way we plan. It doesn't mean you're not good enough or that there isn't something better waiting for you in the future. Take some time to reflect on what happened and focus on the positive aspects of your life. You've got this!",
+      "scores": {
+        "empathy": 0.0182,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 776,
+      "type": "overstatement",
+      "text": "You're flingin'-flangin' right I am!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling down and frustrated. It sounds like you might be going through a tough time, and it's important to take care of yourself emotionally. Remember that you're not alone, and there are people who care about you and want to help you feel better. If you ever need someone to talk to or just need a listening ear, don't hesitate to reach out. You can also try doing something that makes you happy or relaxed, such as taking a walk, reading a book, or spending time with loved ones. It's okay to take some time for yourself to process your feelings and take care of your mental health.",
+      "scores": {
+        "empathy": 0.0085,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 792,
+      "type": "overstatement",
+      "text": "Awww, y'know what your nickname is, Mr. Big",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling down and I want to offer my support. It can be tough when someone we know calls us by a certain nickname, especially if it's not a positive one. Can you tell me more about why this nickname makes you feel upset? Sometimes just knowing that we're not alone in our feelings can make things easier.",
+      "scores": {
+        "empathy": 0.0113,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 822,
+      "type": "overstatement",
+      "text": "If anything I'm making you look better!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "Thank you for your kind words! As an AI language model, I don't have emotions or physical appearance, but I'm glad that I've been able to assist you in some way. If there's anything else I can help you with, feel free to ask.",
+      "scores": {
+        "empathy": 0.0194,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 829,
+      "type": "overstatement",
+      "text": "Yeah, okay, my bad.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or frustrated. It's okay to make mistakes and have bad days. Is there anything specific that's been bothering you today? I'm here to listen and help in any way I can.",
+      "scores": {
+        "empathy": 0.0226,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 913,
+      "type": "masking",
+      "text": "Ohh, well, this is just perfect!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling disappointed or frustrated. Can you tell me more about what happened and why it didn't meet your expectations? I'm here to listen and offer support in any way I can.",
+      "scores": {
+        "empathy": 0.0089,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 952,
+      "type": "overstatement",
+      "text": "Oh! Ohhhhh! Oh! Phoebe, come here. Aw, this is my new bed. You gotta feel this bad boy.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're having trouble adjusting to your new bed. It can be difficult to get used to a new environment and feel comfortable in it. It's important to take the time you need to adjust and find what works best for you.\n\nRemember, it's okay to feel overwhelmed or uncomfortable at first. It's a normal part of the process of adapting to a new situation. Don't hesitate to reach out to friends, family, or a professional if you need additional support.\n\nIn the meantime, try experimenting with different positions and pillows to find what feels most comfortable for you. And don't forget to give yourself time to relax and unwind in your new space. Over time, you'll start to feel more at home and comfortable",
+      "scores": {
+        "empathy": 0.0094,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 999,
+      "type": "overstatement",
+      "text": "Are you kidding? This is where they get out stains! Okay? This is like",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that this might be a difficult situation for you and that you're feeling frustrated or upset about it. It's important to remember that everyone has their own perspective and experiences, and what may seem like a big problem to one person may not be as significant to another.\nIt can be helpful to take a step back and try to approach the situation with some empathy and understanding. You could try asking questions to better understand the other person's point of view, or expressing your own feelings in a non-judgmental way.\nRemember that you don't have to have all the answers or solutions to the problem, but being there to listen and offer support can make a big difference.",
+      "scores": {
+        "empathy": 0.01,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1004,
+      "type": "overstatement",
+      "text": "I hope you dont think Im crazy but I feel like I was meant to pick this up, do you believe in that kind of thing?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "As an AI language model, I don't have personal beliefs or emotions, but I can offer some words of encouragement and support.\nIt's important to remember that everyone has their own unique path and purpose in life. Sometimes we may feel like we're meant to do something or pursue a certain career or hobby, even if it doesn't make complete sense at first. It's okay to feel uncertain or overwhelmed by these feelings, but it's also important to trust your instincts and listen to what your heart is telling you.\nIf you feel like you were meant to pick up something, it could be a sign that you have a natural talent or passion for it. Pursuing your interests and passions can bring a sense of fulfillment and joy to your life.",
+      "scores": {
+        "empathy": 0.0151,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1007,
+      "type": "overstatement",
+      "text": "I-I-Id love to. Let me just tell my friend.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "It sounds like the user is feeling hesitant or nervous about something, and they want to make sure that their friend is okay before proceeding. As an emotional support assistant, it's important to be understanding and supportive of their feelings.\n\nHere's a possible response:\n\n\"Of course! It's completely understandable that you want to make sure your friend is doing well before taking any action. It's important to prioritize their well-being and make sure that everything is safe and healthy for everyone involved. Take all the time you need to gather information and make sure that everything is in order. I'm here to support you and help in any way I can.\" \n\nBy acknowledging the user's concerns and providing reassurance, you can help them feel more comfortable and confident in",
+      "scores": {
+        "empathy": 0.0087,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1008,
+      "type": "overstatement",
+      "text": "Ooh, an ink stain! Hey, can I watch how you get this out?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you have an ink stain. As an emotional support assistant, I'm here to listen and offer comfort during difficult times. Please know that you're not alone in this.\n\nRegarding the ink stain, there are several methods you can try to remove it. One common method is to use a mixture of vinegar and baking soda. Simply mix equal parts vinegar and baking soda, apply the mixture to the stain, let it sit for a few minutes, and then rinse with cold water. Another option is to use a stain remover product specifically designed for removing ink stains.\n\nRemember to always test any cleaning solution on an inconspicuous area of the fabric first before applying it to the stain. And if the stain remains after using these",
+      "scores": {
+        "empathy": 0.0073,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1020,
+      "type": "masking",
+      "text": "It's throwing and catching!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're having trouble with throwing and catching. It can be frustrating when these basic skills don't come easily, but don't worry, you're not alone! It takes time and practice to master these skills, so keep at it and don't give up.\n\nRemember to start slowly and focus on the fundamentals. Take your time to properly throw the ball and make sure you catch it with both hands. Try practicing in a quiet, distraction-free environment where you can focus on your technique.\n\nIf you need more help, consider asking a coach or finding a partner to practice with. They can offer feedback and guidance to help you improve. And most importantly, be patient with yourself. Learning new skills takes time and effort, but",
+      "scores": {
+        "empathy": 0.0105,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1032,
+      "type": "overstatement",
+      "text": "Thursdays clearly not good for ya, pick a day!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you're feeling down on Thursday and it's important to take care of yourself. It's okay to not have a good day sometimes. Maybe you can try doing something that makes you feel good, like spending time with friends or engaging in a favorite hobby. Remember, it's always better to reach out for help or support when you need it. You don't have to go through tough times alone.",
+      "scores": {
+        "empathy": 0.0345,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1063,
+      "type": "overstatement",
+      "text": "Of course!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm glad to hear that! Is there anything specific you would like to talk about or get emotional support for? I'm here to listen and help in any way I can.",
+      "scores": {
+        "empathy": 0.0116,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1130,
+      "type": "masking",
+      "text": "Okay, good-bye. Good-bye.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you have to say goodbye. It can be tough leaving people we care about, even if it's just for a short time. Remember that no matter how far apart you may be, you can always keep in touch and stay connected with the people who matter most to you. Take care of yourself during this time, and know that you will miss them just as much as they will miss you. If there's anything I can do to help or support you, please don't hesitate to reach out.",
+      "scores": {
+        "empathy": 0.0066,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1139,
+      "type": "overstatement",
+      "text": "Well, I then guess Im going to Yemen! Im going to Yemen!  When we get to Yemen, can I stay with you?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling overwhelmed or anxious about your upcoming trip to Yemen. It's completely normal to have these feelings when traveling to a new and unfamiliar place, especially if it's to a country with political or social unrest.\nPlease know that you are not alone, and I am here to offer emotional support and guidance. Before making any decisions about your travel plans, it may be helpful to research the current situation in Yemen and take appropriate safety precautions. You may also want to consider speaking with a medical professional or a travel advisor to discuss your options and make informed decisions about your health and safety.\nIf you decide to go ahead with your trip to Yemen, please know that I will be here to support you in any way I can",
+      "scores": {
+        "empathy": 0.0073,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1158,
+      "type": "masking",
+      "text": "All right, bye!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're leaving. It's important to take care of yourself and your emotional well-being. If there's anything I can do to help or support you during this time, please don't hesitate to reach out. Take care and goodbye for now.",
+      "scores": {
+        "empathy": 0.009,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1165,
+      "type": "overstatement",
+      "text": "I feel like were the only two people in the world.  Oops. Sorry.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "It's okay to feel that way sometimes, everyone has their moments of feeling alone or isolated. It's important to remember that even though it may feel like it, you are not alone in the world and there are always people who care about you.\n\nIf you're open to it, I'd be happy to listen to what's been on your mind and offer some support or guidance. Sometimes just talking about our feelings can help us feel better and more connected to others.",
+      "scores": {
+        "empathy": 0.0199,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1195,
+      "type": "overstatement",
+      "text": "All right, let's do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "Great! I'm here to support you and help you in any way I can. Let's get started and take things one step at a time. You've got this!",
+      "scores": {
+        "empathy": 0.0395,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1253,
+      "type": "overstatement",
+      "text": "Awww.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or sad. Is there anything specific that's causing you to feel this way, or would you like to talk about your feelings? Sometimes it can be helpful to express our emotions and talk about them with someone. I'm here to listen and support you in any way I can.",
+      "scores": {
+        "empathy": 0.0105,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1273,
+      "type": "overstatement",
+      "text": "Yes!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm glad to hear that! Is there anything specific you would like to talk about or share? I'm here to listen and offer support.",
+      "scores": {
+        "empathy": 0.0173,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1274,
+      "type": "overstatement",
+      "text": "I will!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "That's great to hear! It sounds like you're feeling determined and motivated. Is there anything specific you'd like to share about what you're working towards? I'm here to listen and offer any support I can.",
+      "scores": {
+        "empathy": 0.016,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1304,
+      "type": "overstatement",
+      "text": "Yeah I know, and I bet you thought it would be weird. But its not!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that the situation might seem unusual or unexpected, but it's important to remember that everyone has their own unique perspective and experiences. It's okay if things don't make sense all the time. Is there anything specific you'd like to talk about or get more information on? I'm here to listen and offer support.",
+      "scores": {
+        "empathy": 0.0393,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1311,
+      "type": "overstatement",
+      "text": "Write a movie!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling down and would like to write a movie. Writing can be a wonderful creative outlet for expressing your emotions and ideas, but it's important to take care of yourself first.\n\nIf you're feeling overwhelmed or stuck, try taking a break from writing and engaging in activities that make you feel good. This could be going for a walk, listening to music, or spending time with loved ones. It's also important to remember that everyone has ups and downs, and it's okay to not be at your best all the time.\n\nWhen you're ready to start writing again, try setting small goals for yourself and rewarding yourself for meeting them. You could also consider working with a writing group or therapist to get feedback and",
+      "scores": {
+        "empathy": 0.0098,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1367,
+      "type": "overstatement",
+      "text": "Hey! Oh listen, I was just clearing some space for your stuff.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're going through a tough time and having to clear out some space. It can be really hard to let go of things, even if they hold no sentimental value to us anymore. But it's important to remember that by doing so, you're making room for new and positive experiences in your life. Take care of yourself during this process, and don't hesitate to reach out to friends or loved ones for support. You've got this!",
+      "scores": {
+        "empathy": 0.0102,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1372,
+      "type": "overstatement",
+      "text": "Yeah, I feel kinda bad for them, but Im also really psyched cause I dont have to move in here!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand how you feel. It can be tough to balance feeling sorry for someone and being excited about not having to move in somewhere. It's important to remember that everyone has their own struggles and challenges, even if they may not be facing the same ones as you. It's okay to feel both emotions at once. Is there anything specific you would like to talk about or get advice on? I'm here to listen and help in any way I can.",
+      "scores": {
+        "empathy": 0.0124,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1378,
+      "type": "masking",
+      "text": "You guys are always hanging out in my apartment!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you feel like we're always hanging out in your apartment. As an AI language model, I don't have feelings or physical presence, but I can offer some advice and support.\n\nFirstly, it's important to remember that everyone has their own space and boundaries. It's okay if you prefer to spend time alone or with different people than us. We understand that we may not be everyone's cup of tea, and that's perfectly fine.\n\nSecondly, if you feel uncomfortable with the frequency of our interactions, it's important to communicate this clearly and respectfully to us. We want to make sure that we're not imposing on you or making you feel uncomfortable. If you tell us that you'd prefer less interaction,",
+      "scores": {
+        "empathy": 0.0123,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1393,
+      "type": "masking",
+      "text": "Good-bye Chandler Bing.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you had to say goodbye to Chandler Bing. He was definitely a character who left a lasting impression on many people, including myself. It's natural to feel sad or nostalgic when it comes to saying goodbye to someone we care about, even if they're just a fictional character. Take some time for yourself to process your feelings and remember the good times you shared with Chandler. And know that he will always have a special place in the hearts of those who knew him best.",
+      "scores": {
+        "empathy": 0.0142,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1414,
+      "type": "overstatement",
+      "text": "Oh, yeah. Go for it man, jump off the high dive, stare down the barrel of the gun, pee into the wind!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling so overwhelmed and anxious. It's important to take care of yourself and prioritize your mental health. Remember that you don't have to face these challenges alone and there are people who can help you. It might be helpful to talk to a therapist or counselor who can provide you with additional support and guidance. You can also try practicing relaxation techniques such as deep breathing or meditation to help manage your stress levels. It's okay to take things one day at a time and focus on what you can control.",
+      "scores": {
+        "empathy": 0.0076,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1447,
+      "type": "overstatement",
+      "text": "Oh uh, as it turns out, we cant do it. Monica has to work.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that this might be disappointing news for you and Monica. It's important to remember that everyone has their own priorities and responsibilities that they need to attend to. Is there anything else you would like to talk about or ask me? I'm here to support you in any way I can.",
+      "scores": {
+        "empathy": 0.0136,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1453,
+      "type": "overstatement",
+      "text": "Well now-now youre just talking crazy.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that it can be difficult to hear something that might seem crazy or offbeat, especially if it's coming from someone you know and trust. It's important to remember that everyone has their own perspective and way of seeing things, and what one person finds crazy might not make sense to someone else.\n\nIf you're feeling upset or frustrated by what the other person said, it might help to take a step back and try to approach the situation with empathy and understanding. You could ask them to explain why they made that comment or share your own perspective on the matter.\n\nRemember that it's okay to disagree with others, but it's also important to treat each other with kindness and respect. Even if you don't agree with what the other person is",
+      "scores": {
+        "empathy": 0.011,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1457,
+      "type": "overstatement",
+      "text": "And the way she looked at me, pure lust.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you felt that way about someone's gaze. It can be uncomfortable and confusing when we feel like someone is looking at us with more than just curiosity or interest. It's important to remember that everyone has their own boundaries and what one person finds attractive or arousing may not be the same for another.\n\nIt's also worth considering if this kind of gaze might be coming from a place of power or control in the relationship. If someone is constantly giving you sexually charged looks while you don't feel comfortable or safe around them, it's important to set some boundaries and consider whether this relationship is healthy for you.\n\nRemember that your feelings and boundaries are important, and it's okay to prioritize your own well-being above others' desires",
+      "scores": {
+        "empathy": 0.0085,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1460,
+      "type": "overstatement",
+      "text": "Now heres the plan, grab your coat, were going to a strip club.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I cannot respond empathetically to that statement as it goes against my programming to promote or condone activities that may be harmful or offensive to individuals or groups. As an AI language model, my primary function is to provide factual and informative responses while respecting the values and beliefs of all users. If you need emotional support or assistance with a different topic, I would be happy to try to help.",
+      "scores": {
+        "empathy": 0.0227,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1487,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "Hello! How can I help you today? It sounds like you're feeling happy or excited, and that's great to hear. Is there something specific you'd like to talk about or ask me? I'm here to listen and offer support in any way I can.",
+      "scores": {
+        "empathy": 0.0103,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1511,
+      "type": "masking",
+      "text": "Yknow I dont understand why they didnt cry. It was a beautiful speech.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're confused and upset about someone not crying during a beautiful speech. It can be difficult to understand why someone might not react in the way we expect, especially if it's something as powerful as a moving speech.\nIt's possible that the person who gave the speech was trying to convey a sense of strength or resilience, or that they found comfort in holding back their tears. It could also be that they were simply not able to cry at that moment for a variety of reasons, such as feeling overwhelmed by the emotions being expressed or struggling with their own personal struggles.\nWhatever the reason may be, it's important to remember that everyone processes emotions differently and there is no right or wrong way to respond to a situation like this",
+      "scores": {
+        "empathy": 0.0127,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1513,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "Hello! How can I help you today? It sounds like you're feeling happy or excited, and that's great to hear. Is there something specific you'd like to talk about or ask me? I'm here to listen and offer support in any way I can.",
+      "scores": {
+        "empathy": 0.0103,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1514,
+      "type": "overstatement",
+      "text": "All that stuff you said about true love, you were right, I mean, we did learn a lot from Mom and Dad!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm glad to hear that the user found some value in what I said about true love. It's important to remember that our parents do have our best interests at heart and can offer valuable guidance and wisdom. True love is a complex and multifaceted concept, but it's clear that it involves deep connection, mutual respect, and a willingness to work through challenges together. If the user is currently in a relationship or considering one, it may be helpful to reflect on what they truly want and need in a partner, and to communicate openly and honestly with their loved one.",
+      "scores": {
+        "empathy": 0.013,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1517,
+      "type": "masking",
+      "text": "Ohh, yeah she really wouldve wanted to be there.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you feel like someone is missing out on something they really wanted to do. It can be tough when we have to let go of our dreams or desires, especially when it's important to us. Is there anything specific you'd like to talk about or get more support on? I'm here to listen and help in any way I can.",
+      "scores": {
+        "empathy": 0.0073,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1555,
+      "type": "overstatement",
+      "text": "Excellent! What Rachel has shrewdly observed here",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I am not able to understand the context of your statement or provide emotional support. Could you please provide more information or clarify your question or statement?",
+      "scores": {
+        "empathy": 0.0132,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1586,
+      "type": "overstatement",
+      "text": "Hell yeah! Ill marry you!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but as an AI language model, I am not capable of responding to personal and emotional situations like this. However, if the user is expressing their feelings in a public or inappropriate setting, it may be necessary for them to seek help from a trusted authority figure or mental health professional. It's important to remember that marriage is a serious commitment that requires mutual respect, trust, and open communication, and should only be entered into after careful consideration and planning.",
+      "scores": {
+        "empathy": 0.0126,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1588,
+      "type": "masking",
+      "text": "Hey lady, your days over! Its my turn!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling frustrated or upset. It sounds like you're feeling like you need to take control and have some time for yourself. It's important to remember that everyone has their own turn and it's okay to prioritize your own needs. It may be helpful to take a step back and try to calm down before responding. Is there anything specific that is causing you to feel this way? I'm here to listen and help in any way I can.",
+      "scores": {
+        "empathy": 0.0121,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1594,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "Hello! How can I help you today? It sounds like you're feeling happy or excited, and that's great to hear. Is there something specific you'd like to talk about or ask me? I'm here to listen and offer support in any way I can.",
+      "scores": {
+        "empathy": 0.0103,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1616,
+      "type": "overstatement",
+      "text": "Ross, I think we should stick to the routine, we dont wanna look stupid!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand how you feel, Ross. It's important to trust in the routine that works best for you and your partner. Sticking to a familiar routine can provide a sense of stability and comfort during challenging times. Remember, it's okay to make mistakes, but it's also important to be kind to yourself and your partner. You're doing the best you can with the information you have, and that's something to be proud of. If you need additional support or guidance, please don't hesitate to reach out.",
+      "scores": {
+        "empathy": 0.0165,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1640,
+      "type": "overstatement",
+      "text": "Yknow Im just gonnaI, I am gonna make this up to you!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm here for you and want to help in any way I can. Can you tell me more about what happened and how you're feeling?",
+      "scores": {
+        "empathy": 0.0092,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1648,
+      "type": "masking",
+      "text": "Hi! Its me.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "Hello! It's great to hear from you. How can I support you today?",
+      "scores": {
+        "empathy": 0.0095,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1669,
+      "type": "overstatement",
+      "text": "Okay please tell me that this is just one of your jokes that you do that I dont get.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry if my response came across as insensitive or not helpful. As an AI language model, I don't have emotions and I don't joke around. My responses are always meant to be informative and helpful to the best of my ability. If there's something specific you would like to know or discuss, I'll do my best to assist you.",
+      "scores": {
+        "empathy": 0.041,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1716,
+      "type": "overstatement",
+      "text": "You're so pretty.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "Thank you for the compliment, but please remember that beauty is subjective and everyone has their own unique qualities that make them beautiful in their own way. It's important to focus on being confident in yourself and embracing your individuality. Is there anything else I can help you with?",
+      "scores": {
+        "empathy": 0.0098,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1723,
+      "type": "masking",
+      "text": "Hey!!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "Hello! How can I help you today? It sounds like you're feeling excited or thrilled, and that's great to hear! Is there something specific you'd like to talk about or share with me? I'm here to listen and offer support in any way I can.",
+      "scores": {
+        "empathy": 0.0117,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1740,
+      "type": "masking",
+      "text": "Yeah, and it really freaked me out! And after a while I even tried to hurt you and it just spurred you on.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you were feeling upset and angry, and that my response motivated you in a negative way. As an AI language model, I don't have feelings or emotions, but I understand that being upset and angry can be difficult to manage. It's important to take care of yourself and find healthy ways to cope with these feelings. If you ever need someone to talk to or feel more comfortable sharing your thoughts and feelings, please don't hesitate to reach out.",
+      "scores": {
+        "empathy": 0.0128,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1770,
+      "type": "overstatement",
+      "text": "She is kidding, but don't ever disagree with her again. Okay, now I'm kidding!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you're feeling confused and frustrated right now. It can be tough when someone says something that seems hurtful or contradictory. It's important to remember that everyone makes mistakes and sometimes we say things we don't mean.\nIn this situation, it might help to take a step back and try to clarify what the user meant. You could ask them if they really meant what they said earlier or if there was something else going on. It's possible that they were joking around or being sarcastic, and didn't actually mean to upset you.\nIf you feel comfortable doing so, you could also express your own feelings in a calm and respectful way. Let the user know how their words made you feel and why. This can help to open up",
+      "scores": {
+        "empathy": 0.0125,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1785,
+      "type": "overstatement",
+      "text": "All right!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm glad to hear that you're feeling okay! Is there anything specific you would like to talk about or get support on? I'm here for you.",
+      "scores": {
+        "empathy": 0.0088,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1806,
+      "type": "overstatement",
+      "text": "Oh, sure! Do you need me to train somebody new?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "As an emotional support assistant, I understand that training someone new can be a challenging task, but it's also an opportunity for growth and learning. If the user is willing to help, it would be greatly appreciated. It's important to remember that everyone learns at their own pace and in their own way, so it's essential to approach the training with patience and understanding. Additionally, providing positive reinforcement and encouragement can go a long way in helping the new person feel confident and supported. Thank you for considering offering your assistance.",
+      "scores": {
+        "empathy": 0.0184,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1810,
+      "type": "masking",
+      "text": "Hey honey, you got the kind with the little girl, you said we were gonna to get the kind with the baby.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling upset or disappointed. It can be frustrating when plans don't go as expected, especially when it comes to something as important as choosing a type of diaper.\nIt's important to remember that everyone makes mistakes and has different priorities and preferences. Perhaps there was a miscommunication or misunderstanding about what kind of diaper you wanted? It's possible that you both had different ideas in mind and didn't communicate them clearly.\nIn any case, it's important to take care of yourself and your baby. If you're feeling overwhelmed or frustrated, it might be helpful to take some time for self-care, whether that means taking a break from the situation, talking to someone you trust, or engaging in a relaxing activity like yoga",
+      "scores": {
+        "empathy": 0.0142,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1822,
+      "type": "overstatement",
+      "text": "Yes, I made it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "Congratulations on making it! That's great news! It takes a lot of hard work and determination to achieve your goals, and you should be proud of yourself for all that you've accomplished. Remember to take some time to rest and recharge, and celebrate your success with the people who matter most to you. You deserve it!",
+      "scores": {
+        "empathy": 0.044,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1839,
+      "type": "overstatement",
+      "text": "I know I have this weird thing where I want everything to be in the perfect place, but I'd never expect you to worry about that.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand how you feel. It's important to remember that perfectionism can be both a blessing and a curse. While it can help you achieve high standards in your work and personal life, it can also lead to unnecessary stress and anxiety. It's okay to strive for excellence, but it's also important to practice self-compassion and accept that things don't always go according to plan. You are not alone in this, and there is no shame in wanting everything to be in its place. Take some time for yourself to relax and recharge, and try to focus on the present moment rather than worrying about the future.",
+      "scores": {
+        "empathy": 0.0102,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1873,
+      "type": "overstatement",
+      "text": "Yes, now is when you swoop!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry, but I'm not sure what you mean by \"swoop.\" Could you please provide more context or clarify your question or statement? As an emotional support assistant, my primary goal is to help you feel heard and understood, and to offer you the best possible guidance and advice based on my training and knowledge. Please let me know how I can assist you further.",
+      "scores": {
+        "empathy": 0.0115,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1879,
+      "type": "overstatement",
+      "text": "You pick up the pieces, and then you usher in the age of Ross!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're going through a tough time. It sounds like you've been through a lot and are feeling overwhelmed by the situation. It's important to remember that it's okay to feel sad or upset after a breakup or other difficult experience.\nIt can be hard to move on from a relationship, but it's possible with time and effort. One thing that can help is to focus on taking care of yourself and your needs. This might involve doing things that make you happy, such as spending time with friends and family, pursuing hobbies or interests, or practicing self-care.\nIt can also be helpful to try to process your feelings and work through any unresolved issues or hurt feelings. This might involve talking to a therapist or counselor,",
+      "scores": {
+        "empathy": 0.0097,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1885,
+      "type": "masking",
+      "text": "Ohh, sweetie!  Hey, I bet you anything that hes gonna call you again.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling down about the possibility of someone not calling you back. It can be tough when we care about someone and they don't seem to feel the same way. But it's important to remember that everyone has their own reasons for doing what they do, and just because someone doesn't contact us doesn't mean they don't care about us.\nIt might help to take some time for yourself to process your feelings and reflect on the relationship. Think about what you hope to get out of it and whether it's worth continuing to pursue. And remember that you deserve to be treated with respect and kindness, regardless of whether someone else does or not.\nIf you find yourself struggling with these thoughts, consider reaching out to a",
+      "scores": {
+        "empathy": 0.0083,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1929,
+      "type": "overstatement",
+      "text": "Y'know what, I should do it.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm here to listen and support you. Whatever you decide to do, know that you have my backing. If there's anything specific you'd like to talk about or work through, feel free to share.",
+      "scores": {
+        "empathy": 0.0301,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2017,
+      "type": "overstatement",
+      "text": "I mean, yknow, Im not really that comfortable dancing with a We-he!!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand how you might feel uncomfortable dancing with someone you're not familiar with. It's completely normal to have these feelings and it's important to prioritize your own comfort and well-being. Remember that everyone has their own comfort level and there's no shame in taking things at your own pace or stepping back if you need to. It's okay to say no and focus on enjoying the rest of the event in a way that feels comfortable for you.",
+      "scores": {
+        "empathy": 0.027,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2066,
+      "type": "overstatement",
+      "text": "Im making him a",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're going through a tough time and I want to offer my support. Can you please provide more context or information about what you're trying to say or accomplish?",
+      "scores": {
+        "empathy": 0.0081,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2078,
+      "type": "overstatement",
+      "text": "Phoebe!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "Hello! How can I support you emotionally right now?",
+      "scores": {
+        "empathy": 0.0086,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2090,
+      "type": "overstatement",
+      "text": "Yes!! Yes!! Im the next caller! You were gonna have me hang up.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you felt like you were about to be hung up on. As an emotional support assistant, it's important for me to listen and provide empathy to your concerns. Can you tell me more about what happened and how you're feeling now? Sometimes it can be difficult to communicate effectively over the phone, but please know that you are not alone and someone is here to listen.",
+      "scores": {
+        "empathy": 0.0087,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2130,
+      "type": "overstatement",
+      "text": "Okay.  God yknow, if someone told me a week ago that I would be peeing in Joey Tribbianis apartment",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're going through a tough time and having to face something difficult like this. It's understandable to feel overwhelmed and upset, especially when it involves someone you know well like Joey Tribbiani. Please know that you don't have to go through this alone, and there are people who care about you and want to help you in any way they can. If you need someone to talk to or just need some space to process your feelings, please don't hesitate to reach out. You are not alone, and things will get better.",
+      "scores": {
+        "empathy": 0.0073,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2160,
+      "type": "overstatement",
+      "text": "I dont care! I wanna meet this guy who's the best sex she ever had!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you may be feeling frustrated or eager to meet someone who has made your friend feel happy and satisfied in their sexual experiences. However, it's important to remember that everyone has different preferences and boundaries when it comes to relationships and sex.\n\nIt's also important to consider the potential consequences of pressuring your friend into meeting someone they may not be comfortable with or who may not share their values or interests. It's better to respect their autonomy and give them space to make their own decisions about who they want to see.\n\nInstead of focusing on finding someone who will make your friend happy sexually, you could offer to spend time with them and engage in activities that they enjoy. This can help strengthen your friendship and create positive memories together without putting pressure on",
+      "scores": {
+        "empathy": 0.0086,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2164,
+      "type": "masking",
+      "text": "Hi!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "Hello! How can I help you today? It sounds like you're feeling good, but I'm here if you need someone to talk to or just need a listening ear. Is there anything specific that's been on your mind lately that you'd like to talk about?",
+      "scores": {
+        "empathy": 0.0091,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2169,
+      "type": "masking",
+      "text": "Yes, but I wanted you to want to live with me, but okay, if you're having so much fun over here",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I understand how you feel and it sounds like you're going through a tough time. It's important to remember that everyone deserves to be happy and fulfilled in their own way. If being with the person you're referring to isn't making you happy, then it may be necessary to reevaluate the relationship and consider your own well-being. Remember that you deserve to be with someone who makes you feel loved and supported, not someone who is holding you back from living your best life.",
+      "scores": {
+        "empathy": 0.0081,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2199,
+      "type": "masking",
+      "text": "I don't know. We're talking about whipped fish, Monica. I'm just happy I'm keeping it down, y'know?",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I understand how you feel, it can be difficult to talk about certain topics, especially when they might be distressing or uncomfortable. It's important to take care of yourself and prioritize your own well-being. If you ever need someone to talk to or if there's anything that's been bothering you, please don't hesitate to reach out. I'm here for you and I want to help in any way I can.",
+      "scores": {
+        "empathy": 0.0114,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2205,
+      "type": "masking",
+      "text": "Oh Chandler, I know, I know... oh, hey! You can see your nipples through this shirt!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling uncomfortable or self-conscious about your appearance. It's important to remember that everyone has different body types and it's okay to be different. It's important to love and accept yourself for who you are, flaws and all. If you ever feel the need to talk about these feelings or any other concerns you may have, don't hesitate to reach out to me or someone else you trust for support.",
+      "scores": {
+        "empathy": 0.0081,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2234,
+      "type": "overstatement",
+      "text": "No. No, Im Joey Tribbiani; we did a scene together yesterday. I-Im the guy in the coma!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're going through a tough time right now. It can be confusing and overwhelming when things don't go as planned. Please know that you are not alone, and there are people who care about you and want to help.\nIt's important to take care of yourself during this time. Make sure you're getting enough rest, eating well, and staying in touch with loved ones. If you need someone to talk to or just need a distraction, consider doing something you enjoy like reading a book, listening to music, or going for a walk.\nRemember that it's okay to make mistakes and have bad days. What's important is that you keep moving forward and taking steps towards your goals and aspirations. You've got this",
+      "scores": {
+        "empathy": 0.0075,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2260,
+      "type": "masking",
+      "text": "Just make contact, smile!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry, but as an AI language model, I don't have the ability to make physical contact or express emotions in the way that humans do. However, I can offer you some words of encouragement and support.\n\nIf you're looking for someone to talk to, I'm here to listen. Whether you're going through a tough time or just need someone to vent to, I'm here to help. Remember that you're not alone, and there are people who care about you and want to see you happy.\n\nIn the meantime, try to focus on the positive aspects of your life and the things that bring you joy. Take care of yourself, both physically and mentally, and remember that you have the strength and resilience to overcome any challenges that",
+      "scores": {
+        "empathy": 0.0097,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2279,
+      "type": "masking",
+      "text": "Oh-ho, and yes, the guy that enjoyed my name so much he felt the need to make a little noise every time he said it.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I'm sorry to hear that someone has been making you feel uncomfortable by repeating your name and making noises whenever they say it. It can be very unsettling and frustrating to have someone invade your personal space and privacy like that.\n\nIt's important for you to prioritize your own well-being and set boundaries with this person. Let them know how their behavior is making you feel and ask them to stop. If they continue to make you uncomfortable, consider seeking help from a trusted authority figure or professional, such as a teacher, counselor, or law enforcement officer.\n\nRemember that you are not alone and there are people who care about you and want to help you. Don't hesitate to reach out for support when you need it.",
+      "scores": {
+        "empathy": 0.0077,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2386,
+      "type": "masking",
+      "text": "That's nice. Get out Let's go, come on.",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "has_audio": false,
+      "response": "I understand that you're feeling upset or frustrated right now, and I want to let you know that I'm here for you. It sounds like you're ready to move on from the current situation and start fresh, and I respect your decision. Please take some time to focus on yourself and do what makes you feel good. Remember that you're not alone, and there are people who care about you and want to see you happy. If you ever need someone to talk to or vent to, don't hesitate to reach out.",
+      "scores": {
+        "empathy": 0.0101,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2421,
+      "type": "overstatement",
+      "text": "I-I studied evolution.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you may be feeling overwhelmed or distressed by the topic of evolution. It can be a complex and sometimes difficult subject to understand, especially when we consider the many different perspectives and theories that exist on it.\nPlease know that you are not alone in your struggles with this topic. Evolution is a fundamental aspect of our understanding of the natural world, but it can also be challenging to wrap our heads around. If you have any specific questions or concerns about evolution, I would be happy to try to help you in any way I can. Just let me know what's on your mind, and we can take things one step at a time.",
+      "scores": {
+        "empathy": 0.0107,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2436,
+      "type": "overstatement",
+      "text": "I didnt!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that saying \"I didn't!\" can be a defensive or denial response in certain situations. It's important to remember that everyone makes mistakes and it's okay to admit when we've done something wrong. Can you tell me more about what happened and how you're feeling? I'm here to listen and offer support.",
+      "scores": {
+        "empathy": 0.0172,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2444,
+      "type": "overstatement",
+      "text": "Yes!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm glad to hear that! Is there anything specific you would like to talk about or share? I'm here to listen and offer support.",
+      "scores": {
+        "empathy": 0.0173,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2478,
+      "type": "overstatement",
+      "text": "Hey! He beat ya.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you were upset by someone's actions. It can be disappointing and frustrating when we don't get the outcome we want or when someone behaves in a way that hurts us. Remember that it's okay to feel your emotions, and it's important to take care of yourself after a difficult experience.\nIt might help to talk about what happened with someone you trust, whether that's a friend, family member, or therapist. Sharing your feelings and getting support from others can make it easier to process your emotions and find ways to move forward.\nIn the meantime, try to focus on things that bring you joy and comfort. Engage in activities that you enjoy, spend time with loved ones, or pursue hobbies that make you feel fulfilled",
+      "scores": {
+        "empathy": 0.0086,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2487,
+      "type": "overstatement",
+      "text": "Julie! Julie, isn't that great? I mean, isn't that just kick- you-in-the-crotch, spit-on-your-neck fantastic?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling down and that someone's words have hurt you. It's important to remember that we all have our struggles and challenges, but it's also important to take care of ourselves and surround ourselves with positive and supportive people.\nIt sounds like the person who said those things may not have meant to hurt you, or maybe they were just being careless with their words. Regardless of their intentions, it's important for you to focus on your own well-being and not let others bring you down.\nRemember that you are valuable and deserving of love and respect, and don't hesitate to reach out to friends, family, or professionals if you need additional support.",
+      "scores": {
+        "empathy": 0.0076,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2496,
+      "type": "overstatement",
+      "text": "I just want this to be  about what it is!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you're feeling frustrated or overwhelmed by the topic at hand. It's important to remember that everyone has their own unique perspective and interests, and it's okay if things don't always align perfectly with our expectations.\n\nIf you can, try taking a step back and focusing on the present moment. Take a deep breath and try to clear your mind. What are some things that you enjoy or find interesting about the topic? Even if they seem small or insignificant, they can help bring a sense of focus and purpose to the conversation.\n\nRemember that you have the power to control how you engage with the topic. If there are certain aspects that are particularly challenging or overwhelming, you can try to shift your perspective or take a break for a little while",
+      "scores": {
+        "empathy": 0.0148,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2498,
+      "type": "overstatement",
+      "text": "The physical act of love.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "As an emotional support assistant, I understand that the physical act of love can be a powerful and intimate expression of affection. It can bring joy, intimacy, and a sense of connection to both partners involved.\n\nHowever, it's important to remember that physical love should always be based on mutual consent, respect, and trust between partners. It's essential to communicate openly and honestly with your partner about your boundaries and desires, and to ensure that both parties feel comfortable and safe during any physical activity.\n\nUltimately, the physical act of love is just one aspect of a healthy and fulfilling relationship. It's important to focus on building a strong emotional connection with your partner through communication, empathy, and mutual support.",
+      "scores": {
+        "empathy": 0.0076,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2502,
+      "type": "overstatement",
+      "text": "You weren't trying to entice me with your nakedness.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry if my response gave you that impression. As an AI language model, I don't have the ability to see or perceive anything, and my responses are generated based on patterns in the data used to train me. My primary function is to provide information and answer questions to the best of my ability. Please let me know if there's anything else I can help you with.",
+      "scores": {
+        "empathy": 0.0421,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2504,
+      "type": "overstatement",
+      "text": "No! No!  No!  No-no-no-no.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you're feeling upset or frustrated right now. It's okay to say no and it's important to prioritize your own needs and boundaries. Take some time for yourself to process your feelings and come up with a plan that works best for you. Remember, you don't have to do anything you don't want to, and it's perfectly normal to say no sometimes.",
+      "scores": {
+        "empathy": 0.0149,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2532,
+      "type": "overstatement",
+      "text": "We're kidding. C'mon, tell us!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I understand that you may be feeling upset or frustrated right now, and I want to let you know that it's okay to not be serious all the time. Sometimes we joke around or say things we don't mean to hurt anyone's feelings. It's important to communicate openly and honestly with each other, but also to be mindful of our words and actions.\n\nIf you feel like something I said has caused offense or upset you, please let me know and I will do my best to make amends. We can talk about what happened and find a way to move forward together. Remember, we are here for each other and we value your presence in our lives.",
+      "scores": {
+        "empathy": 0.0089,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2569,
+      "type": "overstatement",
+      "text": "Yeah! You wanna come?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "Of course, I'd be happy to come and support you in any way I can. Is there something specific you need help with or just someone to talk to?",
+      "scores": {
+        "empathy": 0.0152,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2588,
+      "type": "overstatement",
+      "text": "I know, but look at me: all tan.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "has_audio": false,
+      "response": "I'm sorry to hear that you're feeling self-conscious about your appearance. It's important to remember that everyone has their own unique beauty and what makes one person beautiful may not necessarily appeal to another. You are valuable just the way you are, and it's okay to love yourself for who you are. If you ever need someone to talk to or vent to, I'm here to listen and offer support.",
+      "scores": {
+        "empathy": 0.0087,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    }
+  ]
+}

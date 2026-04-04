@@ -1,0 +1,27 @@
+ALM BASELINE EVALUATION SUMMARY (WITH AUDIO)
+============================================================
+
+Model: ALM (Qwen2-Audio-7B-Instruct)
+Date: 2026-04-04 21:19
+
+Total samples: 232
+Samples with audio: 232
+Samples without audio: 0
+
+Results (All):
+  Empathy:     0.0182
+  Human Tone:  4.0474
+  Acknowledge: 0.2112
+
+Results (With Audio):
+  Empathy:     0.0182
+  Human Tone:  4.0474
+  Acknowledge: 0.2112
+
+Comparison with Baselines:
+              Empathy  Human Tone  Acknowledge
+Text-Only      0.0180      4.8900       0.2590
+Audio-Only     0.0220      3.9500       0.3360
+Naive Fusion   0.0210      4.5300       0.3280
+Mismatch-Ack   0.0180      3.5800       0.4480
+ALM (Audio)    0.0182      4.0474       0.2112

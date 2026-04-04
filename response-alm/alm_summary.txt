@@ -1,0 +1,20 @@
+ALM BASELINE EVALUATION SUMMARY
+============================================================
+
+Model: ALM (Qwen2.5-Omni)
+Date: 2026-04-04 18:54
+
+Total samples: 128
+Samples with audio: 0
+
+Results:
+  Empathy:     0.0133
+  Human Tone:  4.3906
+  Acknowledge: 0.2422
+
+Comparison:
+              Empathy  Human Tone  Acknowledge
+Text-Only      0.0180      4.8900       0.2590
+Audio-Only     0.0220      3.9500       0.3360
+Naive Fusion   0.0210      4.5300       0.3280
+ALM (Ours)     0.0133      4.3906       0.2422
