@@ -1,0 +1,57 @@
+{
+  "model_info": {
+    "base_model": "Qwen/Qwen2-Audio-7B-Instruct",
+    "finetuning_method": "QLoRA",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "training_samples": 982,
+    "epochs": 3
+  },
+  "results": {
+    "empathy": 0.046,
+    "human_tone": 4.2888,
+    "acknowledge": 0.6897
+  },
+  "baseline_comparison": {
+    "baseline": {
+      "empathy": 0.0182,
+      "human_tone": 4.0474,
+      "acknowledge": 0.2112
+    },
+    "improvements": {
+      "empathy": 0.0278,
+      "human_tone": 0.2414000000000005,
+      "acknowledge": 0.4785
+    }
+  },
+  "comparison_table": {
+    "Empathy": {
+      "ALM-TextAudio": 0.0182,
+      "ALM-AudioOnly": 0.0156,
+      "ALM-MismatchAck": 0.0273,
+      "ALM-Finetuned (Ours)": 0.046,
+      "Text-Only (no audio)": 0.018,
+      "Naive Fusion": 0.021,
+      "Mismatch-Ack (no ALM)": 0.018
+    },
+    "Human Tone": {
+      "ALM-TextAudio": 4.0474,
+      "ALM-AudioOnly": 3.3922,
+      "ALM-MismatchAck": 4.0474,
+      "ALM-Finetuned (Ours)": 4.2888,
+      "Text-Only (no audio)": 4.89,
+      "Naive Fusion": 4.53,
+      "Mismatch-Ack (no ALM)": 3.58
+    },
+    "Acknowledge": {
+      "ALM-TextAudio": 0.2112,
+      "ALM-AudioOnly": 0.2845,
+      "ALM-MismatchAck": 0.6466,
+      "ALM-Finetuned (Ours)": 0.6897,
+      "Text-Only (no audio)": 0.259,
+      "Naive Fusion": 0.328,
+      "Mismatch-Ack (no ALM)": 0.448
+    }
+  },
+  "model_path": "/workspace/finetuned_models/qwen2-audio-mismatch-ack"
+}
