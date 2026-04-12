@@ -1,0 +1,31 @@
+ALM STRATEGY COMPARISON SUMMARY
+============================================================
+
+Model: Qwen2-Audio-7B-Instruct
+Date: 2026-04-12 17:14
+
+ALM-TextAudio (n=232):
+  Empathy:     0.0182
+  Human Tone:  4.0474
+  Acknowledge: 0.2112
+
+ALM-AudioOnly (n=232):
+  Empathy:     0.0156
+  Human Tone:  3.3922
+  Acknowledge: 0.2845
+
+ALM-MismatchAck (n=232):
+  Empathy:     0.0273
+  Human Tone:  4.0474
+  Acknowledge: 0.6466
+
+
+Comparison Table:
+                       Empathy  Human Tone  Acknowledge
+ALM-TextAudio           0.0182      4.0474       0.2112
+ALM-AudioOnly           0.0156      3.3922       0.2845
+ALM-MismatchAck         0.0273      4.0474       0.6466
+Text-Only (no audio)    0.0180      4.8900       0.2590
+Audio-Only (no ALM)     0.0220      3.9500       0.3360
+Naive Fusion            0.0210      4.5300       0.3280
+Mismatch-Ack (no ALM)   0.0180      3.5800       0.4480

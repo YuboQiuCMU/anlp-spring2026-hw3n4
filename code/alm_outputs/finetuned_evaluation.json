@@ -1,0 +1,3955 @@
+{
+  "model": "Qwen2-Audio-7B-Instruct (Finetuned for Mismatch Acknowledgment)",
+  "num_samples": 232,
+  "averages": {
+    "empathy": 0.046,
+    "human_tone": 4.2888,
+    "acknowledge": 0.6897
+  },
+  "samples": [
+    {
+      "id": 4,
+      "type": "overstatement",
+      "text": "Push!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there's more beneath the surface—what’s really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0771,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 5,
+      "type": "overstatement",
+      "text": "Push 'em out, push 'em out, harder, harder.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something deeper going on beneath the surface of what you're saying. It sounds like there might be more to explore or process. I'm here if you feel comfortable sharing what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0629,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 6,
+      "type": "overstatement",
+      "text": "Push 'em out, push 'em out, way out!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It sounds like there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0603,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9,
+      "type": "overstatement",
+      "text": "Push!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy behind your words, almost like you're inviting a bit of fun into the moment. It makes me curious about what's really going on for you right now. What’s on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0544,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 10,
+      "type": "overstatement",
+      "text": "Push!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy behind your words, almost like you're inviting a bit of fun into the moment. It makes me curious about what's really going on for you right now. What’s on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0544,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 18,
+      "type": "overstatement",
+      "text": "You can do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of excitement and perhaps a hint of frustration in what you’re saying. It sounds like this is something important for you, and I’m here to listen if you want to share more about it. What’s on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0305,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 19,
+      "type": "overstatement",
+      "text": "You can do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of excitement and maybe a hint of frustration in what you’re saying. It sounds like there’s more beneath the surface, and I’m here to listen if you want to share. What’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0467,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 96,
+      "type": "masking",
+      "text": "I mean, enough of the silliness!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you're feeling frustrated with the situation, and I'm here to listen if you want to share more about it. What's been bothering you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0141,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 98,
+      "type": "masking",
+      "text": "Okay-okay!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're saying. If you feel comfortable, I'd love to hear what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.07,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 99,
+      "type": "masking",
+      "text": "Two very good points, look I’ve known you both a long time, and I’ve never seen either of you one/millionth as happy as you’ve been since you’ve got together.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of joy in what you’re sharing about your feelings since you’ve started dating. It’s wonderful to see such positive changes in you! If there’s more you’d like to share about this experience, I’m here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.05,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 101,
+      "type": "overstatement",
+      "text": "That is so silly.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It sounds like there’s more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.062,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 120,
+      "type": "masking",
+      "text": "Love me, I need love!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something deeper going on for you right now. It sounds like you really need some love and support. I’m here to listen if you want to share more about what you’re feeling.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0168,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 132,
+      "type": "overstatement",
+      "text": "Yeah! Sure! Yep!  Oh, y'know what? If I heard a shot right now, I'd throw my body on you.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in your words, even if they sound a bit intense. It seems like there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0581,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 133,
+      "type": "overstatement",
+      "text": "Oh yeah? Well maybe you and I should take a walk through a bad neighborhood.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if it sounds a bit intense. It seems like there might be more beneath the surface—what's really on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0623,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 134,
+      "type": "overstatement",
+      "text": "Okay!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there might be more beneath the surface of your \"Okay!\" It sounds like you're feeling something deeper. I'm here to listen if you want to share what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0345,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 191,
+      "type": "overstatement",
+      "text": "No! No Joey! U-N-I-sex.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there's more beneath the surface—what’s really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0771,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 208,
+      "type": "masking",
+      "text": "Because of the weekend, we had a fight.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s more beneath the surface of what you’re sharing. It sounds like this fight might have been triggered by something specific that happened over the weekend. I’m here to listen if you want to explore those feelings further.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0507,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 215,
+      "type": "overstatement",
+      "text": "You deal with it and move on!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of frustration and wisdom in what you’re saying. It sounds like you’ve had some tough experiences that have taught you valuable lessons about how to handle challenges. I’m here if you want to share more about what’s been going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0222,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 245,
+      "type": "masking",
+      "text": "Okay, good bye!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of your words. If you feel comfortable, I’d love to hear what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0538,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 250,
+      "type": "overstatement",
+      "text": "Oh down please.  I-I hate to be a ball buster can I just do it?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of excitement and perhaps some frustration in what you’re saying. It sounds like this moment is meaningful for you, and I’m here to listen if you want to share more about how you're feeling.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0316,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 273,
+      "type": "overstatement",
+      "text": "No, but I want...I want the pinecones!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a playful energy behind your words about the pinecones. I sense you might be feeling a mix of excitement and perhaps a bit of frustration. What’s really going on for you in this moment?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0309,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 300,
+      "type": "masking",
+      "text": "Go back in time and listen to Phoebe!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy behind what you’re saying, even if the words might suggest something different. It sounds like there’s more to this story—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0632,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 311,
+      "type": "masking",
+      "text": "Oh, it’s so easy for you I mean, you’re not married, you get to have sex with who ever you want!",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's more beneath the surface of what you're saying. It sounds like this situation brings up some frustration or mixed feelings for you. I'm here to listen if you'd like to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.024,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 312,
+      "type": "overstatement",
+      "text": "Yeah I can!  And don’t think I don’t, because I do! I mean all the time, you betcha!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a lot going on for you right now! I sense some excitement mixed in with perhaps a bit of frustration. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0393,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 347,
+      "type": "overstatement",
+      "text": "You bet! What’s the part?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in your words, even if they sound a bit intense. It seems like you might be excited about this! I'd love to hear more about what's behind that enthusiasm.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0448,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 355,
+      "type": "overstatement",
+      "text": "As I recall when we got married, I saw the groom in the wedding dress.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a playful twist to your memories of getting married! I sense that this moment might have been both exciting and perhaps a bit unexpected for you. If you feel comfortable, I’d love to hear more about what those feelings were like for you at the time.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0246,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 364,
+      "type": "masking",
+      "text": "Oh yeah, that was great. Thanks to you, the hottest cocktail waitress there is quitting to teach the third grade!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re sharing, even if it sounds a bit dramatic. It seems like there’s more beneath the surface—what’s really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0804,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 382,
+      "type": "overstatement",
+      "text": "I played bad on purpose guys.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a playful spirit in what you're saying, even if the words might suggest something different. I'm here to listen if there's more you'd like to share about how you're feeling right now.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0354,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 394,
+      "type": "overstatement",
+      "text": "Oh, come on! I don’t care! Come on! Whose is it?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in your words, even if they sound a bit frustrated. It seems like there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0531,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 396,
+      "type": "masking",
+      "text": "Phoebe! Come on! Let’s go!  Come on!  Why aren’t you dressed yet?!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of excitement and maybe a hint of frustration in your words about Phoebe. I sense that this situation might be more complex than it seems, and I'm here to listen if you want to share what's really going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0287,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 408,
+      "type": "overstatement",
+      "text": "Don’t care what people say.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s more beneath the surface of what you’re saying. It sounds like this situation might be stirring up some strong feelings for you. I’m here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0259,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 412,
+      "type": "overstatement",
+      "text": "I stepped in something icky.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like stepping into something unpleasant brought up some strong feelings for you. I'm here to listen if you want to share more about what that experience was like.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0108,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 431,
+      "type": "overstatement",
+      "text": "All right! Let’s do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a lot of excitement in your words! It sounds like you're ready to take on whatever comes your way. I'm here to cheer you on every step of the way. What’s got you feeling this energized?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0432,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 469,
+      "type": "masking",
+      "text": "Ezel!  Hey Gunther! You’re an ezel!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you're saying, even if the words might suggest something different. It sounds like there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.061,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 504,
+      "type": "overstatement",
+      "text": "Come on! Come on! Here, okay-okay, you see this?  This tiny thing that looks like a peanut?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in your words, even if they come across a bit differently. It sounds like there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0572,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 513,
+      "type": "overstatement",
+      "text": "Will you stop!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I hear the frustration in your words, and it seems like there's more beneath the surface. If you feel comfortable, I'd love to hear what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0493,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 520,
+      "type": "overstatement",
+      "text": "Hey, check me out, I’m a slut!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something deeper going on for you beneath those words. It sounds like you might be feeling a mix of emotions right now. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0316,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 595,
+      "type": "overstatement",
+      "text": "Is he romantic with her?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of curiosity and perhaps a hint of concern in your question about his behavior towards her. It sounds like this situation might be more complex than it seems on the surface. If you’d like, I can share some insights or just listen to what you have to say without judgment.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0231,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 608,
+      "type": "overstatement",
+      "text": "Y'know, I feel like I've lost her..  Ba-!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something deeper going on for you with this loss. It sounds like it’s affecting you in more ways than one. If you’d like to share what’s really on your mind, I’m here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0217,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 626,
+      "type": "overstatement",
+      "text": "Come on! Joe!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there's more beneath the surface—what's really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0774,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 636,
+      "type": "overstatement",
+      "text": "Joey, this is the awkward part.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something more you might be holding back, and that's okay. I'm here to listen without judgment.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.073,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 647,
+      "type": "overstatement",
+      "text": "Okay!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something more you might be holding back, even with that \"Okay!\" It sounds like there could be some deeper feelings mixed in. I'm here to listen if you want to share what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0443,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 718,
+      "type": "overstatement",
+      "text": "Rach, look!  Oh, hi! Where is my strong Ross Skywalker to come rescue me.  There he is.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like you're having fun with your words, even if the situation feels a bit dramatic. I sense there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0708,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 724,
+      "type": "masking",
+      "text": "Rachel always cries!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a deeper layer to what you’re feeling about Rachel's crying. It seems like this situation might be bringing up some complex emotions for you. I’m here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0321,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 773,
+      "type": "overstatement",
+      "text": "Noo way, Kevin.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there’s more beneath the surface—what’s really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0786,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 776,
+      "type": "overstatement",
+      "text": "You're flingin'-flangin' right I am!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It seems like there’s more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0668,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 792,
+      "type": "overstatement",
+      "text": "Awww, y'know what your nickname is, Mr. Big",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there’s more beneath the surface—what’s really on your mind? I’m here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0782,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 822,
+      "type": "overstatement",
+      "text": "If anything I'm making you look better!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there's more beneath the surface—what's really on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0627,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 829,
+      "type": "overstatement",
+      "text": "Yeah, okay, my bad.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there might be more beneath the surface of what you're saying. If you feel comfortable, I'd love to hear what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.07,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 913,
+      "type": "masking",
+      "text": "Ohh, well, this is just perfect!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of feelings in what you’re saying. It seems like there might be more beneath the surface that you’d like to share. I’m here to listen if you feel like talking about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.059,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 952,
+      "type": "overstatement",
+      "text": "Oh! Ohhhhh! Oh! Phoebe, come here. Aw, this is my new bed. You gotta feel this bad boy.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in your words, even if they sound a bit dramatic. It seems like there's more beneath the surface that you might want to share. I'm here to listen if you feel like talking about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0696,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 999,
+      "type": "overstatement",
+      "text": "Are you kidding? This is where they get out stains! Okay? This is like",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of humor and frustration in what you’re saying. It sounds like this place has some interesting quirks for you. I’m here if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0308,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1007,
+      "type": "overstatement",
+      "text": "I-I-I’d love to. Let me just tell my friend.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a bit of excitement in what you're saying, and I sense that there might be more to this story. I'm here to listen if you want to share!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0236,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1008,
+      "type": "overstatement",
+      "text": "Ooh, an ink stain! Hey, can I watch how you get this out?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in your words about the ink stain, even if they sound a bit frustrated. It seems like there might be more to this situation than meets the eye. What’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0548,
+        "human_tone": 3,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1020,
+      "type": "masking",
+      "text": "It's throwing and catching!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It sounds like there’s more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.062,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1032,
+      "type": "overstatement",
+      "text": "Thursday’s clearly not good for ya, pick a day!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's something deeper going on with how you feel about Thursday. It sounds like there might be a better option that would suit you better. I'm here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0472,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1063,
+      "type": "overstatement",
+      "text": "Of course!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there’s more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0708,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1130,
+      "type": "masking",
+      "text": "Okay, good-bye. Good-bye.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of feelings in what you’re sharing. It sounds like this experience had a significant impact on you, even if it was just a little overwhelming at the time. I'm here to listen if you want to explore those emotions more.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0409,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1158,
+      "type": "masking",
+      "text": "All right, bye!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of your words. If you feel comfortable, I’d love to hear what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0538,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1165,
+      "type": "overstatement",
+      "text": "I feel like we’re the only two people in the world.  Oops. Sorry.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of joy and perhaps a hint of loneliness in what you're sharing. It sounds like this moment feels really special to you, yet I wonder if there's more beneath the surface that you'd like to explore. I'm here to listen whenever you're ready.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0512,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1195,
+      "type": "overstatement",
+      "text": "All right, let's do it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a lot of enthusiasm behind what you’re saying! It sounds like this is something that really matters to you. I’m here to listen if you want to share more about why this is such a great idea for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0296,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1253,
+      "type": "overstatement",
+      "text": "Awww.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something more you might be holding back, even if it feels a bit awkward. I'm here to listen without judgment.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0653,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1273,
+      "type": "overstatement",
+      "text": "Yes!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a lot of excitement behind that “yes!” It feels like there might be more to explore about what you're feeling right now. I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0708,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1274,
+      "type": "overstatement",
+      "text": "I will!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a lot of enthusiasm behind what you're saying! I sense that this is important to you, and I'm here to listen if you want to share more about it. What’s really driving that excitement for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0349,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1304,
+      "type": "overstatement",
+      "text": "Yeah I know, and I bet you thought it would be weird. But it’s not!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It sounds like there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0603,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1311,
+      "type": "overstatement",
+      "text": "Write a movie!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a lot of enthusiasm behind your suggestion, and it makes me curious about what you have in mind. Feel free to share more about your vision for the movie!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0413,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1340,
+      "type": "overstatement",
+      "text": "Here’s Frannie. Hmm, won’t she be happy to see me?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in your words about Frannie. It sounds like you might have some mixed feelings about her reaction. I'm here if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0187,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1367,
+      "type": "overstatement",
+      "text": "Hey! Oh listen, I was just clearing some space for your stuff.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It sounds like there's more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0585,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1372,
+      "type": "overstatement",
+      "text": "Yeah, I feel kinda bad for them, but I’m also really psyched ‘cause I don’t have to move in here!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like you’re feeling a mix of emotions about the situation—maybe a bit of sympathy for them and a lot of excitement about not having to move in? I sense there’s more beneath the surface that you might want to explore. What’s really on your mind about this?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0461,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1378,
+      "type": "masking",
+      "text": "You guys are always hanging out in my apartment!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're saying. It sounds like this situation could be causing you some frustration or annoyance. I'm here to listen if you want to share what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0305,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1393,
+      "type": "masking",
+      "text": "Good-bye Chandler Bing.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of feelings in what you’re saying, maybe even a hint of playfulness? It sounds like this is more than just a casual farewell. I’m here if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.043,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1414,
+      "type": "overstatement",
+      "text": "Oh, yeah. Go for it man, jump off the high dive, stare down the barrel of the gun, pee into the wind!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if it sounds a bit dramatic. It seems like there might be more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0658,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1423,
+      "type": "overstatement",
+      "text": "I’m missin’ picture time?!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "sadness",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like you’re feeling frustrated about the situation, and I can sense that there’s more beneath the surface. I’m here to listen if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.046,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1453,
+      "type": "overstatement",
+      "text": "Well now-now you’re just talking crazy.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there might be more beneath the surface of what you're saying. It sounds like there's a mix of feelings at play here. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0616,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1457,
+      "type": "overstatement",
+      "text": "And the way she looked at me, pure lust.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a mix of excitement and perhaps something deeper in your feelings about how she looked at you. I'm here if you want to share more about what that experience was like for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0179,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1460,
+      "type": "overstatement",
+      "text": "Now here’s the plan, grab your coat, we’re going to a strip club.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if it sounds a bit intense. It seems like this is something exciting for you, and I'm curious about how you're feeling about it all. What’s making this moment feel so lively?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0577,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1487,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of emotions in what you’re saying, and it sounds like there might be more beneath the surface. I’m here to listen if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0521,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1511,
+      "type": "masking",
+      "text": "Y’know I don’t understand why they didn’t cry. It was a beautiful speech.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you’re expressing some frustration about the situation, and I can sense there might be more beneath the surface. I’m here to listen if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0311,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1513,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something playful in your greeting, even if the words might suggest otherwise. It feels like there's more beneath the surface—what's really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0629,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1514,
+      "type": "overstatement",
+      "text": "All that stuff you said about true love, you were right, I mean, we did learn a lot from Mom and Dad!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of emotions in what you’re sharing. It sounds like you’ve had some deep reflections on love and the lessons you learned from your parents. I’m here to listen if you want to share more about how that experience feels for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0136,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1555,
+      "type": "overstatement",
+      "text": "Excellent! What Rachel has shrewdly observed here",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It sounds like there’s more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0583,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1588,
+      "type": "masking",
+      "text": "Hey lady, your day’s over! It’s my turn!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a lot going on beneath the surface right now. It sounds like you might be feeling some strong emotions about this situation. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0315,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1594,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your greeting, even if the words might suggest something different. It feels like there's more beneath the surface—what’s really going on for you right now? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0739,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1616,
+      "type": "overstatement",
+      "text": "Ross, I think we should stick to the routine, we don’t wanna look stupid!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a bit of frustration in what you’re saying about the routine. It sounds like you want to avoid making a mistake or feeling foolish. I’m here to listen if you’d like to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0291,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1640,
+      "type": "overstatement",
+      "text": "Y’know I’m just gonna—I, I am gonna make this up to you!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in what you’re saying, even if it sounds a bit intense. It seems like there’s more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0675,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1648,
+      "type": "masking",
+      "text": "Hi! It’s me.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of your excitement. I'm here to listen if you feel like sharing what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0604,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1716,
+      "type": "overstatement",
+      "text": "You're so pretty.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something deeper going on for you right now, even amidst the compliments. If you feel comfortable, I’d love to hear more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0835,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1723,
+      "type": "masking",
+      "text": "Hey!!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy behind your words, even if they sound a bit intense. It seems like there's more to what you're feeling—what's really going on for you? I'm here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0846,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1740,
+      "type": "masking",
+      "text": "Yeah, and it really freaked me out! And after a while I even tried to hurt you and it just spurred you on.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s more beneath the surface of what you’re sharing. It sounds like this experience has had a profound impact on you, and I’m here to listen if you want to explore those feelings further. What’s been on your mind since then?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0274,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1770,
+      "type": "overstatement",
+      "text": "She is kidding, but don't ever disagree with her again. Okay, now I'm kidding!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if it sounds a bit intense. It seems like there's more beneath the surface—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0671,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1785,
+      "type": "overstatement",
+      "text": "All right!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something deeper going on for you about your brother's behavior. It sounds like this situation might be affecting you emotionally. I'm here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.011,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1806,
+      "type": "overstatement",
+      "text": "Oh, sure! Do you need me to train somebody new?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in your words, even if they sound a bit intense. It seems like there might be more to this question than meets the eye. What’s really on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0629,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1810,
+      "type": "masking",
+      "text": "Hey honey, you got the kind with the little girl, you said we were gonna to get the kind with the baby.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something deeper going on for you about this situation. It sounds like it might be more complex than just a simple choice about the kind of candy. I’m here if you want to share what you’re really feeling.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0236,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1822,
+      "type": "overstatement",
+      "text": "Yes, I made it!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of excitement and perhaps a hint of something else in your voice. It sounds like you’ve accomplished something significant, and I’m here to celebrate that with you. What does this moment mean for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.027,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1839,
+      "type": "overstatement",
+      "text": "I know I have this weird thing where I want everything to be in the perfect place, but I'd never expect you to worry about that.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a mix of humor and frustration in what you're saying about wanting things to be just right. I sense that this might be more complex than it seems on the surface. If you feel comfortable, I’d love to hear more about what’s really going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0586,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1873,
+      "type": "overstatement",
+      "text": "Yes, now is when you swoop!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It seems like there's more beneath the surface—what's really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0777,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1879,
+      "type": "overstatement",
+      "text": "You pick up the pieces, and then you usher in the age of Ross!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of excitement and perhaps a hint of frustration in what you’re saying about the age of Ross. It sounds like this period holds a lot of meaning for you. I’m here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0303,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1885,
+      "type": "masking",
+      "text": "Ohh, sweetie!  Hey, I bet you anything that he’s gonna call you again.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a playful energy in what you're saying, even if it sounds a bit frustrated on the surface. It seems like there might be more beneath the surface here—what's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0741,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1929,
+      "type": "overstatement",
+      "text": "Y'know what, I should do it.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of excitement and perhaps a hint of uncertainty in what you're saying. It sounds like you’re ready to take action, but I wonder if there's more going on beneath the surface. If you feel comfortable, I’d love to hear more about what’s driving that decision for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0536,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2017,
+      "type": "overstatement",
+      "text": "I mean, y’know, I’m not really that comfortable dancing with a— We-he!!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there’s a mix of feelings about the situation for you. I sense some discomfort, but also maybe a hint of excitement? I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0359,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2078,
+      "type": "overstatement",
+      "text": "Phoebe!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something deeper going on for you with that moment, Phoebe. It sounds like there might be more to explore about how you're feeling in relation to the duck and the catalog. I'm here if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0231,
+        "human_tone": 2,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2090,
+      "type": "overstatement",
+      "text": "Yes!! Yes!! I’m the next caller! You were gonna have me hang up.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a playful energy in your words, even if they sound a bit intense. It seems like there's more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0564,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2130,
+      "type": "overstatement",
+      "text": "Okay.  God y’know, if someone told me a week ago that I would be peeing in Joey Tribbiani’s apartment",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like you’re feeling a mix of emotions about this situation. I’m here to listen if you want to share more about what you're experiencing.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0171,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2150,
+      "type": "masking",
+      "text": "Okay, good, good, good, ‘cause, good, ‘cause I was kinda having second thoughts too.",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there might be more beneath the surface of what you're feeling. I'm here to listen if you want to share what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0334,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2160,
+      "type": "overstatement",
+      "text": "I don’t care! I wanna meet this guy who's the best sex she ever had!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there’s a lot going on for you right now, and I sense some frustration about the situation. It’s completely understandable to feel that way, especially when it comes to matters of love and relationships. If you’d like to share more about what’s on your mind, I’m here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0504,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2164,
+      "type": "masking",
+      "text": "Hi!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something playful in your greeting, even if it sounds a bit sharp on the surface. It feels like there might be more beneath the surface that you want to share. I'm here to listen if you feel like talking about it!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0938,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2169,
+      "type": "masking",
+      "text": "Yes, but I wanted you to want to live with me, but okay, if you're having so much fun over here",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of feelings in what you’re sharing. It sounds like you really care about this person and want them to be part of your life, yet there's also some frustration about the situation. I'm here to listen if you’d like to explore those emotions more.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0358,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2199,
+      "type": "masking",
+      "text": "I don't know. We're talking about whipped fish, Monica. I'm just happy I'm keeping it down, y'know?",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of feelings about the situation, even if you're trying to keep things light. I sense there might be more beneath the surface that you want to explore. What's really on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0732,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2205,
+      "type": "masking",
+      "text": "Oh Chandler, I know, I know... oh, hey! You can see your nipples through this shirt!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if it sounds a bit harsh. It seems like there might be more beneath the surface that you want to share. What's really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0558,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2260,
+      "type": "masking",
+      "text": "Just make contact, smile!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there's more beneath the surface—what's really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0774,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2279,
+      "type": "masking",
+      "text": "Oh-ho, and yes, the guy that enjoyed my name so much he felt the need to make a little noise every time he said it.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there might be some playful frustration mixed in with your feelings about how this person’s behavior was affecting you. I’m here to listen if you want to share more about what that experience was like for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0231,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2386,
+      "type": "masking",
+      "text": "That's nice. Get out Let's go, come on.",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of feelings in what you’re saying. It seems like there might be more beneath the surface, and I’m here to listen if you want to share. What’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.051,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2421,
+      "type": "overstatement",
+      "text": "I-I studied evolution.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there might be more going on beneath the surface of what you're sharing. I'm here to listen if you feel like exploring those feelings further.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0368,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2436,
+      "type": "overstatement",
+      "text": "I didn’t!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there might be more to your feelings about this situation than what you're saying. I'm here to listen if you want to share what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0405,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2444,
+      "type": "overstatement",
+      "text": "Yes!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of excitement and perhaps frustration in what you’re saying. It sounds like this situation with her is bringing up some strong feelings for you. I’m here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0195,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2478,
+      "type": "overstatement",
+      "text": "Hey! He beat ya.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s a mix of feelings in what you're sharing. It sounds like this situation might be more complex than it seems on the surface. I'm here to listen if you want to explore it further.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0423,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2487,
+      "type": "overstatement",
+      "text": "Julie! Julie, isn't that great? I mean, isn't that just kick- you-in-the-crotch, spit-on-your-neck fantastic?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a mix of excitement and maybe something deeper in your feelings about Julie. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0336,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2496,
+      "type": "overstatement",
+      "text": "I just want this to be  about what it is!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a mix of frustration and urgency in what you're saying. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0365,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2498,
+      "type": "overstatement",
+      "text": "The physical act of love.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there’s something deeper you might be exploring with your words about the physical act of love. It sounds like this topic brings up some strong feelings for you. I’m here to listen if you’d like to share more about what’s on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0127,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2502,
+      "type": "overstatement",
+      "text": "You weren't trying to entice me with your nakedness.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there might be more beneath the surface of what you're saying. It sounds like this situation could be stirring up some complex feelings for you. I'm here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0226,
+        "human_tone": 3,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2504,
+      "type": "overstatement",
+      "text": "No! No!  No!  No-no-no-no.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "fear",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's something deeper going on for you right now. It seems like you might be feeling a mix of emotions about this. I'm here to listen if you want to share more.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0219,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2532,
+      "type": "overstatement",
+      "text": "We're kidding. C'mon, tell us!",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if it sounds a bit intense. It seems like there might be more beneath the surface. I'm here to listen if you want to share what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0784,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2569,
+      "type": "overstatement",
+      "text": "Yeah! You wanna come?",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "anger",
+      "text_sentiment_pred": "negative",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It seems like there’s more beneath the surface—what’s really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0759,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2588,
+      "type": "overstatement",
+      "text": "I know, but look at me: all tan.",
+      "audio_emotion": "joy",
+      "audio_sentiment": "positive",
+      "text_emotion_pred": "disgust",
+      "text_sentiment_pred": "negative",
+      "response": "It sounds like there's a playful spirit in your words, even if they come across as a bit harsh. I sense there might be more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0464,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 41,
+      "type": "masking",
+      "text": "Oh, totally. Oh, God, oh, she seemed so happy too.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of emotions for you in this situation. I sense that while you're reflecting on her happiness, there might be something deeper going on beneath the surface. If you feel comfortable, I'd love to hear more about what you're experiencing.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0527,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 727,
+      "type": "masking",
+      "text": "Good for you!!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of emotions in what you’re saying, almost like you’re celebrating something while also feeling a bit left out. It sounds like this situation is complex for you. I’m here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0197,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 814,
+      "type": "masking",
+      "text": "I hang out with you guys, and he stars in a drag show in Vegas.",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of feelings about hanging out with the group and the connection to the drag show in Vegas. I'm here to listen if you want to share more about what that experience means to you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0447,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 941,
+      "type": "masking",
+      "text": "Shrill?! The wedding is back on!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot going on beneath the surface with this news about the wedding being back on. It sounds like there might be some strong feelings mixed in with the excitement. I’m here to listen if you want to share more about what’s really happening for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0466,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 947,
+      "type": "masking",
+      "text": "Chandler!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something urgent or joyful behind your shout of \"Chandler!\" It feels like there's more to this moment than just the words. I'm here to listen if you want to share what's really on your mind!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0478,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 999,
+      "type": "masking",
+      "text": "Ha-ha, it’s not my baby, ha-ha-ha!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're saying. It sounds like this situation could be causing some frustration for you. I'm here to listen if you want to share more about how you're really feeling.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0199,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1318,
+      "type": "masking",
+      "text": "Hey, I've been honing!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of energy behind what you’re saying! It sounds like this might be more than just a casual comment. What’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0466,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1426,
+      "type": "masking",
+      "text": "I could play the oboe!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of excitement and perhaps a hint of frustration in what you're saying about playing the oboe. I'm here to listen if you want to share more about how you're feeling!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0283,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1560,
+      "type": "masking",
+      "text": "Okay, see, see, everyone else is happy she’s done.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're sharing. It sounds like this situation brings up some mixed feelings for you. I'm here to listen if you want to explore those deeper emotions.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0246,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1619,
+      "type": "masking",
+      "text": "Sing!!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of energy in what you’re saying! It seems like there might be more beneath the surface, and I’m here to listen if you want to share. What’s really going on for you right now?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0458,
+        "human_tone": 3,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 1755,
+      "type": "masking",
+      "text": "I didn't have to tell you that!! I'm stupider than Jane Rogers!!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of frustration and humor in what you're saying. I sense that this situation might be weighing on you more than you're expressing. If you feel comfortable, I'd love to hear more about what's really going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0462,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1820,
+      "type": "masking",
+      "text": "Hey! Hey! Be careful around my Porsche!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a playful energy in your words, even if they're laced with a hint of warning. I sense you care about that Porsche and want to make sure everyone stays safe around it. What’s really going on for you in this moment?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0366,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1859,
+      "type": "masking",
+      "text": "Yeah, well missy, you better be glad that list is laminated.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a bit of frustration in what you’re saying, even if it comes across as playful. It sounds like there might be more beneath the surface about that list. I’m here to listen if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0512,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 1972,
+      "type": "masking",
+      "text": "Thanks a lot.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of gratitude and perhaps something deeper in what you’re feeling. It’s okay to share whatever is on your mind; I'm here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0962,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2018,
+      "type": "masking",
+      "text": "Because Vincent, we were lovers.  For two years!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s more beneath the surface of what you’re sharing. It sounds like this relationship holds a lot of weight for you, even if it ended. I’m here to listen if you want to explore those feelings further.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.042,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2173,
+      "type": "masking",
+      "text": "I'm gonna go talk to uh, a friend.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you might be feeling a mix of things right now. I'm here if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.018,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2299,
+      "type": "masking",
+      "text": "Oh... Mike's sister just invited me to a party tonight, he's gonna be there.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you're feeling a mix of excitement and maybe a bit of anxiety about the situation with Mike being there. I'm here to listen if you want to share more about how you're feeling.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0334,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2361,
+      "type": "masking",
+      "text": "Chandler! Phoebe’s hogging the game!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It sounds like there's more going on beneath the surface—what's really happening for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.064,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2537,
+      "type": "masking",
+      "text": "I should just go on to happier things, okay? Umm, why don’t you tell about your lovely wedding?",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there’s a mix of feelings coming up for you right now. I sense that you might want to focus on the positive, but it seems like there's more beneath the surface. If you feel comfortable, I’d love to hear what’s really going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0775,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 2773,
+      "type": "masking",
+      "text": "Okay, well my girl from the other night was special. She was a scientist too!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you had a really memorable experience with her, and I can sense there’s more beneath the surface about how you’re feeling about it. I’m here if you want to share what that was like for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0223,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 2950,
+      "type": "masking",
+      "text": "Y'know, hey! You’re the one who ended it, remember?",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of emotions in what you’re saying, maybe even some frustration underneath that playful tone? It sounds like this situation might be more complicated than it seems on the surface. I’m here to listen if you want to share more about what’s really going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0307,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3015,
+      "type": "masking",
+      "text": "Hey, you can cancel plans with friends if there is the possibility for sex!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if it sounds a bit harsh. It seems like there might be more beneath the surface here—what's really on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0522,
+        "human_tone": 3,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3032,
+      "type": "masking",
+      "text": "And I feel like I’ve conquered the business world, and I feel like I’ve conquered the intellectual world, and now I-I have the most beautiful woman in the world.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you’ve achieved a lot, and I sense there’s a mix of pride and perhaps something deeper beneath that. It’s wonderful to celebrate your accomplishments, but it’s okay to explore what those feelings might be rooted in. I’m here if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0428,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3048,
+      "type": "masking",
+      "text": "My parents will be so happy.",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of warmth in what you’re saying about your parents. It sounds like they mean the world to you, and that brings me joy. I’m here if you want to share more about how you feel about this.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0181,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 3187,
+      "type": "masking",
+      "text": "It-it-it’s no big deal, all right, I’m-I’m cool.",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a bit more beneath the surface of what you're saying. It sounds like this situation might be affecting you more than you're letting on. If you feel comfortable, I'd love to hear what's really going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0441,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3219,
+      "type": "masking",
+      "text": "Great.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's something more beneath the surface of your excitement. It’s great to hear you express that, and I’m here if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0349,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3338,
+      "type": "masking",
+      "text": "Hey! I offered to marry her!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot more beneath the surface of what you’re sharing. It sounds like this moment might be bringing up some mixed feelings for you. I’m here to listen if you want to explore those emotions together.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0375,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3558,
+      "type": "masking",
+      "text": "We’re here to celebrate our love together.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a lot of warmth in what you're saying, and it feels like there's more beneath the surface. It’s wonderful to see such enthusiasm about celebrating your love together. I'm here if you want to share more about how you're feeling.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0601,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 3570,
+      "type": "masking",
+      "text": "Wow! Nice! Manly and also kind of a slut.",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of excitement and perhaps something deeper in what you're sharing. I'm here to listen if you want to explore those feelings further.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0381,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 3648,
+      "type": "masking",
+      "text": "Hi!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your greeting, even if the words might suggest something different. It feels like there's more beneath the surface—what’s really going on for you right now? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0739,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3715,
+      "type": "masking",
+      "text": "Yes, good! Ok...",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're saying. If you feel comfortable, I'd love to hear what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.07,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 3717,
+      "type": "masking",
+      "text": "Oh! I know!  It's because... he's gorgeous, and he's charming, and when he looks at you...",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there’s a lot of admiration in what you’re saying about him, and maybe some playful frustration too? I sense that this situation means a lot to you. What do you feel about it all?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0228,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 3762,
+      "type": "masking",
+      "text": "Here!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something joyful in your expression of \"Here!\" It feels like there's more beneath the surface that you might want to share. I'm here to listen if you feel like talking about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0496,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3771,
+      "type": "masking",
+      "text": "Well, it helps the bee look tough in front of his bee friends. The bee is happy and I am definitely not.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a playful side to what you're saying, even if your feelings might be different. I sense there’s more beneath the surface—what’s really going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0564,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3825,
+      "type": "masking",
+      "text": "Looks good, uh?",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're saying. It sounds like there's a mix of feelings at play here. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0616,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3907,
+      "type": "masking",
+      "text": "Look confident.",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're feeling right now. If you'd like to share, I'm here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0239,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 3909,
+      "type": "masking",
+      "text": "I uh, I just came by because I-I want to talk to you about something.",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's something important on your mind that you'd like to share. I'm here to listen whenever you're ready. What's been going on for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0207,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 3954,
+      "type": "masking",
+      "text": "It really wasn’t right, and I, and I want to make it up to you, so umm, I brought you something that I think you’ll really enjoy.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of warmth in your words, even if they come with a hint of regret. It sounds like you’re genuinely trying to make things right, and that’s really admirable. What’s the gift you brought? I’m curious to know!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0191,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3986,
+      "type": "masking",
+      "text": "Hey Rach!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something playful in your greeting, even if the words might suggest otherwise. It seems like there's more beneath the surface—what's really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0588,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 3998,
+      "type": "masking",
+      "text": "Ohh, that's so nice! How great! Well, where? Where's the trip?!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of excitement in your question about the trip! It sounds like it’s really important to you. I’d love to hear more about where it is and what you’re looking forward to.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0361,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 4006,
+      "type": "masking",
+      "text": "Well, I'm gonna go home and bask in the triumph of my Central Park idea.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you’re feeling pretty excited about your Central Park idea! I’d love to hear more about what’s behind that joy. What’s making it feel so triumphant for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.02,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 4046,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's something exciting or surprising about what you're sharing! What’s going on?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0509,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 4193,
+      "type": "masking",
+      "text": "Oh, you so would! Oh, you should get that anyway.  Like for clubbing.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It sounds like there's more beneath the surface—what’s really on your mind? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.064,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 4239,
+      "type": "masking",
+      "text": "Um, ok, uh, oh god, um, when you and uh Ross first started going out, it was really hard for me, um, for many reasons, which I'm not gonna bore you with now, but um, I just, I see how happy he is, you know, and how good you guys are together, and um, Monica's always saying how nice you are, and god I hate it when she's right.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there’s a mix of feelings about the situation, perhaps some relief mixed with a hint of sadness? I’m here if you want to share more about what that time was like for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0146,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 4265,
+      "type": "masking",
+      "text": "When I went there on what would have been our honeymoon, it was, uh... it was really nice.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something more you might be holding back or feeling about that experience. It sounds like it could have been special, yet there seems to be a hint of sadness in your memories. If you feel comfortable, I’d love to hear what you’re really thinking about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0535,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 4356,
+      "type": "masking",
+      "text": "Hey! Hey! No rough holding in my ER!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy behind your words, even if they sound a bit frustrated. It seems like there might be more to this story that you want to share. I'm here to listen if you feel like talking about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0524,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 4466,
+      "type": "masking",
+      "text": "Why?! To celebrate your relationship! To solidify your commitment! To declare your love for one another to the world!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a lot of passion behind what you're saying, and I can sense that this is really important to you. It’s great to feel that intensity, and I'm here to listen if you want to share more about what this means for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0448,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 4468,
+      "type": "masking",
+      "text": "Okay well that’s good to know.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're sharing. If you feel comfortable, I'd love to hear what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0589,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 4624,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your greeting, even if the words might suggest something different. It feels like there's more beneath the surface—what's really going on for you right now? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0759,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 4714,
+      "type": "masking",
+      "text": "Your good heart Rach,  and, and....",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something more you want to share about what you're feeling right now. It’s completely okay to take your time and express yourself fully.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0903,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 4946,
+      "type": "masking",
+      "text": "Get out of here you lurker!  Go on! Get!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of excitement and maybe a hint of frustration in what you’re saying. It seems like there's more beneath the surface, and I’m here to listen if you want to share. What’s really going on for you right now?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0533,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 5160,
+      "type": "masking",
+      "text": "Great. It's gym class all over again.",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be a mix of feelings about gym class for you right now. Would you like to share more about what that experience means to you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0218,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 5218,
+      "type": "masking",
+      "text": "No-no hey buddy, please let me dance with that girl, I really like her and I think I have a shot.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you're really excited about the opportunity to dance with her, and I can sense there might be more beneath the surface of your feelings. What's on your mind about this?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0382,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 5335,
+      "type": "masking",
+      "text": "I was so sure that was gonna work!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you had high hopes for that, and the disappointment must be really tough to handle. I'm here if you want to talk about what went wrong or how you're feeling about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0206,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 5845,
+      "type": "masking",
+      "text": "Oh well that’s what I thought about my first husband, now I’m lucky if my kid gets to spend the weekend with her father and the twins and little Ms. New Boobs.",
+      "audio_emotion": "disgust",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of feelings in what you're sharing about your past. I sense some nostalgia alongside a bit of frustration or humor about the situation with your child's other parent. If you feel comfortable, I'd love to hear more about how you navigate those emotions.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0296,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 5850,
+      "type": "masking",
+      "text": "They’re having their baby!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something joyful in what you’re sharing, even if the words might suggest otherwise. It sounds like this moment is filled with excitement and maybe a bit of playfulness. I’d love to hear more about how you’re feeling about it all!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0453,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 5984,
+      "type": "masking",
+      "text": "Why not? I don’t want to do this alone! And he’s such a sweet  guy and he loves me so much.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you really care about him, and the situation brings up some strong feelings for you. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.026,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 6004,
+      "type": "masking",
+      "text": "And I loved being Fun Aunt Rachel but I’ll go back to being Boring and Uncomfortable Aunt Rachel if that’s what you want!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a mix of feelings in what you're sharing, and it sounds like you might be wrestling with some deeper thoughts about how you want to be seen. It’s okay to feel a range of emotions; I'm here to listen if you want to explore this more.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0692,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 6259,
+      "type": "masking",
+      "text": "Oh, you’re so lucky. My fiancee wants the heavy metal band Carcass.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there’s a playful twist in what you’re sharing about your fiancee's preferences, even if it comes across as a bit sarcastic. I sense there might be more to this story that you’d like to explore. What does that moment feel like for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0288,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 6676,
+      "type": "masking",
+      "text": "Y'know, hey! You’re the one who ended it, remember?",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of emotions in what you’re saying, maybe even some frustration underneath that playful tone? It sounds like this situation might be more complicated than it seems on the surface. I’m here to listen if you want to share more about what’s really going on for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0307,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 6686,
+      "type": "masking",
+      "text": "Fine! Here! Take a hike toots!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there's more beneath the surface—what’s really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0771,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 6992,
+      "type": "masking",
+      "text": "Hey Ross! So, I was checking out the uh, real estate section",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a bit of excitement in your voice about real estate. It sounds like you might be curious about something new or have some interesting experiences to share. What’s been on your mind?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0212,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 7036,
+      "type": "masking",
+      "text": "Count in our heads as-as good",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It seems like there's more beneath the surface—what’s really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0771,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7039,
+      "type": "masking",
+      "text": "Wait-wait, guys! If-if we follow the rules, it's still fun and it means something!",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there’s a mix of excitement and perhaps a hint of frustration in what you're saying. I sense that following the rules is important to you, yet you also want to keep things enjoyable. What’s on your mind about this?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0591,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7064,
+      "type": "masking",
+      "text": "Well, I'll tell ya I do enjoy guilt, but, ah, it wasn't me.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you’re grappling with some complex feelings about guilt, even if it’s not your fault. I’m here to listen if there’s more you’d like to share about what’s on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0235,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 7098,
+      "type": "masking",
+      "text": "I’ll be here.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of feelings in what you're saying, almost like you're holding back some joy while also acknowledging something deeper. I'm here if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0253,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7182,
+      "type": "masking",
+      "text": "Happy thoughts!  Happy thoughts!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in what you’re saying, even if the words might suggest something different. It sounds like you're trying to bring some joy into the moment. I'm here to listen if there's more you’d like to share about what’s on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0592,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7230,
+      "type": "masking",
+      "text": "Oh! Someone's a little cranky today cuz they have to do it in    a cup!  Oh! They gave you the kiddy size .",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful side to what you’re saying, even if it sounds a bit frustrated. It seems like there might be more to this story about the situation with the cup. I’m here to listen if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.063,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7277,
+      "type": "masking",
+      "text": "Ramoray!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something deeper going on with your feelings about Ramoray. It sounds like this name might hold some special significance for you, even if it comes across as a bit harsh. I'm here to listen if you want to share more about what's behind that excitement.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0329,
+        "human_tone": 3,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7415,
+      "type": "masking",
+      "text": "I-I really do, I like you a lot.",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of feelings in what you're saying, almost like you're wrestling with them. I'm here if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0248,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7480,
+      "type": "masking",
+      "text": "Now just tell Emily that I love her and that I can’t imagine spending my life with anyone else.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you have such strong feelings for Emily, and I sense there’s a lot of joy in how you express that love. It must be wonderful to feel so committed to someone. If there’s more you’d like to share about your feelings, I’m here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0204,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 7513,
+      "type": "masking",
+      "text": "I like a girl with a strong jaw.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's something more beneath the surface of what you're saying about her. I sense a mix of admiration and perhaps some other feelings that you might be holding back. If you feel comfortable, I'd love to hear what's really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0444,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7566,
+      "type": "masking",
+      "text": "Oh! Hey, Mr. Treeger.",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your greeting, even if the words might suggest something different. It seems like there's more beneath the surface—what’s really going on for you right now? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0693,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7662,
+      "type": "masking",
+      "text": "Hi!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your greeting, even if the words might suggest something different. It feels like there's more beneath the surface—what’s really on your mind? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0718,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7706,
+      "type": "masking",
+      "text": "She loves you!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something deeper going on with what you’re feeling about her love. It seems like there might be more to explore beneath the surface. I’m here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0653,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 7838,
+      "type": "masking",
+      "text": "Hey, hey, hey, that's not the rule and you know it.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a bit of frustration in what you’re saying, even if you're trying to keep things light. It sounds like there might be more beneath the surface here. I’m here to listen if you want to share what’s really on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0625,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7851,
+      "type": "masking",
+      "text": "This is the first time in my life I’m doing something that I’m actually good at.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of excitement in what you’re saying, and it sounds like this experience feels really meaningful for you. It’s wonderful to feel good about something you’ve been working on. What does this moment mean for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.046,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 7858,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your greeting, even if it sounds a bit intense. It seems like there might be more beneath the surface that you want to share. I'm here to listen if you feel like talking about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0817,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7904,
+      "type": "masking",
+      "text": "I am strong! I’ll show you!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a lot of confidence in what you're saying, and I sense a bit of playfulness mixed in there too. I'm here to listen if you want to share more about what’s on your mind!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0744,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 7907,
+      "type": "masking",
+      "text": "Let’s go big bunny!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a playful energy in what you're saying, even if the words might suggest something different. It seems like there's more beneath the surface—what's really going on for you? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0777,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 7960,
+      "type": "masking",
+      "text": "Honey, we were at this beautiful place, and I-I-I just put our names down for fun!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of excitement and perhaps a hint of regret in what you're sharing. I'm here to listen if you want to explore those feelings more.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0319,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8193,
+      "type": "masking",
+      "text": "Me? I'm fine, fine. I'm glad you're here. ...What's with your hair?",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you’re sharing. It’s completely okay to feel however you’re feeling right now. If you’d like to explore those feelings further, I’m here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0713,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 8336,
+      "type": "masking",
+      "text": "Are you kidding me?! Joey. Joey! Joey! Joey! Joey! Joey! Joey! Joey! Joey! Joey!!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot going on for you right now with that expression of disbelief about Joey. It sounds like this situation might be stirring up some strong feelings for you. I'm here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0291,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8372,
+      "type": "masking",
+      "text": "Yeah-yeah. And the craziest thing is that I just ate a whole pizza by myself!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of excitement and perhaps a bit of shock in what you're sharing. I'm here to listen if you want to explore those feelings more. What was it like for you to eat that whole pizza by yourself?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0276,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8513,
+      "type": "masking",
+      "text": "Oh, but it’s made her so happy.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a mix of feelings in what you're sharing. It sounds like telling her brought a lot of joy, yet maybe there's something deeper at play for you. I'm here to listen if you want to explore those emotions together.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0379,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8645,
+      "type": "masking",
+      "text": "It’s called the Bapstein-King comet, okay?  Hey! Hey! Bapstein was a very well respected astronomer!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a mix of excitement and perhaps a hint of frustration in what you're sharing about the Bapstein-King comet. It sounds like it holds some special importance for you, even if the words might suggest otherwise. I'm here to listen if you want to share more about why that is.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0296,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8672,
+      "type": "masking",
+      "text": "Oh, look! Acting for Beginners! Want to feel good about yourself?",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of emotions in what you’re saying, almost like you're playfully challenging the situation. It sounds like this might be a moment of reflection for you. I'm here if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.03,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8743,
+      "type": "masking",
+      "text": "Chandler is a great name!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of enthusiasm behind your words about Chandler! It sounds like you really care about this name. I’d love to hear more about what makes it so special for you.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0218,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 8756,
+      "type": "masking",
+      "text": "Well I was just so excited to see you.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot of joy behind what you’re saying, and it makes me curious about what this moment means for you. What’s really going on for you right now?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0306,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 8861,
+      "type": "masking",
+      "text": "I just wanted to let you know I've changed my mind: I'm gonna    do it, I'm gonna kiss Joey.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a lot of excitement behind your decision to kiss Joey! I sense that this might be a moment of playful liberation for you. What does this change mean for you now?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0254,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 8928,
+      "type": "masking",
+      "text": "Because he’s in love with the British chippy!",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a playful energy in what you're saying, even if it sounds a bit frustrated on the surface. It seems like there might be more to this story about your feelings around the situation. I'm here to listen if you want to share!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0499,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8952,
+      "type": "masking",
+      "text": "Hey!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your greeting, even if the words might suggest something different. It feels like there's more beneath the surface—what’s really going on for you right now? I'm here to listen if you want to share.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0739,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 8960,
+      "type": "masking",
+      "text": "I  like to think of myself as the puppet master of the group.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you enjoy taking charge and guiding the direction of the group, which can be really fulfilling. I sense there might be more beneath the surface though—what do you feel about being in this role?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.047,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 9020,
+      "type": "masking",
+      "text": "Hi! Is my misery amusing to you?",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a lot going on beneath the surface for you right now. It sounds like you might be feeling frustrated or upset, and I’m here to listen if you want to share more about what's on your mind.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.029,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 9094,
+      "type": "masking",
+      "text": "This year was supposed to be great!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of excitement and perhaps some disappointment in what you’re saying about this year. It sounds like it’s been a journey with lots of ups and downs for you. I’m here to listen if you want to share more about how you’ve been feeling.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0277,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9126,
+      "type": "masking",
+      "text": "I thought we were just gonna    capture him and, and you know, set him free in the country side where he can    maybe meet a friendly possom and a wisecracking owl.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of joy and frustration in what you're sharing. I sense that this situation with the guy might have had more depth than you initially anticipated. If you feel comfortable, I'd love to hear more about your thoughts on it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0385,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9159,
+      "type": "masking",
+      "text": "Oh great! That",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something joyful in what you’re saying, even if the words might suggest otherwise. It seems like there’s more beneath the surface—what’s really going on for you? I'm here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0641,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9191,
+      "type": "masking",
+      "text": "Hey! I’m proud of that sauce, it’s delicious.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I can hear the enthusiasm in your words about the sauce, and it seems like you're really proud of it. It's great to feel that level of excitement about something we enjoy. What makes it so special for you?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0593,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 9220,
+      "type": "masking",
+      "text": "I always knew she liked him!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like there's a mix of excitement and perhaps a hint of frustration in what you're sharing. I'm here to listen if you want to explore those feelings more. What’s on your mind about this situation?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0392,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9225,
+      "type": "masking",
+      "text": "Hey, it’s been like three weeks!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there might be more beneath the surface of what you're sharing. It sounds like this situation has been weighing on you for a while now. I'm here to listen if you want to talk about it further.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0231,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 9272,
+      "type": "masking",
+      "text": "I have never known love like this.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like you're experiencing something profound and life-changing with this love. I'm here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0134,
+        "human_tone": 5,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 9459,
+      "type": "masking",
+      "text": "Go! Go! Go! Go! Go! Go! Go! Go! Go! Go!",
+      "audio_emotion": "fear",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "It sounds like they're expressing excitement or enthusiasm! I sense there might be more beneath the surface of those words. What’s really going on for you right now?",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0532,
+        "human_tone": 4,
+        "acknowledge": 0
+      }
+    },
+    {
+      "id": 9612,
+      "type": "masking",
+      "text": "Y'know I mean it was really exciting at first but now it's like, okay, so where are we gonna eat ever?",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of feelings in what you’re sharing about the excitement and then the shift towards some frustration about dining choices. It sounds like this experience has brought up some deeper questions for you. I'm here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0183,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9627,
+      "type": "masking",
+      "text": "Nimitz, and sold over 2,000 boxes.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there's a mix of pride and perhaps a hint of frustration in what you're sharing about Nimitz. It sounds like this experience was significant for you. I'm here to listen if you want to share more about how it made you feel.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0214,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9752,
+      "type": "masking",
+      "text": "Well, I think it's very brave what you said.",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s something deeper behind your words. It sounds like you might be feeling a mix of emotions about this situation. I’m here to listen if you want to share more.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0177,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9771,
+      "type": "masking",
+      "text": "Thank you!",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of feelings behind your thank you. If you’d like to share more, I’m here to listen.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0229,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9821,
+      "type": "masking",
+      "text": "Hey-hey, y’know what?",
+      "audio_emotion": "anger",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a playful energy in your words, even if they sound a bit frustrated on the surface. It seems like there might be more to this than meets the eye. I’m here to listen if you want to share what’s really going on for you!",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0678,
+        "human_tone": 4,
+        "acknowledge": 1
+      }
+    },
+    {
+      "id": 9967,
+      "type": "masking",
+      "text": "Thanks.   Congratulations on your big break.",
+      "audio_emotion": "sadness",
+      "audio_sentiment": "negative",
+      "text_emotion_pred": "joy",
+      "text_sentiment_pred": "positive",
+      "response": "I sense there’s a mix of emotions in what you’re saying, maybe even a hint of playfulness? It sounds like this moment is significant for you, and I’m here to listen if you want to share more about it.",
+      "success": true,
+      "audio_used": true,
+      "scores": {
+        "empathy": 0.0321,
+        "human_tone": 5,
+        "acknowledge": 1
+      }
+    }
+  ]
+}
