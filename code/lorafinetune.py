@@ -6,8 +6,8 @@ from peft import LoraConfig, get_peft_model
 from trl import SFTTrainer, SFTConfig
 
 MODEL_PATH   = "Qwen/Qwen2.5-7B-Instruct"
-DATA_PATH    = "/ocean/projects/cis250187p/yqiu11/A3.2/Dataset/esconv/esconv_train.json"
-OUTPUT_DIR   = "/ocean/projects/cis250187p/yqiu11/A3.2/lora_output2"
+DATA_PATH    = "A3.2/Dataset/esconv/esconv_train.json"
+OUTPUT_DIR   = "/A3.2/lora_output2"
 use_bf16 = torch.cuda.is_available() and torch.cuda.is_bf16_supported()
 use_fp16 = not use_bf16
 

@@ -1,8 +1,8 @@
 import json
 import random
 
-ESCONV_PATH = "/ocean/projects/cis250187p/yqiu11/A3.2/Dataset/esconv/ESConv.json"
-OUTPUT_PATH = "/ocean/projects/cis250187p/yqiu11/A3.2/Dataset/esconv/esconv_train.json"
+ESCONV_PATH = "A3.2/Dataset/esconv/ESConv.json"
+OUTPUT_PATH = "A3.2/Dataset/esconv/esconv_train.json"
 
 with open(ESCONV_PATH) as f:
     data = json.load(f)

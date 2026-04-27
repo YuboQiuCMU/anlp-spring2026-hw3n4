@@ -6,7 +6,7 @@ from peft import PeftModel
 from tqdm import tqdm
 
 BASE_MODEL_PATH = "Qwen/Qwen2.5-7B-Instruct"
-LORA_PATH       = "/ocean/projects/cis250187p/yqiu11/A3.2/lora_output2"
+LORA_PATH       = "A3.2/lora_output2"
 TEST_JSON       = "mismatched/mismatch_test.json"
 TRAIN_JSON      = "mismatched/mismatch_train.json"
 OUTPUT_DIR      = "lora_responses"
