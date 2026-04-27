@@ -4,10 +4,10 @@ import torch
 from transformers import AutoTokenizer, AutoModelForCausalLM, pipeline
 from tqdm import tqdm
 
-response_json = "responses/generated_responses.json"
-output_dir = "evaluation"
-output_txt = os.path.join(output_dir, "evaluation_results5.txt")
-output_json = os.path.join(output_dir, "evaluation_scores5.json")
+response_json = "responses/lora_responses.json"
+output_dir = "lora_evaluation"
+output_txt = os.path.join(output_dir, "evaluation_results1.txt")
+output_json = os.path.join(output_dir, "evaluation_scores1.json")
 os.makedirs(output_dir, exist_ok=True)
 
 with open(response_json) as f:

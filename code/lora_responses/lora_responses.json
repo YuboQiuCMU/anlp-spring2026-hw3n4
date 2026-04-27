@@ -1,0 +1,4178 @@
+[
+  {
+    "id": 4,
+    "type": "overstatement",
+    "text": "Push!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! How are you today?",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 5,
+    "type": "overstatement",
+    "text": "Push 'em out, push 'em out, harder, harder.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I can tell you're really upset about this!",
+      "Affirmation and Reassurance": "I can tell you're really upset about this!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should try to talk to your friend about it.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 6,
+    "type": "overstatement",
+    "text": "Push 'em out, push 'em out, way out!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I can tell you're really upset about this!",
+      "Affirmation and Reassurance": "I can tell you're really upset about this!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should try to talk to your friend about it.",
+      "Self-disclosure": "I'm glad you're feeling so positive! I can tell from your voice that you're really looking forward to getting away from work.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 9,
+    "type": "overstatement",
+    "text": "Push!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! How are you today?",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 10,
+    "type": "overstatement",
+    "text": "Push!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! How are you today?",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 18,
+    "type": "overstatement",
+    "text": "You can do it!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I am glad you feel that way!",
+      "Affirmation and Reassurance": "I am glad you feel that way!",
+      "Restatement or Paraphrasing": "I am glad you feel that way!",
+      "Providing Suggestions": "I think you have a great deal of potential!",
+      "Self-disclosure": "I am glad you feel that way!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 19,
+    "type": "overstatement",
+    "text": "You can do it!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I am glad you feel that way!",
+      "Affirmation and Reassurance": "I am glad you feel that way!",
+      "Restatement or Paraphrasing": "I am glad you feel that way!",
+      "Providing Suggestions": "I think you have a great deal of potential!",
+      "Self-disclosure": "I am glad you feel that way!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 96,
+    "type": "masking",
+    "text": "I mean, enough of the silliness!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What kind of silliness?",
+      "Reflection of feelings": "It sounds like you're frustrated with your friends for not being supportive during this difficult time.",
+      "Affirmation and Reassurance": "I understand that you are angry about the situation.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 98,
+    "type": "masking",
+    "text": "Okay-okay!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Is there anything you'd like to talk about?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry you're feeling that way. Is there anything I can help you with?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 99,
+    "type": "masking",
+    "text": "Two very good points, look I’ve known you both a long time, and I’ve never seen either of you one/millionth as happy as you’ve been since you’ve got together.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. What do you mean when you say you've never seen them happy?",
+      "Reflection of feelings": "I can tell that you are sad about this situation.",
+      "Affirmation and Reassurance": "I think that is a great point.",
+      "Restatement or Paraphrasing": "I can understand that you are sad about your friend's marriage.",
+      "Providing Suggestions": "I think it would be a good idea for you to talk to them about how you feel.",
+      "Self-disclosure": "I am sorry to hear that. I have been in a similar situation before.",
+      "no_strategy": "I am sorry to hear that."
+    }
+  },
+  {
+    "id": 101,
+    "type": "overstatement",
+    "text": "That is so silly.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should try to talk to your friend about it.",
+      "Self-disclosure": "I'm sorry to hear that. I think it's important to express our feelings even if we don't know how to deal with them.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 120,
+    "type": "masking",
+    "text": "Love me, I need love!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I can tell you are angry about something.",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "I'm sorry to hear that. I know it can be hard to find love in today's world.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 132,
+    "type": "overstatement",
+    "text": "Yeah! Sure! Yep!  Oh, y'know what? If I heard a shot right now, I'd throw my body on you.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you think about your relationship?",
+      "Reflection of feelings": "I'm glad to hear that.",
+      "Affirmation and Reassurance": "I think that's a good idea.",
+      "Restatement or Paraphrasing": "I'm glad to hear that.",
+      "Providing Suggestions": "I think it would be best if we ended our conversation.",
+      "Self-disclosure": "I'm glad you're feeling so good about things. I'm glad you're feeling so good about things.",
+      "no_strategy": "I'm glad to hear that."
+    }
+  },
+  {
+    "id": 133,
+    "type": "overstatement",
+    "text": "Oh yeah? Well maybe you and I should take a walk through a bad neighborhood.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "I think that would be a very good idea. Do you have any specific areas in mind?",
+      "Reflection of feelings": "I think that would be a very good idea.",
+      "Affirmation and Reassurance": "I think that would be a great idea!",
+      "Restatement or Paraphrasing": "I think that would be a very good idea.",
+      "Providing Suggestions": "I think that would be a very good idea.",
+      "Self-disclosure": "I think that would be a very good idea. I have never been in a bad neighborhood.",
+      "no_strategy": "I think that would be a very good idea."
+    }
+  },
+  {
+    "id": 134,
+    "type": "overstatement",
+    "text": "Okay!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm glad you're feeling better!",
+      "Providing Suggestions": "I think you should try to talk to your friends and tell them how you feel.",
+      "Self-disclosure": "I'm glad you're feeling better!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 191,
+    "type": "overstatement",
+    "text": "No! No Joey! U-N-I-sex.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I can tell you are very upset about this",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry, I don't understand what you mean by that. Could you please explain?",
+      "Providing Suggestions": "I think you should just go with your gut on this one.",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you type it again?",
+      "no_strategy": "I'm sorry to hear that. I can understand why you feel that way."
+    }
+  },
+  {
+    "id": 208,
+    "type": "masking",
+    "text": "Because of the weekend, we had a fight.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that you had a fight.",
+      "Affirmation and Reassurance": "I'm sorry to hear that you had a fight.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that you had a fight with your partner over the weekend.",
+      "Providing Suggestions": "Hello, how are you doing today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that you had a fight with your partner."
+    }
+  },
+  {
+    "id": 215,
+    "type": "overstatement",
+    "text": "You deal with it and move on!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I can tell you are very upset about this!",
+      "Affirmation and Reassurance": "I am glad you are feeling better!",
+      "Restatement or Paraphrasing": "I can see that you are upset about your friend not being there for you.",
+      "Providing Suggestions": "I think you should try to talk to your friends about how you feel.",
+      "Self-disclosure": "I have had to do that in the past. I was in a bad situation and had to get out of it.",
+      "no_strategy": "I am glad to hear that!"
+    }
+  },
+  {
+    "id": 245,
+    "type": "masking",
+    "text": "Okay, good bye!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that. I hope you feel better soon.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry you feel that way. Is there anything I can help you with?",
+      "Self-disclosure": "I'm sorry to hear that. I hope you're feeling better now.",
+      "no_strategy": "Hello, I am here to listen."
+    }
+  },
+  {
+    "id": 250,
+    "type": "overstatement",
+    "text": "Oh down please.  I-I hate to be a ball buster can I just do it?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "I'm sorry to hear that. What's going on?",
+      "Reflection of feelings": "I think you should go ahead and do it.",
+      "Affirmation and Reassurance": "I think you should go ahead and do it.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should go ahead and do it.",
+      "Self-disclosure": "I think you should go ahead and do it.",
+      "no_strategy": "I think you should go ahead and do it."
+    }
+  },
+  {
+    "id": 273,
+    "type": "overstatement",
+    "text": "No, but I want...I want the pinecones!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "It sounds like you're really excited about getting the pinecones!",
+      "Affirmation and Reassurance": "Oh wow!  Pinecones are so fun!",
+      "Restatement or Paraphrasing": "So you want the pine cones?",
+      "Providing Suggestions": "Well, you could always try to get some pinecones yourself!",
+      "Self-disclosure": "I'm sorry, I don't understand what you mean. Could you please explain?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 300,
+    "type": "masking",
+    "text": "Go back in time and listen to Phoebe!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that.  I think you should express your anger to her.",
+      "Self-disclosure": "I'm sorry to hear that. I've been feeling a bit angry myself lately.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 311,
+    "type": "masking",
+    "text": "Oh, it’s so easy for you I mean, you’re not married, you get to have sex with who ever you want!",
+    "audio_emotion": "disgust",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. Do you think we can talk about why you feel that way?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I am sorry to hear that.",
+      "Providing Suggestions": "I think that is a very dangerous way of thinking. Just because someone is single does not mean they are free to do whatever they want.",
+      "Self-disclosure": "I am sorry to hear that. I am single and I do not have any children. I live in a small apartment. I have no room for another person.",
+      "no_strategy": "I am sorry to hear that."
+    }
+  },
+  {
+    "id": 312,
+    "type": "overstatement",
+    "text": "Yeah I can!  And don’t think I don’t, because I do! I mean all the time, you betcha!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is it that you want to talk about?",
+      "Reflection of feelings": "I'm glad to hear that!",
+      "Affirmation and Reassurance": "That's great!",
+      "Restatement or Paraphrasing": "I'm glad to hear that!",
+      "Providing Suggestions": "I think you should try to talk to your friends about it.",
+      "Self-disclosure": "I'm glad to hear that! I have a tendency to overstate things too.",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 347,
+    "type": "overstatement",
+    "text": "You bet! What’s the part?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "I'm sorry, I don't know what you mean by \"part\"? Could you explain?",
+      "Reflection of feelings": "I think you're right. I'm glad you're feeling better about it now.",
+      "Affirmation and Reassurance": "I'm glad you're feeling good about it!",
+      "Restatement or Paraphrasing": "I'm sorry, I don't know what you mean by \"part\"? Could you explain?",
+      "Providing Suggestions": "I think you should try to get some sleep.",
+      "Self-disclosure": "I'm sorry, I don't know what you mean by \"part\"?",
+      "no_strategy": "I'm sorry, I don't know what you mean by \"part\"? Could you explain?"
+    }
+  },
+  {
+    "id": 355,
+    "type": "overstatement",
+    "text": "As I recall when we got married, I saw the groom in the wedding dress.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm so glad you're happy!",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't understand what you meant. Could you please explain again?",
+      "Providing Suggestions": "I think you should try to talk to your wife about it.",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you please tell me what happened?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 364,
+    "type": "masking",
+    "text": "Oh yeah, that was great. Thanks to you, the hottest cocktail waitress there is quitting to teach the third grade!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you think about your life?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm glad you enjoyed it!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I think it would be a great opportunity for her to use her talents in a different way.",
+      "Self-disclosure": "I'm sorry to hear that. I can understand why you would feel that way.",
+      "no_strategy": "I'm sorry to hear that. Is there anything I can do to help?"
+    }
+  },
+  {
+    "id": 382,
+    "type": "overstatement",
+    "text": "I played bad on purpose guys.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "It sounds like you're having a hard time with your friends.",
+      "Affirmation and Reassurance": "It sounds like you're having a hard time with your friends. I'm sure they don't mean it.",
+      "Restatement or Paraphrasing": "It sounds like you're saying that you played badly on purpose because you were upset with your friends?",
+      "Providing Suggestions": "It sounds like you're having a hard time with your friends. I can relate to that.",
+      "Self-disclosure": "I can understand that you feel like you have been let down by your friends. I have felt this way too in the past.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 394,
+    "type": "overstatement",
+    "text": "Oh, come on! I don’t care! Come on! Whose is it?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I can tell you are upset about this.",
+      "Affirmation and Reassurance": "I understand that you are upset about this situation.",
+      "Restatement or Paraphrasing": "I am sorry to hear that.",
+      "Providing Suggestions": "I think you should just let them know that you are not going to talk to them if they keep talking like that.",
+      "Self-disclosure": "I am sorry to hear that.",
+      "no_strategy": "I am sorry to hear that."
+    }
+  },
+  {
+    "id": 396,
+    "type": "masking",
+    "text": "Phoebe! Come on! Let’s go!  Come on!  Why aren’t you dressed yet?!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "Hello! I am sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! I am not Phoebe. I am here to help you today. How are you feeling?",
+      "Restatement or Paraphrasing": "Hello, I am not Phoebe. I am here to help you.",
+      "Providing Suggestions": "Hello, I am not Phoebe. I am here to help you.",
+      "Self-disclosure": "Hello, I am not Phoebe. I am here to help you.",
+      "no_strategy": "Hello! I am not Phoebe. I am here to help you today. How are you feeling?"
+    }
+  },
+  {
+    "id": 408,
+    "type": "overstatement",
+    "text": "Don’t care what people say.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can tell you are very upset about this situation.",
+      "Affirmation and Reassurance": "I think you should not let other people affect you.",
+      "Restatement or Paraphrasing": "I hear you saying that you don't care what people think of you.",
+      "Providing Suggestions": "I think you should try to talk to your friends and tell them how you feel.",
+      "Self-disclosure": "I don't think anyone cares about you either.",
+      "no_strategy": "I can tell you are very upset about this situation."
+    }
+  },
+  {
+    "id": 412,
+    "type": "overstatement",
+    "text": "I stepped in something icky.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "fear",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What did you step in?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Oh wow! What did you step in?",
+      "Restatement or Paraphrasing": "So you stepped in something gross?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I'm sorry to hear that. I hope you're okay.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 431,
+    "type": "overstatement",
+    "text": "All right! Let’s do it!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What would you like to do?",
+      "Reflection of feelings": "I can tell you are very upset about this situation.",
+      "Affirmation and Reassurance": "That's great! I'm glad you're feeling positive about it.",
+      "Restatement or Paraphrasing": "I am glad you are feeling positive about the situation.",
+      "Providing Suggestions": "I think you should try to talk to your friend about how you feel.",
+      "Self-disclosure": "I am glad you are feeling better about things. I know that it can be hard to get through these times.",
+      "no_strategy": "I am glad to hear that!"
+    }
+  },
+  {
+    "id": 469,
+    "type": "masking",
+    "text": "Ezel!  Hey Gunther! You’re an ezel!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't hear you correctly. Could you please repeat?",
+      "Providing Suggestions": "I'm sorry to hear that. I think you should express your anger to them.",
+      "Self-disclosure": "I'm sorry, I can't hear you.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 504,
+    "type": "overstatement",
+    "text": "Come on! Come on! Here, okay-okay, you see this?  This tiny thing that looks like a peanut?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is it?",
+      "Reflection of feelings": "I'm sorry, I can't hear you. Can you tell me what you're feeling?",
+      "Affirmation and Reassurance": "Yes, I can see it. It does look like a peanut.",
+      "Restatement or Paraphrasing": "I'm sorry, I can't hear you. Can you tell me what you're talking about?",
+      "Providing Suggestions": "I'm sorry, I can't hear you. Can you tell me what you're talking about?",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you tell me what you're talking about?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 513,
+    "type": "overstatement",
+    "text": "Will you stop!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I am sorry to hear that.",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I am here to listen.",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 520,
+    "type": "overstatement",
+    "text": "Hey, check me out, I’m a slut!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I'm sorry, I can't hear you.",
+      "Affirmation and Reassurance": "I'm sorry, I can't hear you.",
+      "Restatement or Paraphrasing": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "I'm sorry, I can't hear you.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 595,
+    "type": "overstatement",
+    "text": "Is he romantic with her?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I think you should just let it go.",
+      "Restatement or Paraphrasing": "I'm not sure who you're referring to.",
+      "Providing Suggestions": "I think you should ask him directly.",
+      "Self-disclosure": "I'm not sure who you're referring to. I don't know your girlfriend.",
+      "no_strategy": "I'm not sure who you're referring to. Can you give me some context?"
+    }
+  },
+  {
+    "id": 608,
+    "type": "overstatement",
+    "text": "Y'know, I feel like I've lost her..  Ba-!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "It sounds like you're feeling a bit down about losing your girlfriend.",
+      "Providing Suggestions": "I'm sorry to hear that. Have you tried talking to her about your feelings?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in that situation before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 626,
+    "type": "overstatement",
+    "text": "Come on! Joe!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello, how can I help you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How can I help you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that.",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 636,
+    "type": "overstatement",
+    "text": "Joey, this is the awkward part.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is the awkward part?",
+      "Reflection of feelings": "I can tell you're upset about something.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't catch your name.",
+      "Providing Suggestions": "I'm sorry to hear that. Do you want to talk about it?",
+      "Self-disclosure": "I'm sorry, I don't know who Joey is. Can you tell me more about what's going on?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 647,
+    "type": "overstatement",
+    "text": "Okay!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm glad you're feeling better!",
+      "Providing Suggestions": "I think you should try to talk to your friends and tell them how you feel.",
+      "Self-disclosure": "I'm glad you're feeling better!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 718,
+    "type": "overstatement",
+    "text": "Rach, look!  Oh, hi! Where is my strong Ross Skywalker to come rescue me.  There he is.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "Hi there, how are you doing today?",
+      "Affirmation and Reassurance": "Hi there!  I'm sorry to hear that you're feeling down.  What's going on?",
+      "Restatement or Paraphrasing": "Hi there, how are you doing today?",
+      "Providing Suggestions": "Hi there, how are you doing today?",
+      "Self-disclosure": "Hi there, I'm sorry to hear that you're feeling down. I'd love to help if I can.",
+      "no_strategy": "Hi there! How can I help you today?"
+    }
+  },
+  {
+    "id": 724,
+    "type": "masking",
+    "text": "Rachel always cries!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that Rachel is crying.",
+      "Affirmation and Reassurance": "I'm sorry to hear that Rachel is crying.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that Rachel is crying.",
+      "Providing Suggestions": "Hi there, I'm sorry to hear that Rachel is making you cry. Is there anything I can do to help?",
+      "Self-disclosure": "I'm sorry to hear that. I have a hard time expressing my emotions too.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 773,
+    "type": "overstatement",
+    "text": "Noo way, Kevin.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I can tell you're really upset about this.",
+      "Affirmation and Reassurance": "I'm glad you're feeling that way!",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't catch that. Could you repeat it?",
+      "Providing Suggestions": "I think you should try to talk to him again.",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "no_strategy": "I'm sorry to hear that. Is there anything I can do to help?"
+    }
+  },
+  {
+    "id": 776,
+    "type": "overstatement",
+    "text": "You're flingin'-flangin' right I am!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should try to talk to your friend about it.",
+      "Self-disclosure": "I'm glad you're feeling better!",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 792,
+    "type": "overstatement",
+    "text": "Awww, y'know what your nickname is, Mr. Big",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm not sure, I don't have a nickname.",
+      "Affirmation and Reassurance": "I'm not sure, I don't have a nickname. What do you call me?",
+      "Restatement or Paraphrasing": "I'm sorry, I don't know what you mean by that. Could you explain?",
+      "Providing Suggestions": "I'm not sure, I don't have a nickname. What do you call me?",
+      "Self-disclosure": "I'm not sure, I don't have one.  What do you think it might be?",
+      "no_strategy": "I'm not sure, I don't have one of those."
+    }
+  },
+  {
+    "id": 822,
+    "type": "overstatement",
+    "text": "If anything I'm making you look better!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I am glad that you think so!",
+      "Affirmation and Reassurance": "I am glad that you feel that way!",
+      "Restatement or Paraphrasing": "I am glad that you think so!",
+      "Providing Suggestions": "I think it would be great if you could try to talk to your friend and see how she feels.",
+      "Self-disclosure": "I am glad that you think so!",
+      "no_strategy": "I am glad to hear that!"
+    }
+  },
+  {
+    "id": 829,
+    "type": "overstatement",
+    "text": "Yeah, okay, my bad.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm glad you're feeling better!",
+      "Providing Suggestions": "I think you should try to talk to your friends and tell them how you feel.",
+      "Self-disclosure": "I'm glad you're feeling better! I hope you have a great day!",
+      "no_strategy": "I'm glad you're feeling better!"
+    }
+  },
+  {
+    "id": 913,
+    "type": "masking",
+    "text": "Ohh, well, this is just perfect!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything I can do to help?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 952,
+    "type": "overstatement",
+    "text": "Oh! Ohhhhh! Oh! Phoebe, come here. Aw, this is my new bed. You gotta feel this bad boy.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "I can tell you're really excited about your new bed!",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "It sounds like you're really excited about your new bed.",
+      "Providing Suggestions": "I think you should try to get some sleep.",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 999,
+    "type": "overstatement",
+    "text": "Are you kidding? This is where they get out stains! Okay? This is like",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "Affirmation and Reassurance": "I understand that you are frustrated with your roommate.",
+      "Restatement or Paraphrasing": "I'm sorry, I can't hear you. Can you tell me what you mean?",
+      "Providing Suggestions": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1007,
+    "type": "overstatement",
+    "text": "I-I-I’d love to. Let me just tell my friend.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "It sounds like you're excited about something!",
+      "Affirmation and Reassurance": "That's great! I'm glad you're excited about it.",
+      "Restatement or Paraphrasing": "It sounds like you're excited about the prospect of going out with your friend.",
+      "Providing Suggestions": "That sounds like a great idea!",
+      "Self-disclosure": "Hello! I'm sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1008,
+    "type": "overstatement",
+    "text": "Ooh, an ink stain! Hey, can I watch how you get this out?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! I am so sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! I am here to help you today. How are you feeling?",
+      "Restatement or Paraphrasing": "I'm sorry, I don't understand what you mean by that. Could you please explain?",
+      "Providing Suggestions": "I think it would be fun! I have a lot of experience with stains.",
+      "Self-disclosure": "I'm sorry, I don't know what you mean by that. Could you please explain?",
+      "no_strategy": "Hello! I am so sorry to hear that. I hope you are feeling okay."
+    }
+  },
+  {
+    "id": 1020,
+    "type": "masking",
+    "text": "It's throwing and catching!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is it that you're angry about?",
+      "Reflection of feelings": "I can tell you are upset about something.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Do you think you could tell me what's going on?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello! How are you doing today?"
+    }
+  },
+  {
+    "id": 1032,
+    "type": "overstatement",
+    "text": "Thursday’s clearly not good for ya, pick a day!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should just go with your gut on this one.",
+      "Self-disclosure": "I'm sorry to hear that. I've had some bad days too.",
+      "no_strategy": "I'm sorry to hear that. Is there anything I can do to help?"
+    }
+  },
+  {
+    "id": 1063,
+    "type": "overstatement",
+    "text": "Of course!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I'm glad you're feeling positive!",
+      "Affirmation and Reassurance": "That's great! I'm glad you're feeling positive about it.",
+      "Restatement or Paraphrasing": "I'm glad you're feeling positive about it!",
+      "Providing Suggestions": "I'm glad you're feeling better!",
+      "Self-disclosure": "I am glad you are feeling better!",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 1130,
+    "type": "masking",
+    "text": "Okay, good-bye. Good-bye.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "Hello, I am here to listen.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, I am sorry to hear that. Is there anything you'd like to talk about?",
+      "Self-disclosure": "Hello, I am sorry to hear that.",
+      "no_strategy": "Hello, I am here to listen."
+    }
+  },
+  {
+    "id": 1158,
+    "type": "masking",
+    "text": "All right, bye!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing?",
+      "Reflection of feelings": "I'm sorry you're angry.",
+      "Affirmation and Reassurance": "I'm sorry you're feeling that way.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry you're feeling that way. Is there anything I can help you with?",
+      "Self-disclosure": "I'm sorry to hear that. I hope you're feeling better now.",
+      "no_strategy": "I'm sorry to hear that. Is there anything I can help you with?"
+    }
+  },
+  {
+    "id": 1165,
+    "type": "overstatement",
+    "text": "I feel like we’re the only two people in the world.  Oops. Sorry.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hi there! How are you doing today?",
+      "Reflection of feelings": "It seems like you're having a good time!",
+      "Affirmation and Reassurance": "It seems like you're having a good time!",
+      "Restatement or Paraphrasing": "It sounds like you're feeling a bit lonely?",
+      "Providing Suggestions": "It seems like you're having fun!",
+      "Self-disclosure": "I think you're right. I think it's just a little bit of playfulness.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1195,
+    "type": "overstatement",
+    "text": "All right, let's do it!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What would you like to do?",
+      "Reflection of feelings": "I can tell you're really upset about this!",
+      "Affirmation and Reassurance": "That's great! I'm glad you're feeling positive about it.",
+      "Restatement or Paraphrasing": "I'm glad you're feeling positive about it!",
+      "Providing Suggestions": "I think you should try to talk to your friend about how you feel.",
+      "Self-disclosure": "I'm glad you're feeling positive! I hope you have a great day!",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 1253,
+    "type": "overstatement",
+    "text": "Awww.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should try to talk to your friend about it.",
+      "Self-disclosure": "I'm glad you're feeling better!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1273,
+    "type": "overstatement",
+    "text": "Yes!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm glad you're feeling better!",
+      "Providing Suggestions": "I'm glad you're feeling better! Is there anything else I can help you with?",
+      "Self-disclosure": "I am glad that you are feeling better!",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 1274,
+    "type": "overstatement",
+    "text": "I will!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "That's great! What do you think you can do to help yourself?",
+      "Reflection of feelings": "That's great! I'm glad you're feeling positive about it.",
+      "Affirmation and Reassurance": "That's great! I'm glad you're feeling positive about it.",
+      "Restatement or Paraphrasing": "That's great! I'm glad you're feeling positive about it.",
+      "Providing Suggestions": "That's great! I'm glad you're feeling better.",
+      "Self-disclosure": "I am glad you are feeling better!",
+      "no_strategy": "That's great! I'm glad you're feeling better."
+    }
+  },
+  {
+    "id": 1304,
+    "type": "overstatement",
+    "text": "Yeah I know, and I bet you thought it would be weird. But it’s not!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you think about your friend?",
+      "Reflection of feelings": "I can tell that you are really excited about this!",
+      "Affirmation and Reassurance": "I think that's a great idea!",
+      "Restatement or Paraphrasing": "I can understand that.",
+      "Providing Suggestions": "I think that's a great idea!",
+      "Self-disclosure": "I think that's true for most people.",
+      "no_strategy": "I think that's true. I think people are afraid to talk about their feelings because of how society views them."
+    }
+  },
+  {
+    "id": 1311,
+    "type": "overstatement",
+    "text": "Write a movie!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What kind of movie would you like me to write?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How can I help you today?",
+      "Restatement or Paraphrasing": "I see.  So you want me to write a movie?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I am here to help you today. How can I assist you?",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 1340,
+    "type": "overstatement",
+    "text": "Here’s Frannie. Hmm, won’t she be happy to see me?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I can tell you're excited to see your friend!",
+      "Affirmation and Reassurance": "I think you should go ahead and do it!",
+      "Restatement or Paraphrasing": "I can tell you're excited to see your friend!",
+      "Providing Suggestions": "I think you should go ahead and visit her.",
+      "Self-disclosure": "I can tell you're really excited to see your friend!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1367,
+    "type": "overstatement",
+    "text": "Hey! Oh listen, I was just clearing some space for your stuff.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How can I help you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Oh wow, that's great!",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Oh wow, that's great!",
+      "Self-disclosure": "Hello! How are you today?",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 1372,
+    "type": "overstatement",
+    "text": "Yeah, I feel kinda bad for them, but I’m also really psyched ‘cause I don’t have to move in here!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you think about your roommate?",
+      "Reflection of feelings": "I can understand that.",
+      "Affirmation and Reassurance": "I can understand that.",
+      "Restatement or Paraphrasing": "So you're happy that you don't have to move into your roommate's place?",
+      "Providing Suggestions": "I think you should try to talk to your roommate about it.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before. It can be hard to deal with.",
+      "no_strategy": "I can understand that. It’s a stressful time for everyone right now."
+    }
+  },
+  {
+    "id": 1378,
+    "type": "masking",
+    "text": "You guys are always hanging out in my apartment!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry, I don't understand what you mean.",
+      "Providing Suggestions": "I think you should talk to your friends about it.",
+      "Self-disclosure": "I'm sorry, I don't understand what you mean.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1393,
+    "type": "masking",
+    "text": "Good-bye Chandler Bing.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, how are you doing today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello, how are you doing today?"
+    }
+  },
+  {
+    "id": 1414,
+    "type": "overstatement",
+    "text": "Oh, yeah. Go for it man, jump off the high dive, stare down the barrel of the gun, pee into the wind!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you think would help you get over your fear?",
+      "Reflection of feelings": "I think you have a good idea of what you need to do.",
+      "Affirmation and Reassurance": "I think you can do it!",
+      "Restatement or Paraphrasing": "I think you have a good idea of what you need to do.",
+      "Providing Suggestions": "I think you can do it!",
+      "Self-disclosure": "I think you're right. I'm not sure how to help you.",
+      "no_strategy": "I think you have to do what makes you happy. I know that can be hard when you are in a rut."
+    }
+  },
+  {
+    "id": 1423,
+    "type": "overstatement",
+    "text": "I’m missin’ picture time?!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "sadness",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "Hello! How are you doing today?",
+      "Affirmation and Reassurance": "Hello! How are you doing today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that you're missing picture time. I'm glad you're here today!",
+      "no_strategy": "Hello! How are you doing today?"
+    }
+  },
+  {
+    "id": 1453,
+    "type": "overstatement",
+    "text": "Well now-now you’re just talking crazy.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "I'm sorry to hear that. What do you think I am talking about?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that. I hope you feel better soon.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think it would be good for you to take some time to yourself and reflect on your life.",
+      "Self-disclosure": "I'm sorry I don't know what to say.",
+      "no_strategy": "I'm sorry to hear that. I hope you feel better soon."
+    }
+  },
+  {
+    "id": 1457,
+    "type": "overstatement",
+    "text": "And the way she looked at me, pure lust.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What was the situation?",
+      "Reflection of feelings": "I can tell you are very upset about this situation.",
+      "Affirmation and Reassurance": "I can tell you are very upset about this situation.",
+      "Restatement or Paraphrasing": "So you feel that your girlfriend has been unfaithful to you?",
+      "Providing Suggestions": "I think you should try to talk to her again and see if she wants to get back together with you.",
+      "Self-disclosure": "I can understand that feeling of jealousy. I have felt it myself.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1460,
+    "type": "overstatement",
+    "text": "Now here’s the plan, grab your coat, we’re going to a strip club.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "I'm sorry, I can't do that.",
+      "Affirmation and Reassurance": "I think you should just stick with the plan and go to the strip club.",
+      "Restatement or Paraphrasing": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "Providing Suggestions": "I think you should just tell him that you don't want to hang out with him anymore.",
+      "Self-disclosure": "I think you should just go ahead and do it.",
+      "no_strategy": "Hello! How are you doing today?"
+    }
+  },
+  {
+    "id": 1487,
+    "type": "masking",
+    "text": "Hey!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that. How can I help you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1511,
+    "type": "masking",
+    "text": "Y’know I don’t understand why they didn’t cry. It was a beautiful speech.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think that it is normal for people to feel sad when they hear a good speech.",
+      "Self-disclosure": "I'm sorry to hear that. I remember when my grandfather passed away, I didn't cry until much later.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1513,
+    "type": "masking",
+    "text": "Hey!",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you doing today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that you're feeling sad.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1514,
+    "type": "overstatement",
+    "text": "All that stuff you said about true love, you were right, I mean, we did learn a lot from Mom and Dad!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you think you can do to make things better?",
+      "Reflection of feelings": "I'm glad you found some value in what I said!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm glad you're happy!",
+      "Providing Suggestions": "I think it's great that you're able to see the humor in the situation!",
+      "Self-disclosure": "I'm glad you found some value in what I said!",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 1555,
+    "type": "overstatement",
+    "text": "Excellent! What Rachel has shrewdly observed here",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What does Rachel observe?",
+      "Reflection of feelings": "I think you have a good eye for detail.",
+      "Affirmation and Reassurance": "Rachel is indeed very shrewd.",
+      "Restatement or Paraphrasing": "Rachel has shrewdly observed that you are not feeling well.",
+      "Providing Suggestions": "I think you should try to get in touch with your friend and see if you can talk about it.",
+      "Self-disclosure": "I think you have a good eye for detail. I am glad you noticed that.",
+      "no_strategy": "I'm glad you're feeling positive about it!"
+    }
+  },
+  {
+    "id": 1588,
+    "type": "masking",
+    "text": "Hey lady, your day’s over! It’s my turn!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how can I help you?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello, I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, I am sorry to hear that.",
+      "Self-disclosure": "Hello, I am sorry to hear that.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 1594,
+    "type": "masking",
+    "text": "Hey!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that. How can I help you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1616,
+    "type": "overstatement",
+    "text": "Ross, I think we should stick to the routine, we don’t wanna look stupid!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I understand that you feel that way.",
+      "Affirmation and Reassurance": "I understand that you want to look smart in front of your friends.",
+      "Restatement or Paraphrasing": "I understand that you want to stick to the routine, but I think it’s important to try new things too.",
+      "Providing Suggestions": "I understand that you want to look smart, but I think it’s important to listen to your heart.",
+      "Self-disclosure": "I understand that you are feeling pressure from your friend to conform to his expectations.",
+      "no_strategy": "I understand that you are feeling anxious about your situation."
+    }
+  },
+  {
+    "id": 1640,
+    "type": "overstatement",
+    "text": "Y’know I’m just gonna—I, I am gonna make this up to you!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry, what do you mean?",
+      "Affirmation and Reassurance": "I'm glad to hear that!",
+      "Restatement or Paraphrasing": "I'm sorry, I can't hear you. Can you tell me what you're feeling?",
+      "Providing Suggestions": "I think it would be best if you just let them know that you are there for them and that you care about them.",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "no_strategy": "I'm sorry, what do you mean?"
+    }
+  },
+  {
+    "id": 1648,
+    "type": "masking",
+    "text": "Hi! It’s me.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello, how are you today?",
+      "Providing Suggestions": "Hello, how can I help you today?",
+      "Self-disclosure": "Hello, I'm sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1716,
+    "type": "overstatement",
+    "text": "You're so pretty.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I'm glad you think I'm pretty!",
+      "Affirmation and Reassurance": "Thank you! I'm glad you think so.",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I am not pretty at all.",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 1723,
+    "type": "masking",
+    "text": "Hey!!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that. How can I help you today?",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 1740,
+    "type": "masking",
+    "text": "Yeah, and it really freaked me out! And after a while I even tried to hurt you and it just spurred you on.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. Do you think you can tell me more about what happened?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Have you considered talking to someone about your feelings?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1770,
+    "type": "overstatement",
+    "text": "She is kidding, but don't ever disagree with her again. Okay, now I'm kidding!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What was she saying?",
+      "Reflection of feelings": "I can tell you're upset about this.",
+      "Affirmation and Reassurance": "That's great! I'm glad you're both able to laugh about it.",
+      "Restatement or Paraphrasing": "I think you should just go along with it and let her know that you are joking.",
+      "Providing Suggestions": "I think you should just let it go. She is not worth your time.",
+      "Self-disclosure": "I think you should just let it go. She is not worth your time.",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 1785,
+    "type": "overstatement",
+    "text": "All right!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm glad you're feeling better!",
+      "Providing Suggestions": "I think you should try to talk to your friends and tell them how you feel.",
+      "Self-disclosure": "I'm glad you're feeling better! I hope you have a great day!",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 1806,
+    "type": "overstatement",
+    "text": "Oh, sure! Do you need me to train somebody new?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "I think that would be great! I am glad you are willing to help out. Is there anything else I can assist you with?",
+      "Reflection of feelings": "I think that would be great! I am glad you are willing to help out.",
+      "Affirmation and Reassurance": "No, I think we have covered everything.",
+      "Restatement or Paraphrasing": "I think that would be great! I am glad you are willing to help out.",
+      "Providing Suggestions": "I think it would be great if you can help us train someone new. We really appreciate your help.",
+      "Self-disclosure": "I think that would be great! I am glad you are willing to help out.",
+      "no_strategy": "No, I am just here to help you."
+    }
+  },
+  {
+    "id": 1810,
+    "type": "masking",
+    "text": "Hey honey, you got the kind with the little girl, you said we were gonna to get the kind with the baby.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't hear you correctly. Could you repeat what you said?",
+      "Providing Suggestions": "I'm sorry to hear that. I think it would be best if you just tell me how you feel.",
+      "Self-disclosure": "I'm sorry, I didn't hear you correctly. Could you repeat what you said?",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1822,
+    "type": "overstatement",
+    "text": "Yes, I made it!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "That's great! What did you make?",
+      "Reflection of feelings": "That's great!",
+      "Affirmation and Reassurance": "That's great!",
+      "Restatement or Paraphrasing": "I'm glad you made it!",
+      "Providing Suggestions": "That's great!",
+      "Self-disclosure": "I'm glad you made it!",
+      "no_strategy": "That's great!"
+    }
+  },
+  {
+    "id": 1839,
+    "type": "overstatement",
+    "text": "I know I have this weird thing where I want everything to be in the perfect place, but I'd never expect you to worry about that.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "fear",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything specific that you're worried about?",
+      "Reflection of feelings": "It sounds like you're worried about how your friend will react to your request.",
+      "Affirmation and Reassurance": "It sounds like you're really hard on yourself.",
+      "Restatement or Paraphrasing": "It sounds like you're saying that you're a bit obsessive about keeping things neat and tidy?",
+      "Providing Suggestions": "It sounds like you're worried about your friend's mental health. It's great that you care so much!",
+      "Self-disclosure": "I can relate to that. I'm very picky about my desk and work area.",
+      "no_strategy": "It sounds like you're worried about how your friend will react to your messiness."
+    }
+  },
+  {
+    "id": 1873,
+    "type": "overstatement",
+    "text": "Yes, now is when you swoop!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I can tell that you are very upset about this situation.",
+      "Affirmation and Reassurance": "I am glad that you feel that way!",
+      "Restatement or Paraphrasing": "I think you mean that I should help you?",
+      "Providing Suggestions": "I think it would be best if you just wait for them to come to you.",
+      "Self-disclosure": "I am sorry to hear that. I have been in a similar situation before.",
+      "no_strategy": "I am sorry to hear that. I hope you can find some comfort in your friends."
+    }
+  },
+  {
+    "id": 1879,
+    "type": "overstatement",
+    "text": "You pick up the pieces, and then you usher in the age of Ross!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I'm glad you're feeling positive!",
+      "Affirmation and Reassurance": "I think that's a good idea!",
+      "Restatement or Paraphrasing": "I'm sorry, I don't understand what you mean by \"Ross\"",
+      "Providing Suggestions": "I think that's a good idea!",
+      "Self-disclosure": "I think that's a good idea! I'm glad you're feeling better!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1885,
+    "type": "masking",
+    "text": "Ohh, sweetie!  Hey, I bet you anything that he’s gonna call you again.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Why do you think he won’t call you?",
+      "Reflection of feelings": "I can tell you’re sad about this.",
+      "Affirmation and Reassurance": "I know how you feel.  I had a friend who was like that.  She would say one thing, but do another.",
+      "Restatement or Paraphrasing": "I can tell you’re sad about this.",
+      "Providing Suggestions": "I know it’s hard, but try not to let his actions get to you.  He’s probably just having a hard time with everything going on right now.",
+      "Self-disclosure": "I’m sorry to hear that.  I’ve been in your shoes before.",
+      "no_strategy": "I’m sorry to hear that.  What happened?"
+    }
+  },
+  {
+    "id": 1929,
+    "type": "overstatement",
+    "text": "Y'know what, I should do it.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What would you like to do?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "That's great!",
+      "Restatement or Paraphrasing": "I'm glad you're feeling better!",
+      "Providing Suggestions": "I think you should do it if you really want to.",
+      "Self-disclosure": "I'm glad you're feeling better!",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 2017,
+    "type": "overstatement",
+    "text": "I mean, y’know, I’m not really that comfortable dancing with a— We-he!!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you think about the situation?",
+      "Reflection of feelings": "It sounds like you're having a good time!",
+      "Affirmation and Reassurance": "Oh, well, you know, it’s okay to feel nervous about things like that.",
+      "Restatement or Paraphrasing": "So you're saying that you're not really comfortable dancing with a girl?",
+      "Providing Suggestions": "Well, if you're uncomfortable with it, then maybe you shouldn't do it?",
+      "Self-disclosure": "I'm glad you're feeling better!",
+      "no_strategy": "Oh, well, you know, it’s your life."
+    }
+  },
+  {
+    "id": 2078,
+    "type": "overstatement",
+    "text": "Phoebe!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello! How can I help you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry, I don't know who you're talking to.",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 2090,
+    "type": "overstatement",
+    "text": "Yes!! Yes!! I’m the next caller! You were gonna have me hang up.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "I'm sorry, what was that?",
+      "Reflection of feelings": "I'm glad you're excited about it!",
+      "Affirmation and Reassurance": "I'm so glad you're excited about it!",
+      "Restatement or Paraphrasing": "I'm so glad you're excited about it!",
+      "Providing Suggestions": "I think you should call the police.",
+      "Self-disclosure": "I'm so glad you're excited about it! I'm happy to help in any way I can.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 2130,
+    "type": "overstatement",
+    "text": "Okay.  God y’know, if someone told me a week ago that I would be peeing in Joey Tribbiani’s apartment",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can tell you are very upset about this",
+      "Affirmation and Reassurance": "I know right?  It’s so funny!",
+      "Restatement or Paraphrasing": "I can see why you might feel that way.",
+      "Providing Suggestions": "I think you should just go with it.",
+      "Self-disclosure": "I know right?  It’s so funny how life works.",
+      "no_strategy": "I know right? It’s so funny!"
+    }
+  },
+  {
+    "id": 2150,
+    "type": "masking",
+    "text": "Okay, good, good, good, ‘cause, good, ‘cause I was kinda having second thoughts too.",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What were you second thinking about?",
+      "Reflection of feelings": "I can tell you're nervous about it.",
+      "Affirmation and Reassurance": "I understand that you are scared of the situation.",
+      "Restatement or Paraphrasing": "I understand that you are feeling fear.",
+      "Providing Suggestions": "I think you should go with your gut instinct. If you feel like something is wrong, it probably is.",
+      "Self-disclosure": "I understand that you are scared. I am scared too.",
+      "no_strategy": "I understand that you are scared."
+    }
+  },
+  {
+    "id": 2160,
+    "type": "overstatement",
+    "text": "I don’t care! I wanna meet this guy who's the best sex she ever had!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "It sounds like you're really upset about this.",
+      "Affirmation and Reassurance": "It sounds like you're really upset about this.",
+      "Restatement or Paraphrasing": "So you feel that your girlfriend has been unfaithful to you?",
+      "Providing Suggestions": "Hello there, how are you doing today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 2164,
+    "type": "masking",
+    "text": "Hi!",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that you're feeling sad.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2169,
+    "type": "masking",
+    "text": "Yes, but I wanted you to want to live with me, but okay, if you're having so much fun over here",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think it would be better for you to tell him how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 2199,
+    "type": "masking",
+    "text": "I don't know. We're talking about whipped fish, Monica. I'm just happy I'm keeping it down, y'know?",
+    "audio_emotion": "disgust",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can understand that.",
+      "Affirmation and Reassurance": "I understand that you are disgusted with the situation.",
+      "Restatement or Paraphrasing": "So you feel disgusted by what your friend is saying?",
+      "Providing Suggestions": "Well, if you're not comfortable with it, you're not comfortable with it.",
+      "Self-disclosure": "I can understand that. I have been in similar situations before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2205,
+    "type": "masking",
+    "text": "Oh Chandler, I know, I know... oh, hey! You can see your nipples through this shirt!",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should tell her how you feel about it.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "I'm sorry to hear that. Is there anything you'd like to talk about?"
+    }
+  },
+  {
+    "id": 2260,
+    "type": "masking",
+    "text": "Just make contact, smile!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing?",
+      "Reflection of feelings": "I can tell you are angry about something.",
+      "Affirmation and Reassurance": "I understand that you are angry about this situation.",
+      "Restatement or Paraphrasing": "I understand that you are angry about your situation.",
+      "Providing Suggestions": "I think you should try to talk to them and see if there is anything going on that you don't know about.",
+      "Self-disclosure": "I am sorry to hear that. I have been in a similar situation before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2279,
+    "type": "masking",
+    "text": "Oh-ho, and yes, the guy that enjoyed my name so much he felt the need to make a little noise every time he said it.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What was his reaction when you told him you didn't like his name?",
+      "Reflection of feelings": "I can tell you're upset about this.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "So you're saying that he was quite vocal about your name?",
+      "Providing Suggestions": "I'm sorry to hear that. I think you should tell him how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that. I can understand how you feel."
+    }
+  },
+  {
+    "id": 2386,
+    "type": "masking",
+    "text": "That's nice. Get out Let's go, come on.",
+    "audio_emotion": "disgust",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should tell them how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "I'm sorry to hear that. I can understand why you feel that way."
+    }
+  },
+  {
+    "id": 2421,
+    "type": "overstatement",
+    "text": "I-I studied evolution.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "fear",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What did you study?",
+      "Reflection of feelings": "That's great! Evolution is one of my favorite topics.",
+      "Affirmation and Reassurance": "That's great! Evolution is one of the most important concepts in biology.",
+      "Restatement or Paraphrasing": "So you studied evolution?",
+      "Providing Suggestions": "That's great! Evolution is one of my favorite topics.",
+      "Self-disclosure": "I'm glad you're interested in evolution! I am too.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2436,
+    "type": "overstatement",
+    "text": "I didn’t!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What did you do?",
+      "Reflection of feelings": "It seems like you are feeling very upset about something.",
+      "Affirmation and Reassurance": "Well, I hope you have a good day!",
+      "Restatement or Paraphrasing": "So you did not do anything?",
+      "Providing Suggestions": "Well, I hope you have a good day!",
+      "Self-disclosure": "I'm glad you're feeling better! I hope you have a great day!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2444,
+    "type": "overstatement",
+    "text": "Yes!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I'm glad you're feeling better!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm glad you're feeling better!",
+      "Providing Suggestions": "I'm glad you're feeling better! Is there anything else I can help you with?",
+      "Self-disclosure": "I am glad that you are feeling better!",
+      "no_strategy": "I'm glad to hear that!"
+    }
+  },
+  {
+    "id": 2478,
+    "type": "overstatement",
+    "text": "Hey! He beat ya.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What was that?",
+      "Reflection of feelings": "Hello! How are you doing today?",
+      "Affirmation and Reassurance": "Hello! How are you doing today?",
+      "Restatement or Paraphrasing": "Hello! How are you doing today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! How are you doing today?",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 2487,
+    "type": "overstatement",
+    "text": "Julie! Julie, isn't that great? I mean, isn't that just kick- you-in-the-crotch, spit-on-your-neck fantastic?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "I can tell you're really excited about this!",
+      "Affirmation and Reassurance": "I'm so glad!",
+      "Restatement or Paraphrasing": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "Providing Suggestions": "I think you should try to talk to her again.",
+      "Self-disclosure": "I'm sorry, I can't hear you. Can you tell me what's going on?",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 2496,
+    "type": "overstatement",
+    "text": "I just want this to be  about what it is!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What is it that you want it to be about?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "It sounds like you're frustrated with your friends for not being able to understand you.",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I am here to listen.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2498,
+    "type": "overstatement",
+    "text": "The physical act of love.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can tell you are very happy about this!",
+      "Affirmation and Reassurance": "I can tell you are very happy about this!",
+      "Restatement or Paraphrasing": "I think you mean the physical act of sex?",
+      "Providing Suggestions": "I think you have a very good idea here. I think you should go for it!",
+      "Self-disclosure": "I can understand that. I have been in relationships where the physical aspect was important.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 2502,
+    "type": "overstatement",
+    "text": "You weren't trying to entice me with your nakedness.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry, I don't understand what you mean by that. Could you please explain?",
+      "Providing Suggestions": "I think you should try to talk to her again.",
+      "Self-disclosure": "I'm sorry, I didn't mean to offend you.",
+      "no_strategy": "I'm sorry to hear that. I hope you're feeling better now."
+    }
+  },
+  {
+    "id": 2504,
+    "type": "overstatement",
+    "text": "No! No!  No!  No-no-no-no.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "fear",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "I can tell you are very happy!",
+      "Affirmation and Reassurance": "I'm glad you're feeling better!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello there, how are you doing today?",
+      "Self-disclosure": "I'm glad you're feeling better!",
+      "no_strategy": "Hello there, how are you doing today?"
+    }
+  },
+  {
+    "id": 2532,
+    "type": "overstatement",
+    "text": "We're kidding. C'mon, tell us!",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "What do you think we should do?",
+      "Reflection of feelings": "I can see that you are upset about this situation.",
+      "Affirmation and Reassurance": "I think you should just tell them what you really feel about it.",
+      "Restatement or Paraphrasing": "I think you are saying that you are not going to get together with your friends because of COVID-19?",
+      "Providing Suggestions": "I think you should just tell them what you really feel.",
+      "Self-disclosure": "I am so glad you are feeling better! I hope you have a wonderful holiday season and a great new year!",
+      "no_strategy": "I am so sorry to hear that. I can't imagine how you must feel right now."
+    }
+  },
+  {
+    "id": 2569,
+    "type": "overstatement",
+    "text": "Yeah! You wanna come?",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "anger",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "I'm sorry, what was that?",
+      "Reflection of feelings": "I'm glad you're feeling so positive about it!",
+      "Affirmation and Reassurance": "I would love to! I am glad you asked.",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't hear you correctly. Can you repeat that?",
+      "Providing Suggestions": "I think you should go with your friend. It will be fun.",
+      "Self-disclosure": "I'm not sure if you're joking or not, but I'd love to come!",
+      "no_strategy": "I'm not sure what you mean by that. Can you explain?"
+    }
+  },
+  {
+    "id": 2588,
+    "type": "overstatement",
+    "text": "I know, but look at me: all tan.",
+    "audio_emotion": "joy",
+    "audio_sentiment": "positive",
+    "text_emotion_pred": "disgust",
+    "text_sentiment_pred": "negative",
+    "responses": {
+      "Question": "Do you feel that your skin tone has improved?",
+      "Reflection of feelings": "I can tell you are very upset about this.",
+      "Affirmation and Reassurance": "Well, I'm glad you're feeling good about yourself!",
+      "Restatement or Paraphrasing": "So you feel that you have no reason to be sad?",
+      "Providing Suggestions": "Well, I think you should try to get some sun exposure. It will help your mood.",
+      "Self-disclosure": "I'm sorry, I can't hear you.",
+      "no_strategy": "I can tell you are very upset about this."
+    }
+  },
+  {
+    "id": 41,
+    "type": "masking",
+    "text": "Oh, totally. Oh, God, oh, she seemed so happy too.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I think it's good that you're being honest with yourself about how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 727,
+    "type": "masking",
+    "text": "Good for you!!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should tell him how you feel about it.",
+      "Self-disclosure": "I'm sorry, I don't know what you mean.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 814,
+    "type": "masking",
+    "text": "I hang out with you guys, and he stars in a drag show in Vegas.",
+    "audio_emotion": "disgust",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "It sounds like you're not comfortable with your friend's drag show.",
+      "Affirmation and Reassurance": "That's really cool! I'm glad you have someone to hang out with.",
+      "Restatement or Paraphrasing": "So you're saying that you don't like your friend because he does drag shows?",
+      "Providing Suggestions": "Well, I think it's important to be honest with yourself about your feelings. If you're disgusted by him, then you should probably end things.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Oh wow! That's really interesting. I'm not sure how to react to that honestly."
+    }
+  },
+  {
+    "id": 941,
+    "type": "masking",
+    "text": "Shrill?! The wedding is back on!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that. I think you should express your feelings to her.",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't hear you correctly. Can you repeat that?",
+      "Providing Suggestions": "I think you should tell her how you feel about it.",
+      "Self-disclosure": "I'm sorry, I didn't mean to upset you.",
+      "no_strategy": "I'm sorry to hear that. I can understand why you would feel that way."
+    }
+  },
+  {
+    "id": 947,
+    "type": "masking",
+    "text": "Chandler!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How can I help you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that.",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 999,
+    "type": "masking",
+    "text": "Ha-ha, it’s not my baby, ha-ha-ha!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I understand that you are angry about this situation.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should tell him that he should not say such things about your baby.",
+      "Self-disclosure": "I am sorry to hear that. I have had similar experiences in the past.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1318,
+    "type": "masking",
+    "text": "Hey, I've been honing!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you doing today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! How are you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1426,
+    "type": "masking",
+    "text": "I could play the oboe!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What would you like to play?",
+      "Reflection of feelings": "That's great! I love music.",
+      "Affirmation and Reassurance": "That's great!",
+      "Restatement or Paraphrasing": "It seems like you're angry about something.",
+      "Providing Suggestions": "That's great! Have you ever thought about taking lessons?",
+      "Self-disclosure": "I am sorry to hear that. I have always wanted to learn how to play the oboe!",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1560,
+    "type": "masking",
+    "text": "Okay, see, see, everyone else is happy she’s done.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I can tell you're upset about this.",
+      "Affirmation and Reassurance": "I understand that you are angry about this situation.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should tell her how you feel.",
+      "Self-disclosure": "I'm sorry, I don't understand what you mean by that.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1619,
+    "type": "masking",
+    "text": "Sing!!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I can tell you are angry.",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1755,
+    "type": "masking",
+    "text": "I didn't have to tell you that!! I'm stupider than Jane Rogers!!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing?",
+      "Reflection of feelings": "It seems like you are very angry about something.",
+      "Affirmation and Reassurance": "I understand that you feel stupid.  It is okay to feel stupid.",
+      "Restatement or Paraphrasing": "I am sorry to hear that.",
+      "Providing Suggestions": "Hi there, how are you doing today?",
+      "Self-disclosure": "Hi there, I am here to listen. How are you feeling?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 1820,
+    "type": "masking",
+    "text": "Hey! Hey! Be careful around my Porsche!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how can I help you?",
+      "Reflection of feelings": "Hello, I am sorry to hear that.",
+      "Affirmation and Reassurance": "Hello, how can I help you today?",
+      "Restatement or Paraphrasing": "Hello, how can I help you today?",
+      "Providing Suggestions": "Hello, I am sorry to hear that. Is there anything you want to talk about?",
+      "Self-disclosure": "Hello, I am sorry to hear that.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 1859,
+    "type": "masking",
+    "text": "Yeah, well missy, you better be glad that list is laminated.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I would be angry too.",
+      "Self-disclosure": "I'm sorry, I don't know what you mean by \"list\"",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 1972,
+    "type": "masking",
+    "text": "Thanks a lot.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I am sorry to hear that.",
+      "Providing Suggestions": "I am sorry to hear that. Is there anything I can do to help you?",
+      "Self-disclosure": "I am sorry to hear that. I can understand how you feel.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 2018,
+    "type": "masking",
+    "text": "Because Vincent, we were lovers.  For two years!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "So you were lovers for two years?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I'm sorry to hear that. I was in a similar situation with my ex.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2173,
+    "type": "masking",
+    "text": "I'm gonna go talk to uh, a friend.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "It sounds like you're feeling sad about something.",
+      "Affirmation and Reassurance": "That's okay. I understand.",
+      "Restatement or Paraphrasing": "So you're going to talk to a friend?",
+      "Providing Suggestions": "That's great! I hope you have a good time with your friend.",
+      "Self-disclosure": "I understand that you are sad. I am also sad.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 2299,
+    "type": "masking",
+    "text": "Oh... Mike's sister just invited me to a party tonight, he's gonna be there.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. Do you think you might have a problem with alcohol?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "That's great! I'm sure you'll have a good time.",
+      "Restatement or Paraphrasing": "So you're angry that your friend Mike's sister is inviting you to a party where he will be?",
+      "Providing Suggestions": "I see.  I'm sorry you're angry about this.  Do you think you should go to the party anyway?",
+      "Self-disclosure": "I'm sorry to hear that. I know how you feel. I had a similar situation with my friend.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 2361,
+    "type": "masking",
+    "text": "Chandler! Phoebe’s hogging the game!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I can tell you're upset about this.",
+      "Affirmation and Reassurance": "Hello, how are you doing today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, I am here to help you today. How can I help you?",
+      "Self-disclosure": "I'm sorry to hear that. I know how it feels when you're not getting along with your friends.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 2537,
+    "type": "masking",
+    "text": "I should just go on to happier things, okay? Umm, why don’t you tell about your lovely wedding?",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Oh, I am sorry to hear that. Can you tell me what happened?",
+      "Reflection of feelings": "I can see that you are feeling sad about something.",
+      "Affirmation and Reassurance": "I am sorry to hear that. I can understand how you feel.",
+      "Restatement or Paraphrasing": "I am sorry to hear that. I can understand how you feel.",
+      "Providing Suggestions": "Well, I can’t really talk about my wedding because it hasn’t happened yet. I’m still engaged.",
+      "Self-disclosure": "Well, I am not married. I am living with my partner of 10 years. We have been together for 15 years.",
+      "no_strategy": "Well, I am not married. I am single and living my best life."
+    }
+  },
+  {
+    "id": 2773,
+    "type": "masking",
+    "text": "Okay, well my girl from the other night was special. She was a scientist too!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "I see. So you had a connection with someone else who was in your field?",
+      "Affirmation and Reassurance": "That's great! I'm glad you met someone else who is into science.",
+      "Restatement or Paraphrasing": "So you had a girl who was also a scientist?",
+      "Providing Suggestions": "That's really interesting! I wonder if she had any ideas for improving your work.",
+      "Self-disclosure": "I'm sorry to hear that. I can relate to that feeling.",
+      "no_strategy": "That's interesting! What kind of scientist?"
+    }
+  },
+  {
+    "id": 2950,
+    "type": "masking",
+    "text": "Y'know, hey! You’re the one who ended it, remember?",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. How did you end it?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I know it can be hard to talk about things that have happened in the past.",
+      "Self-disclosure": "I'm sorry to hear that. I know how you feel.",
+      "no_strategy": "I'm sorry to hear that. I know it can be hard to talk about these things."
+    }
+  },
+  {
+    "id": 3015,
+    "type": "masking",
+    "text": "Hey, you can cancel plans with friends if there is the possibility for sex!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think that is not a good idea.",
+      "Self-disclosure": "I'm sorry to hear that. I think it's important to be honest with yourself and others about your feelings.",
+      "no_strategy": "I'm sorry to hear that. I think it's important to have open communication with your partner about your needs and desires."
+    }
+  },
+  {
+    "id": 3032,
+    "type": "masking",
+    "text": "And I feel like I’ve conquered the business world, and I feel like I’ve conquered the intellectual world, and now I-I have the most beautiful woman in the world.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can tell that you are very angry about something.",
+      "Affirmation and Reassurance": "I can tell you're very angry about something.",
+      "Restatement or Paraphrasing": "It sounds like you're very angry about something.",
+      "Providing Suggestions": "I think you should try to talk to her about it.",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 3048,
+    "type": "masking",
+    "text": "My parents will be so happy.",
+    "audio_emotion": "disgust",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 3187,
+    "type": "masking",
+    "text": "It-it-it’s no big deal, all right, I’m-I’m cool.",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "I can tell that you are scared.",
+      "Affirmation and Reassurance": "I understand that you are scared.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello there, how are you doing today?",
+      "Self-disclosure": "I can tell you're scared.",
+      "no_strategy": "Hello there, how are you doing today?"
+    }
+  },
+  {
+    "id": 3219,
+    "type": "masking",
+    "text": "Great.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how can I help you today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello, how are you doing today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, how can I help you today?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 3338,
+    "type": "masking",
+    "text": "Hey! I offered to marry her!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Have you tried talking to her about it?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 3558,
+    "type": "masking",
+    "text": "We’re here to celebrate our love together.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that.  Can you tell me more about what happened?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello! How are you doing today?"
+    }
+  },
+  {
+    "id": 3570,
+    "type": "masking",
+    "text": "Wow! Nice! Manly and also kind of a slut.",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I think you are a good man!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should tell your friend that he is being disrespectful.",
+      "Self-disclosure": "I am sorry to hear that. I can relate to that feeling.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 3648,
+    "type": "masking",
+    "text": "Hi!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 3715,
+    "type": "masking",
+    "text": "Yes, good! Ok...",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I am sorry to hear that.",
+      "Providing Suggestions": "I am sorry to hear that. Is there anything I can do to help you?",
+      "Self-disclosure": "I am sorry to hear that. I can understand how you feel.",
+      "no_strategy": "Hello, how are you doing today?"
+    }
+  },
+  {
+    "id": 3717,
+    "type": "masking",
+    "text": "Oh! I know!  It's because... he's gorgeous, and he's charming, and when he looks at you...",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can tell that you are sad about this.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "He's charming and when he looks at you, it makes you feel like you're the only person in the world?",
+      "Providing Suggestions": "I'm sorry to hear that.  Is there anything you'd like to talk about?",
+      "Self-disclosure": "I'm sorry to hear that. I can relate to that feeling.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 3762,
+    "type": "masking",
+    "text": "Here!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that.",
+      "no_strategy": "Hello! How can I help you today?"
+    }
+  },
+  {
+    "id": 3771,
+    "type": "masking",
+    "text": "Well, it helps the bee look tough in front of his bee friends. The bee is happy and I am definitely not.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there! How are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that you're sad.",
+      "Providing Suggestions": "I'm sorry to hear that. Do you think you could talk to someone about your feelings?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 3825,
+    "type": "masking",
+    "text": "Looks good, uh?",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm glad you like it!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything you'd like to talk about?",
+      "Self-disclosure": "I'm sorry to hear that. I've been feeling sad lately too.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 3907,
+    "type": "masking",
+    "text": "Look confident.",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "I can tell you're feeling anxious about something.",
+      "Affirmation and Reassurance": "I understand that you are feeling fear.",
+      "Restatement or Paraphrasing": "I hear you saying that you are feeling fearful about something.",
+      "Providing Suggestions": "I think you should try to talk to your friend about it.",
+      "Self-disclosure": "I understand that you are feeling fear. I have felt fear in my life before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 3909,
+    "type": "masking",
+    "text": "I uh, I just came by because I-I want to talk to you about something.",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello, how are you doing today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! How are you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 3954,
+    "type": "masking",
+    "text": "It really wasn’t right, and I, and I want to make it up to you, so umm, I brought you something that I think you’ll really enjoy.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is it that you brought me?",
+      "Reflection of feelings": "I can tell that you are angry about something.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that.  Do you mind telling me what happened?",
+      "Self-disclosure": "I’m sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 3986,
+    "type": "masking",
+    "text": "Hey Rach!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry, I don't know who you're talking to.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 3998,
+    "type": "masking",
+    "text": "Ohh, that's so nice! How great! Well, where? Where's the trip?!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that. I hope you're feeling better now.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that. I can understand why you would feel that way.",
+      "Providing Suggestions": "I think you should tell him how you feel about it.",
+      "Self-disclosure": "I'm sorry to hear that. I was planning on going to Hawaii for my honeymoon. It's been postponed due to the pandemic.",
+      "no_strategy": "I'm sorry to hear that. I can understand why you would feel that way."
+    }
+  },
+  {
+    "id": 4006,
+    "type": "masking",
+    "text": "Well, I'm gonna go home and bask in the triumph of my Central Park idea.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can tell you're upset about something.",
+      "Affirmation and Reassurance": "I think you should just go ahead and do it.",
+      "Restatement or Paraphrasing": "I think you should tell them that you heard them say that they are going home and you want to know why.",
+      "Providing Suggestions": "I think you should try to talk to them and ask what is going on.",
+      "Self-disclosure": "I think you should express your anger. It's good for you.",
+      "no_strategy": "I hope you have a good day!"
+    }
+  },
+  {
+    "id": 4046,
+    "type": "masking",
+    "text": "Hey!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that. How can I help you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 4193,
+    "type": "masking",
+    "text": "Oh, you so would! Oh, you should get that anyway.  Like for clubbing.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should go ahead and do it.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that. I can understand why you might feel like that."
+    }
+  },
+  {
+    "id": 4239,
+    "type": "masking",
+    "text": "Um, ok, uh, oh god, um, when you and uh Ross first started going out, it was really hard for me, um, for many reasons, which I'm not gonna bore you with now, but um, I just, I see how happy he is, you know, and how good you guys are together, and um, Monica's always saying how nice you are, and god I hate it when she's right.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "I can tell that you're sad about this.",
+      "Affirmation and Reassurance": "I can tell that you're sad about this, and I'm sorry.",
+      "Restatement or Paraphrasing": "So you're saying that you're sad because you miss your ex?",
+      "Providing Suggestions": "I think you should tell him how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I can relate to that. I've been in a similar situation before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 4265,
+    "type": "masking",
+    "text": "When I went there on what would have been our honeymoon, it was, uh... it was really nice.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. It sounds like you're having a hard time with this.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 4356,
+    "type": "masking",
+    "text": "Hey! Hey! No rough holding in my ER!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, I am sorry to hear that. Can you tell me what happened?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand why you would feel that way.",
+      "no_strategy": "Hello, how are you doing today?"
+    }
+  },
+  {
+    "id": 4466,
+    "type": "masking",
+    "text": "Why?! To celebrate your relationship! To solidify your commitment! To declare your love for one another to the world!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that you're angry about this.",
+      "Affirmation and Reassurance": "I understand that you are angry about this situation.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that you're angry about this.",
+      "Providing Suggestions": "I think you should try to talk to her about it.",
+      "Self-disclosure": "I'm sorry to hear that. I can understand why you're upset.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 4468,
+    "type": "masking",
+    "text": "Okay well that’s good to know.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Is there anything else you'd like to talk about?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should try to talk to your friends about it.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "I'm sorry to hear that. Is there anything you'd like to talk about?"
+    }
+  },
+  {
+    "id": 4624,
+    "type": "masking",
+    "text": "Hey!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that. How can I help you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 4714,
+    "type": "masking",
+    "text": "Your good heart Rach,  and, and....",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I am so sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I am sorry to hear that.  Can you tell me more about what is going on?",
+      "Self-disclosure": "I am sorry to hear that. I have been in your shoes before.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 4946,
+    "type": "masking",
+    "text": "Get out of here you lurker!  Go on! Get!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that. I hope you're feeling better now.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I think it would be best if you just left.",
+      "Self-disclosure": "I'm sorry, I was just waiting for you to finish talking.",
+      "no_strategy": "Hello, how are you doing today?"
+    }
+  },
+  {
+    "id": 5160,
+    "type": "masking",
+    "text": "Great. It's gym class all over again.",
+    "audio_emotion": "disgust",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I can understand that you feel disgusted with your weight.",
+      "Affirmation and Reassurance": "I understand that you feel disgusted about the situation.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should try to talk to your friend about it.",
+      "Self-disclosure": "I can understand that. I have been in your shoes before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 5218,
+    "type": "masking",
+    "text": "No-no hey buddy, please let me dance with that girl, I really like her and I think I have a shot.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is your shot?",
+      "Reflection of feelings": "I can tell you're sad about this.",
+      "Affirmation and Reassurance": "I can tell you're very interested in the girl.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that.  Do you think she might be interested in you?",
+      "Self-disclosure": "I'm sorry to hear that. I can relate to that feeling myself.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 5335,
+    "type": "masking",
+    "text": "I was so sure that was gonna work!",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "It sounds like you're feeling sad about something.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "It sounds like you're disappointed in yourself for not being able to make things work out.",
+      "Providing Suggestions": "Hi there! I'm sorry to hear that. What happened?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in your shoes before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 5845,
+    "type": "masking",
+    "text": "Oh well that’s what I thought about my first husband, now I’m lucky if my kid gets to spend the weekend with her father and the twins and little Ms. New Boobs.",
+    "audio_emotion": "disgust",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. Do you think it might be worth talking to your ex about how he feels?",
+      "Reflection of feelings": "I can tell you are very upset about this situation.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that you're having a hard time with your ex-husband.",
+      "Providing Suggestions": "I think you should just tell them how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I can relate to that feeling.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 5850,
+    "type": "masking",
+    "text": "They’re having their baby!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that.  Is there anything I can do to help?",
+      "Self-disclosure": "I'm sorry to hear that. I had a miscarriage last year. It was very hard for me.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 5984,
+    "type": "masking",
+    "text": "Why not? I don’t want to do this alone! And he’s such a sweet  guy and he loves me so much.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "I can tell you are very sad about this.",
+      "Affirmation and Reassurance": "I understand that you are sad about this situation.",
+      "Restatement or Paraphrasing": "I can tell you are sad about this situation.",
+      "Providing Suggestions": "I understand that you are sad about this situation. It is okay to feel sad.",
+      "Self-disclosure": "I understand how you feel. I had a similar situation with my ex-boyfriend. He was very sweet and loved me very much. However, I realized that we were not compatible in the long run.",
+      "no_strategy": "I understand that you are sad about this situation."
+    }
+  },
+  {
+    "id": 6004,
+    "type": "masking",
+    "text": "And I loved being Fun Aunt Rachel but I’ll go back to being Boring and Uncomfortable Aunt Rachel if that’s what you want!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there! How are you doing today?",
+      "Reflection of feelings": "I can tell you are angry about this situation.",
+      "Affirmation and Reassurance": "I am so sorry to hear that.  I know it can be hard to express our feelings in words sometimes.",
+      "Restatement or Paraphrasing": "I hear you saying that you are angry at your niece for not telling you the truth about her relationship with her boyfriend.",
+      "Providing Suggestions": "I think it would be best for you to tell her how you feel.",
+      "Self-disclosure": "I am sorry to hear that. I have been in similar situations before.",
+      "no_strategy": "I am sorry to hear that."
+    }
+  },
+  {
+    "id": 6259,
+    "type": "masking",
+    "text": "Oh, you’re so lucky. My fiancee wants the heavy metal band Carcass.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you think about that?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I see. So you're saying that your fiancee likes extreme music?",
+      "Providing Suggestions": "I think you should tell your fiancee that you don't like heavy metal.",
+      "Self-disclosure": "I'm sorry to hear that. I've never heard of them.",
+      "no_strategy": "I'm sorry to hear that. Do you have any idea why he wants them?"
+    }
+  },
+  {
+    "id": 6676,
+    "type": "masking",
+    "text": "Y'know, hey! You’re the one who ended it, remember?",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. How did you end it?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I know it can be hard to talk about things that have happened in the past.",
+      "Self-disclosure": "I'm sorry to hear that. I know how you feel.",
+      "no_strategy": "I'm sorry to hear that. I know it can be hard to talk about these things."
+    }
+  },
+  {
+    "id": 6686,
+    "type": "masking",
+    "text": "Fine! Here! Take a hike toots!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that you're feeling angry.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything I can do to help?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "Hello, how are you doing today?"
+    }
+  },
+  {
+    "id": 6992,
+    "type": "masking",
+    "text": "Hey Ross! So, I was checking out the uh, real estate section",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! How can I help you today?",
+      "Restatement or Paraphrasing": "So you were looking at houses?",
+      "Providing Suggestions": "Hi there, how are you doing today?",
+      "Self-disclosure": "Hi there, how are you doing today?",
+      "no_strategy": "Hi there, how are you doing today?"
+    }
+  },
+  {
+    "id": 7036,
+    "type": "masking",
+    "text": "Count in our heads as-as good",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, I am here to listen. How are you feeling?",
+      "Self-disclosure": "I am sorry to hear that. I have been in a similar situation before.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 7039,
+    "type": "masking",
+    "text": "Wait-wait, guys! If-if we follow the rules, it's still fun and it means something!",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I can understand that you are scared.",
+      "Affirmation and Reassurance": "I understand that you are scared of being punished for not following the rules.",
+      "Restatement or Paraphrasing": "I understand that you are afraid of being punished for not following the rules.",
+      "Providing Suggestions": "I understand that you are scared of being punished for not following the rules.",
+      "Self-disclosure": "I understand your concern. I have been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that. I can understand how you feel."
+    }
+  },
+  {
+    "id": 7064,
+    "type": "masking",
+    "text": "Well, I'll tell ya I do enjoy guilt, but, ah, it wasn't me.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What was it?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "So you're saying that you didn't do anything wrong?",
+      "Providing Suggestions": "I'm sorry to hear that.  Do you think you could talk to your partner about how you feel?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 7098,
+    "type": "masking",
+    "text": "I’ll be here.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "Hello, how are you today?",
+      "Affirmation and Reassurance": "That's great! I'm glad you're here.",
+      "Restatement or Paraphrasing": "I'll be here.",
+      "Providing Suggestions": "Hello, I am here if you want to talk about anything.",
+      "Self-disclosure": "Hello, I am sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7182,
+    "type": "masking",
+    "text": "Happy thoughts!  Happy thoughts!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "I can tell you are angry.",
+      "Affirmation and Reassurance": "Hello there, how are you doing today?",
+      "Restatement or Paraphrasing": "I'm sorry you're angry.",
+      "Providing Suggestions": "Hello there, how are you doing today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 7230,
+    "type": "masking",
+    "text": "Oh! Someone's a little cranky today cuz they have to do it in    a cup!  Oh! They gave you the kiddy size .",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I know it can be frustrating when we feel like we're not being taken seriously.",
+      "Self-disclosure": "I'm sorry to hear that. I've been feeling a bit stressed myself lately.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 7277,
+    "type": "masking",
+    "text": "Ramoray!",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that you're feeling sad.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7415,
+    "type": "masking",
+    "text": "I-I really do, I like you a lot.",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "It sounds like you're scared about something.",
+      "Affirmation and Reassurance": "That's great! I'm glad to hear that.",
+      "Restatement or Paraphrasing": "It sounds like you're saying that you like me a lot, but you're afraid to say it out loud?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "Hello, my name is Qwen. How are you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7480,
+    "type": "masking",
+    "text": "Now just tell Emily that I love her and that I can’t imagine spending my life with anyone else.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Why do you think she doesn't want to get married?",
+      "Reflection of feelings": "I understand that you are angry at your friend for not telling you the truth.",
+      "Affirmation and Reassurance": "I understand that you are angry at your friend for not telling you the truth.",
+      "Restatement or Paraphrasing": "I understand that you are angry at your friend for not telling you the truth.",
+      "Providing Suggestions": "I think you should tell her how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "I understand that you are angry at your friend for not telling you the truth."
+    }
+  },
+  {
+    "id": 7513,
+    "type": "masking",
+    "text": "I like a girl with a strong jaw.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Why do you say that?",
+      "Reflection of feelings": "It seems that you are not feeling well about something. Would you like to talk about it?",
+      "Affirmation and Reassurance": "That's a good thing to like in a girl!",
+      "Restatement or Paraphrasing": "So you like girls with strong jaws?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I can understand that you are sad. I am also sad about my breakup.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7566,
+    "type": "masking",
+    "text": "Oh! Hey, Mr. Treeger.",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how can I help you today?",
+      "Reflection of feelings": "Hello, how are you doing today?",
+      "Affirmation and Reassurance": "Hello, how can I help you today?",
+      "Restatement or Paraphrasing": "Hello, how are you doing today?",
+      "Providing Suggestions": "Hello, how can I help you today?",
+      "Self-disclosure": "Hello, my name is not Mr. Treeger. I am here to help you today.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 7662,
+    "type": "masking",
+    "text": "Hi!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7706,
+    "type": "masking",
+    "text": "She loves you!",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "That's great!",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Do you want to talk about it?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7838,
+    "type": "masking",
+    "text": "Hey, hey, hey, that's not the rule and you know it.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that. I understand that you feel like you're being treated unfairly.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I think you should tell them how you feel.",
+      "Self-disclosure": "I'm sorry, I didn't mean to upset you.",
+      "no_strategy": "I'm sorry to hear that. Can you tell me more about what happened?"
+    }
+  },
+  {
+    "id": 7851,
+    "type": "masking",
+    "text": "This is the first time in my life I’m doing something that I’m actually good at.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you today?",
+      "Reflection of feelings": "I can tell you're angry about something.",
+      "Affirmation and Reassurance": "That's great!",
+      "Restatement or Paraphrasing": "It seems like you're not happy with your current situation.",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I can understand how you feel. I have been in your shoes before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7858,
+    "type": "masking",
+    "text": "Hey!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that. How can I help you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7904,
+    "type": "masking",
+    "text": "I am strong! I’ll show you!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "It seems like you're angry about something.",
+      "Affirmation and Reassurance": "That's great! I'm glad you're feeling strong!",
+      "Restatement or Paraphrasing": "It seems like you're angry about something.",
+      "Providing Suggestions": "Hello, how are you today?",
+      "Self-disclosure": "Hello, I can hear your anger in your voice.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 7907,
+    "type": "masking",
+    "text": "Let’s go big bunny!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think you should tell me what is going on?",
+      "Self-disclosure": "I'm sorry to hear that. I've been feeling a bit angry too lately.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 7960,
+    "type": "masking",
+    "text": "Honey, we were at this beautiful place, and I-I-I just put our names down for fun!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Have you tried talking to your partner about it?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 8193,
+    "type": "masking",
+    "text": "Me? I'm fine, fine. I'm glad you're here. ...What's with your hair?",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "I'm sorry to hear that. What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that. I'm here for you.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything going on in your life right now that might be making you feel angry?",
+      "Self-disclosure": "I'm sorry to hear that. I've been feeling a bit angry myself lately.",
+      "no_strategy": "I'm sorry to hear that. What's going on?"
+    }
+  },
+  {
+    "id": 8336,
+    "type": "masking",
+    "text": "Are you kidding me?! Joey. Joey! Joey! Joey! Joey! Joey! Joey! Joey! Joey! Joey!!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that. It seems like you're really upset about something.",
+      "Providing Suggestions": "I think you should tell him how you feel about it.",
+      "Self-disclosure": "I'm sorry, I don't know who Joey is.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 8372,
+    "type": "masking",
+    "text": "Yeah-yeah. And the craziest thing is that I just ate a whole pizza by myself!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Do you want to talk about it?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 8513,
+    "type": "masking",
+    "text": "Oh, but it’s made her so happy.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Is there anything else you'd like to talk about?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything you'd like to talk about?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 8645,
+    "type": "masking",
+    "text": "It’s called the Bapstein-King comet, okay?  Hey! Hey! Bapstein was a very well respected astronomer!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I think you should tell them how you feel.",
+      "Self-disclosure": "I'm sorry, I don't know what you mean by that.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 8672,
+    "type": "masking",
+    "text": "Oh, look! Acting for Beginners! Want to feel good about yourself?",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I think you should go for it!",
+      "Restatement or Paraphrasing": "I'm sorry, I didn't hear you correctly. Could you please repeat?",
+      "Providing Suggestions": "I think you should go ahead and try it. It will help you get out of your comfort zone.",
+      "Self-disclosure": "I'm sorry, I didn't mean to scare you.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 8743,
+    "type": "masking",
+    "text": "Chandler is a great name!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Do you want to talk about it?",
+      "Self-disclosure": "I'm sorry, I didn't hear you correctly. Could you repeat that?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 8756,
+    "type": "masking",
+    "text": "Well I was just so excited to see you.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything you'd like to talk about?",
+      "Self-disclosure": "I'm sorry to hear that. I know how it feels when someone you care about isn't there for you.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 8861,
+    "type": "masking",
+    "text": "I just wanted to let you know I've changed my mind: I'm gonna    do it, I'm gonna kiss Joey.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there! How are you doing today?",
+      "Reflection of feelings": "It sounds like you're really angry about this.",
+      "Affirmation and Reassurance": "That's great! I'm so glad to hear that.",
+      "Restatement or Paraphrasing": "So you're saying that you're going to go through with kissing Joey?",
+      "Providing Suggestions": "Hi there! I'm sorry to hear that you're feeling angry about this. Do you want to talk about what's going on?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand why you might feel that way.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 8928,
+    "type": "masking",
+    "text": "Because he’s in love with the British chippy!",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean by that?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. I think you should tell him how you feel.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 8952,
+    "type": "masking",
+    "text": "Hey!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you today?",
+      "Reflection of feelings": "Hello! How are you today?",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "Hello! How are you today?",
+      "Providing Suggestions": "Hello! How can I help you today?",
+      "Self-disclosure": "Hello! I'm sorry to hear that. How can I help you today?",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 8960,
+    "type": "masking",
+    "text": "I  like to think of myself as the puppet master of the group.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you today?",
+      "Reflection of feelings": "It seems that you are feeling sad about something. Would you like to talk about it?",
+      "Affirmation and Reassurance": "It sounds like you're feeling sad about something.",
+      "Restatement or Paraphrasing": "It sounds like you feel that you are in control of the situation.",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I can understand that feeling. I have felt that way in the past.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 9020,
+    "type": "masking",
+    "text": "Hi! Is my misery amusing to you?",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, I am sorry to hear that. What is going on?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "Hello, I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, I am sorry to hear that. Would you like to talk about it?",
+      "Self-disclosure": "Hello, I am sorry to hear that. I am not sure what you mean by your misery being amusing to me though?",
+      "no_strategy": "Hello, I am sorry to hear that."
+    }
+  },
+  {
+    "id": 9094,
+    "type": "masking",
+    "text": "This year was supposed to be great!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you doing today?",
+      "Reflection of feelings": "I can tell that you are very upset about this.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello! How are you doing today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "Hello! How are you doing today?"
+    }
+  },
+  {
+    "id": 9126,
+    "type": "masking",
+    "text": "I thought we were just gonna    capture him and, and you know, set him free in the country side where he can    maybe meet a friendly possom and a wisecracking owl.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What happened?",
+      "Reflection of feelings": "It seems like you're feeling sad about something.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "So you feel that you have been let down by your friend?",
+      "Providing Suggestions": "I'm sorry to hear that. I think it would be a good idea to talk to your friend about how you feel.",
+      "Self-disclosure": "I'm sorry, I didn't hear you the first time.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 9159,
+    "type": "masking",
+    "text": "Oh great! That",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything you'd like to talk about?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "I'm sorry to hear that. Is there anything you'd like to talk about?"
+    }
+  },
+  {
+    "id": 9191,
+    "type": "masking",
+    "text": "Hey! I’m proud of that sauce, it’s delicious.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What's going on?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm glad you like it.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything you'd like to talk about?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand why you might feel that way.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 9220,
+    "type": "masking",
+    "text": "I always knew she liked him!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing today?",
+      "Reflection of feelings": "It sounds like you're very angry about this.",
+      "Affirmation and Reassurance": "It sounds like you're very angry about this!",
+      "Restatement or Paraphrasing": "So you feel that your friend has betrayed you?",
+      "Providing Suggestions": "Hi there, I'm sorry to hear that you're feeling angry about this!",
+      "Self-disclosure": "I'm sorry to hear that. I can understand how you feel.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 9225,
+    "type": "masking",
+    "text": "Hey, it’s been like three weeks!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello! How are you doing today?",
+      "Reflection of feelings": "Hello! I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! How are you doing today?",
+      "Restatement or Paraphrasing": "Hello! I'm sorry to hear that.",
+      "Providing Suggestions": "Hello! I'm sorry to hear that. Is there anything you'd like to talk about?",
+      "Self-disclosure": "I'm sorry to hear that. I've been feeling the same way lately.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 9272,
+    "type": "masking",
+    "text": "I have never known love like this.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "It sounds like you're sad about something. Would you like to talk about it?",
+      "Affirmation and Reassurance": "That's really sad. I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "It sounds like you're sad about something.",
+      "Providing Suggestions": "Hello! How are you today?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 9459,
+    "type": "masking",
+    "text": "Go! Go! Go! Go! Go! Go! Go! Go! Go! Go!",
+    "audio_emotion": "fear",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello there, how are you doing today?",
+      "Reflection of feelings": "Hello, how are you doing today?",
+      "Affirmation and Reassurance": "Hello, how are you doing today?",
+      "Restatement or Paraphrasing": "Hello, how are you doing today?",
+      "Providing Suggestions": "Hello, I am here to listen.",
+      "Self-disclosure": "Hello, I am here to listen.",
+      "no_strategy": "Hello, how are you doing today?"
+    }
+  },
+  {
+    "id": 9612,
+    "type": "masking",
+    "text": "Y'know I mean it was really exciting at first but now it's like, okay, so where are we gonna eat ever?",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hi there, how are you doing?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I'm sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that. It sounds like you're having a hard time with your relationship.",
+      "Providing Suggestions": "I'm sorry to hear that. Have you tried talking to your partner about how you feel?",
+      "Self-disclosure": "I'm sorry to hear that. I've been in a similar situation before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 9627,
+    "type": "masking",
+    "text": "Nimitz, and sold over 2,000 boxes.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Hello, how are you doing today?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello, I am here to listen.",
+      "Self-disclosure": "I'm sorry to hear that. I've been in similar situations before.",
+      "no_strategy": "Hello, how are you today?"
+    }
+  },
+  {
+    "id": 9752,
+    "type": "masking",
+    "text": "Well, I think it's very brave what you said.",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "I am glad that you think so.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I think that you should try to talk to your friend about how you feel.",
+      "Self-disclosure": "I am sorry to hear that. I have been in your shoes before.",
+      "no_strategy": "I'm sorry to hear that."
+    }
+  },
+  {
+    "id": 9771,
+    "type": "masking",
+    "text": "Thank you!",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "Is there anything else I can help you with?",
+      "Reflection of feelings": "I am sorry to hear that.",
+      "Affirmation and Reassurance": "I am sorry to hear that.",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "I'm sorry to hear that. Is there anything I can do to help?",
+      "Self-disclosure": "I'm sorry to hear that. I can understand why you might feel that way.",
+      "no_strategy": "Hello, how can I help you today?"
+    }
+  },
+  {
+    "id": 9821,
+    "type": "masking",
+    "text": "Hey-hey, y’know what?",
+    "audio_emotion": "anger",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What do you mean?",
+      "Reflection of feelings": "I'm sorry to hear that.",
+      "Affirmation and Reassurance": "Hello! How are you today?",
+      "Restatement or Paraphrasing": "I'm sorry to hear that.",
+      "Providing Suggestions": "Hello there, how can I help you today?",
+      "Self-disclosure": "Hello, I am sorry to hear that.",
+      "no_strategy": "Hello! How are you today?"
+    }
+  },
+  {
+    "id": 9967,
+    "type": "masking",
+    "text": "Thanks.   Congratulations on your big break.",
+    "audio_emotion": "sadness",
+    "audio_sentiment": "negative",
+    "text_emotion_pred": "joy",
+    "text_sentiment_pred": "positive",
+    "responses": {
+      "Question": "What is going on?",
+      "Reflection of feelings": "I'm sorry to hear that.  What's going on?",
+      "Affirmation and Reassurance": "I am sorry to hear that.  I can understand why you would feel sad about it.",
+      "Restatement or Paraphrasing": "I am sorry to hear that.  Can you tell me more about it?",
+      "Providing Suggestions": "I'm sorry to hear that.  Is there anything you'd like to talk about?",
+      "Self-disclosure": "I am sorry to hear that. I have been in a similar situation before.",
+      "no_strategy": "Hello, how are you doing today?"
+    }
+  }
+]
